@@ -23,6 +23,6 @@ This subspace information is sent to your computer by the server so now your sub
 
 The original idea was that you warp during an interplanetary trip and once you reach your destination and you are in a stable orbit you can go back to the server time. This would cause the planets to go back in their orbits but as you are in a stable orbit nothing bad "should" happen.
 
-BUT! If you are in the middle of nowhere and you sync back to the server time after doing a huge time warp, you will be going in a totally random direction
+BUT! If you are in the middle of nowhere and you sync back to the server time after doing a huge time warp, you will be going in a totally random direction. This would limit you to do trips with only 1 vessel at a time and only sync back once the orbit is stable or you are grounded
 
 Also note that only the vessels in the SAME subspace are drawn.
