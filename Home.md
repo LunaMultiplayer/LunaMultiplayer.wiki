@@ -1,0 +1,20 @@
+Time warping ideas:
+
+Right now when you connect your planetarium time is synced with the server time with the TimeSyncerSystem.
+
+Once you warp, you create your own subspace and now your planetarium time is computed as: 
+serverTime + extratime defined by your subspace id.
+
+Example:
+You connect and the server time is "Day 1, 06:30:00"
+
+You warp at 2x for 5 seconds so your time is "Day 1, 06:30:10". 
+You send a message to the server specifying your new time.
+A subspace is created in the server as follows: {subspaceid, timeincrease}
+
+in this example it would be: {1, 10} (subspace id = 1, 10 seconds in the future)
+
+This subspace information is sent to your computer by the server so now your subspace id = 1 and your planetarium time is computed as:
+"Day 1, 06:30:00" (server time) + 10 seconds = "Day 1, 06:30:10"
+
+The original idea was that you warp during an interplanetary trip and once you reach your destination and you are in a stable orbit you can go back to the server time. This would cause the planets to go back in their orbits but as you are in a stable orbit nothing bad "should" happen.
