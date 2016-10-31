@@ -44,7 +44,7 @@ Also note that only the vessels in the SAME subspace are drawn.
 - Vessel X is at position (1000,0,0) on day 100.
 
 That would mean that the interpolation duration must be of 100 days and it must move at a speed of 10 points/day.
-The other players that don't warp would just see the ship just going forward in a vector towards (1000,0,0). 
+The other players that are in Day 1 would see the ship going forward in a vector towards (1000,0,0).
 
 ####Limitations: 
 - This would not allow to time travel backwards.
