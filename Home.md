@@ -40,17 +40,18 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 ####Example: 
 
-- Vessel X is at position (0,0,0) on day 1. And starts a warp of 100 days.
-- Vessel X is at position (1000,0,0) on day 100.
+- Vessel X is at position (0,0,0) on day 1. And STARTS a warp.
+- Vessel X STOPS warp on day 100 and is at position (1000,0,0).
+- Vessel X do some maneuvers and ends up at position (1000,1,1) on day 101.
 
 That would mean that the interpolation duration must be of 100 days and it must move at a speed of 10 points/day.
-The other players that are in Day 1 would see the ship going forward in a vector towards (1000,0,0).
+The other players that are in Day 1 would see the ship going forward in a vector towards (1000,0,0) until day 100.
 
 ####Limitations: 
 - This would not allow to time travel backwards.
-- The "revert to launch" could create some kind of time paradox
+- The "revert to launch" could create some kind of time paradox although if that's the case just remove the vessel.
 - After day 100, we would have to save in a buffer all the vessel actions and reproduce them to the other clients.
-Bear in mind that a vessel action is sent at a default rate of 30ms
+Bear in mind that a vessel action is sent at a default rate of 30ms so that would mean that we need some kind of database on the server (MongoDB maybe?)
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
