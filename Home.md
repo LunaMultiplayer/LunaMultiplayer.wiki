@@ -29,6 +29,7 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 
 Problems:
+
 1) While in a subspace, you can't see other ships.  This makes using timewarp for docking rendezvous very difficult.  When you leave timewarp and sync, the ships don't reappear.
   * Possible mitigation for this is to show the ships in other subspaces at their projected point in time, but "phased" out so you can't interact with them.
 
