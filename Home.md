@@ -40,12 +40,13 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 ####Example: 
 
-- Vessel X is at position (0,0,0) on day 1. And STARTS a warp.
-- Vessel X STOPS warp on day 100 and is at position (1000,0,0).
+- Vessel X is at position (0,0,0) on day 1. And **STARTS** warping.
+- Vessel X **STOPS** warping on day 100 and is at position (1000,0,0).
 - Vessel X do some maneuvers and ends up at position (1000,1,1) on day 101.
 
 That would mean that the interpolation duration must be of 100 days and it must move at a speed of 10 points/day.
-The other players that are in Day 1 would see the ship going forward in a vector towards (1000,0,0) until day 100.
+The other players that are at Day 1 would see the ship going forward in a vector towards (1000,0,0) until day 100.
+From day 100 we would have to reproduce all the vessel X movements
 
 ####Limitations: 
 - This would not allow to time travel backwards.
