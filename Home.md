@@ -36,19 +36,30 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 ## Possible solutions:
 
-1) Interpolate what the other vessels do between the time warp.
+1) Keep a history of the vessel actions.
 
-####Example: 
+####Examples: 
 
-- Vessel X is at position (0,0,0) on day 1. And **STARTS** warping.
+#####Vessel under acceleration (atmospheric flight): 
+- Vessel X is at position (0,0,0) on day 1 00:00:00. 
+- Vessel X **STARTS** warping at 2x with the engine at 50% of power while doing maneuvers.
+- Vessel X **STOPS** warping on day 1 00:01:00 and is at position (10,10,10).
+- Vessel X do some maneuvers (at 1x) and ends up at position (10,5,5) on day 1 00:02:00.
+
+We would receive updates at 30ms and the distances between them would be greater than if the ship wasn't warping.
+Interpolations between updates will have longer interpolation times and we must match the other players planetarium times with the received Vessel X update planetarium time.
+
+#####Vessel without acceleration (warping over 4x does not allow engines turned on): 
+- Vessel X is at position (0,0,0) on day 1 with a vector towards Duna. 
+- Vessel X **STARTS** warping at 10x.
 - Vessel X **STOPS** warping on day 100 and is at position (1000,0,0).
-- Vessel X do some maneuvers and ends up at position (1000,1,1) on day 101.
+- Vessel X do some maneuvers and ends up at position (1000,10,10) on day 101.
 
-That would mean that the interpolation duration must be of 100 days and it must move at a speed of 10 points/day.
-The other players that are at Day 1 would see the ship going forward in a vector towards (1000,0,0) until day 100.
+We wouldn't do interpolations between day 1 and day 100. We would just let the ship drift towards Duna so the other players that are at Day 1 would see the ship going in a vector towards (1000,10,10) until day 100.
 From day 100 we would have to reproduce all the vessel X movements
 
 ####Limitations: 
+- We must ensure that the vessel is locked (no control, no engines on, etc) during the warp (even below 4x)
 - This would not allow to time travel backwards.
 - The "revert to launch" could create some kind of time paradox although if that's the case just remove the vessel.
 - After day 100, we would have to save in a buffer all the vessel actions and reproduce them to the other clients.
