@@ -46,7 +46,7 @@ Also note that only the vessels in the SAME subspace are drawn.
 - Vessel X **STOPS** warping on day 1 00:01:00 and is at position (10,10,10).
 - Vessel X do some maneuvers (at 1x) and ends up at position (10,5,5) on day 1 00:02:00.
 
-We would receive updates at 30ms and the distances between them would be greater than if the ship wasn't warping.
+We would receive updates at a fixed interval and the distances between them would be greater than if the ship wasn't warping.
 Interpolations between updates will have longer interpolation times and we must match the other players planetarium times with the received Vessel X update planetarium time.
 
 #####Vessel without acceleration (warping over 4x does not allow engines turned on): 
@@ -58,12 +58,11 @@ Interpolations between updates will have longer interpolation times and we must 
 We wouldn't do interpolations between day 1 and day 100. We would just let the ship drift towards Duna so the other players that are at Day 1 would see the ship going in a vector towards (1000,10,10) until day 100.
 From day 100 we would have to reproduce all the vessel X movements
 
-####Limitations: 
-- We must ensure that the vessel is locked (no control, no engines on, etc) during the warp (even below 4x)
+####Limitations:
 - This would not allow to time travel backwards.
-- The "revert to launch" could create some kind of time paradox although if that's the case just remove the vessel.
-- After day 100, we would have to save in a buffer all the vessel actions and reproduce them to the other clients.
-Bear in mind that a vessel action is sent at a default rate of 30ms so that would mean that we need some kind of database on the client (MongoDB maybe?)
+- The "revert to launch" could create some kind of time paradox. A solution would be to just remove the vessel as nothing happened although that could mess up the dockings...
+- We would have to save in a buffer all the vessel actions and reproduce them to the other clients.
+Bear in mind that a vessel action is sent at a default rate of 30ms so that would mean that we need some kind of database on the client (MongoDB maybe?) to store the huge amount of vessel updates
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
