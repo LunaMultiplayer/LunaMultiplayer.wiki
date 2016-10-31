@@ -39,4 +39,5 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
+
 2) When you sync time, other ships don't show up until you disconnect and reconnect to the server.
