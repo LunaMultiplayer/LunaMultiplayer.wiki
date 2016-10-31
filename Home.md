@@ -49,6 +49,8 @@ The other players that are in Day 1 would see the ship going forward in a vector
 ####Limitations: 
 - This would not allow to time travel backwards.
 - The "revert to launch" could create some kind of time paradox
+- After day 100, we would have to save in a buffer all the vessel actions and reproduce them to the other clients.
+Bear in mind that a vessel action is sent at a default rate of 30ms
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
