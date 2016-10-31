@@ -43,9 +43,12 @@ Also note that only the vessels in the SAME subspace are drawn.
 - Vessel X is at position (0,0,0) on day 1. And starts a warp of 100 days.
 - Vessel X is at position (1000,0,0) on day 100.
 
-That would mean that the interpolation duration must be of 500 days and it must move at 2 points in space per day.
-Then the other players that don't warp would see the ship just going forward in a vector towards (1000,0,0). 
-This would NOT allow to time travel backwards.
+That would mean that the interpolation duration must be of 100 days and it must move at a speed of 10 points/day.
+The other players that don't warp would just see the ship just going forward in a vector towards (1000,0,0). 
+
+####Limitations: 
+- This would not allow to time travel backwards.
+- The "revert to launch" could create some kind of time paradox
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
