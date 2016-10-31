@@ -34,6 +34,15 @@ Also note that only the vessels in the SAME subspace are drawn.
 
 3) Flying with friends can be complicated and difficult.  Neither can timewarp without going into a subspace which causes them to disappear from the main subspace.  Both people must sync back to server time before they could attempt docking.
 
+## Possible solutions:
+
+1) Interpolate what the other vessels do between the time warp.
+
+Example: Vessel X is at position (0,0,0) on day 1. And starts a warp of 100 days.
+Vessel X is at position (1000,0,0) on day 100.
+That would mean that the interpolation duration must be of 500 days and it must move at 2 points in space per day.
+Then the other players that don't warp would see the ship just going forward in a vector towards (1000,0,0). 
+This would NOT allow to time travel backwards.
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
