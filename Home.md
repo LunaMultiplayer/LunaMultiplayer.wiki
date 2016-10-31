@@ -68,3 +68,5 @@ Bear in mind that a vessel action is sent at a default rate of 30ms so that woul
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
 
 2) When you sync time, other ships don't show up until you disconnect and reconnect to the server.
+
+3) Revert leaves copies of the ships behind on the server.
