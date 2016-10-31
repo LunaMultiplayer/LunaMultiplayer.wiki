@@ -26,3 +26,17 @@ The original idea was that you warp during an interplanetary trip and once you r
 BUT! If you are in the middle of nowhere and you sync back to the server time after doing a huge time warp, you will be going in a totally random direction. This limits you to do trips with only 1 vessel at a time and only sync back once the orbit is stable or you are grounded
 
 Also note that only the vessels in the SAME subspace are drawn.
+
+
+Problems:
+1) While in a subspace, you can't see other ships.  This makes using timewarp for docking rendezvous very difficult.  When you leave timewarp and sync, the ships don't reappear.
+  * Possible mitigation for this is to show the ships in other subspaces at their projected point in time, but "phased" out so you can't interact with them.
+
+2) If you're not in orbit when you sync time with the server, the planets may shift, which would make extended trips impossible.  You would have to complete all trips before syncing with server time (think: multiple gravity assists for grand tours, etc)
+
+3) Flying with friends can be complicated and difficult.  Neither can timewarp without going into a subspace which causes them to disappear from the main subspace.  Both people must sync back to server time before they could attempt docking.
+
+
+Existing bugs:
+1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
+2) When you sync time, other ships don't show up until you disconnect and reconnect to the server.
