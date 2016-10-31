@@ -52,7 +52,7 @@ From day 100 we would have to reproduce all the vessel X movements
 - This would not allow to time travel backwards.
 - The "revert to launch" could create some kind of time paradox although if that's the case just remove the vessel.
 - After day 100, we would have to save in a buffer all the vessel actions and reproduce them to the other clients.
-Bear in mind that a vessel action is sent at a default rate of 30ms so that would mean that we need some kind of database on the server (MongoDB maybe?)
+Bear in mind that a vessel action is sent at a default rate of 30ms so that would mean that we need some kind of database on the client (MongoDB maybe?)
 
 ## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
