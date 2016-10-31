@@ -1,4 +1,4 @@
-Time warping ideas:
+# Time warping ideas:
 
 Right now when you connect your planetarium time is synced with the server time with the TimeSyncerSystem.
 
@@ -7,7 +7,7 @@ serverTime + extratime defined by your subspace id.
 
 ---
 
-Example:
+## Example:
 You connect and the server time is "Day 1, 06:30:00"
 
 You warp at 2x for 5 seconds so your time is "Day 1, 06:30:10".
@@ -28,8 +28,7 @@ BUT! If you are in the middle of nowhere and you sync back to the server time af
 Also note that only the vessels in the SAME subspace are drawn.
 
 
-Problems:
-
+## Problems:
 1) While in a subspace, you can't see other ships.  This makes using timewarp for docking rendezvous very difficult.  When you leave timewarp and sync, the ships don't reappear.
   * Possible mitigation for this is to show the ships in other subspaces at their projected point in time, but "phased" out so you can't interact with them.
 
@@ -38,6 +37,6 @@ Problems:
 3) Flying with friends can be complicated and difficult.  Neither can timewarp without going into a subspace which causes them to disappear from the main subspace.  Both people must sync back to server time before they could attempt docking.
 
 
-Existing bugs:
+## Existing bugs:
 1) When you sync to server time, the ship can move slightly, which screws up precise maneuvers.
 2) When you sync time, other ships don't show up until you disconnect and reconnect to the server.
