@@ -1,4 +1,4 @@
-First of all you need the Tools for Unity extension. Get the one for your VS version and install it.
+First of all you need the Tools for Unity extension. Get the one for your visual studio version and install it.
 https://www.visualstudio.com/features/unitytools-vs
 
 1- Copy KSP_x64_Dbg.exe from the folder "LunaMultiPlayer\External\DebugLMP" to your KSP directory (example: D:\Steam\SteamApps\common\Kerbal Space Program\)
@@ -10,7 +10,7 @@ https://www.visualstudio.com/features/unitytools-vs
 
 4- Launch KSP with the KSP_x64_Dbg.exe
 
-5- Attach to the correct unity instance using the Debug->Attach to unity debugger option from Visual studio
+5- Attach to the correct unity instance using the "Debug->Attach to unity debugger" option from Visual studio
 
 -----------------------------------
 
