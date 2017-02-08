@@ -6,7 +6,7 @@ Link: https://unity3d.com/es/unity/qa/patch-releases?version=5.4
 
 ----------------------------------------------------------
 
-First of all you need the Tools for Unity extension (also free). Get the one for your VS version and install it.
+First of all you need the Tools for Unity extension. Get the one for your VS version and install it.
 https://www.visualstudio.com/features/unitytools-vs
 
 1- Copy KSP_x64_Dbg.exe from the folder "LunaMultiPlayer\External\HowToDebugLMP" to your KSP directory (example: D:\Steam\SteamApps\common\Kerbal Space Program\)
