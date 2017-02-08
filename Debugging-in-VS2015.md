@@ -1,11 +1,3 @@
-Original link:
-http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/
-
-Version of unity for KSP 1.2.2: 5.4.0p4
-(https://unity3d.com/es/unity/qa/patch-releases?version=5.4)
-
-----------------------------------------------------------
-
 First of all you need the Tools for Unity extension. Get the one for your VS version and install it.
 https://www.visualstudio.com/features/unitytools-vs
 
@@ -19,3 +11,11 @@ https://www.visualstudio.com/features/unitytools-vs
 4- Launch KSP with the KSP_x64_Dbg.exe
 
 5- Attach to the correct unity instance using the Debug->Attach to unity debugger option from Visual studio
+
+-----------------------------------
+
+_Original link:_
+_http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/_
+
+_Version of unity for KSP 1.2.2: 5.4.0p4_
+_(https://unity3d.com/es/unity/qa/patch-releases?version=5.4)_
