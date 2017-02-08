@@ -1,5 +1,3 @@
-How to debug LMP in visual studio 2015
-
 Original link:
 http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/
 
