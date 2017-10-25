@@ -1,5 +1,4 @@
-First of all you need the Tools for Unity extension. Get the one for your Visual Studio version and install it.
-https://www.visualstudio.com/features/unitytools-vs
+First of all make sure that the "Tools for Unity" is installed in your VS2017. You can do it by selecting the "Game development with Unity" node in the visual studio installer, also you can uncheck the "Unity XXXX 64-bit Editor" in the right panel to save some space
 
 1- Copy KSP_x64_Dbg.exe from the folder "LunaMultiPlayer\External\DebugLMP" to your KSP directory (example: D:\Steam\SteamApps\common\Kerbal Space Program\)
 
@@ -17,5 +16,5 @@ https://www.visualstudio.com/features/unitytools-vs
 _Original link:_
 _http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/_
 
-_Version of unity for KSP 1.2.2: 5.4.0p4_
+_Version of unity for KSP 1.3.1: 5.4.0p4_
 _(https://unity3d.com/es/unity/qa/patch-releases?version=5.4)_
