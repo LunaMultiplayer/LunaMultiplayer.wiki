@@ -9,11 +9,11 @@
 4) Go to the main folder and double click the LunaMultiPlayer.sln file, opening it in Visual Studio.
 
 5) Adjust the CopyToKSPDirectory.bat file with the correct KSP Directory.  
-    The line to edit is: *SET KSPPATH=C:\games\Steam\SteamApps\common\Kerbal Space Program*
+    The line to edit is: *SET KSPPATH=C:\Kerbal Space Program*
 
 6) Copy the Assembly-CSharp.dll file from your Kerbal Installation to External/KSPLibraries.  
     You MUST repeat this process every time KSP is updated. This file is located in  
-    *C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\KSP_x64_Data\Managed*
+    *C:\Kerbal Space Program\KSP_x64_Data\Managed*
 
 6) Make sure you have Debug mode set in Visual studio at the top.  
     Do not use Release mode as developers only test with Debug.
