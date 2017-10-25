@@ -1,10 +1,9 @@
 1) Download and install Visual Studio 2017 to write and build the dll. Any version will work.  
     You can get the community version [here](https://www.visualstudio.com/es/downloads/)
 
-2) Download and install the unity addon.  
-    The tools for unity addin can be found [here](https://visualstudiogallery.msdn.microsoft.com/8d26236e-4a64-4d64-8486-7df95156aba9)
+2) Make sure that the "Tools for Unity" is installed in your VS2017. You can do it by selecting the "Game development with Unity" node in the visual studio installer, also you can uncheck the "Unity XXXX 64-bit Editor" in the right panel to save some space
 
-3) Now that you've downloaded the necessary tools, use git to checkout and pull the latest copy of the LunaMultiplayer project.
+3) Now that you've got the necessary tools, use git to checkout and pull the latest copy of the LunaMultiplayer project.
 
 4) Go to the main folder and double click the LunaMultiPlayer.sln file, opening it in Visual Studio.
 
