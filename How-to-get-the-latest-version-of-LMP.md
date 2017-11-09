@@ -1,0 +1,4 @@
+You can get the latest version of LMP by going to the **[Releases](https://github.com/gavazquez/LunaMultiPlayer/releases "LMP Releases")** link on the main page.
+
+Bear in mind that you can download either a **Debug** or a **Release** version.  
+Normal users should stick with the **Release** version while if you want to see the insights and other more advanced functionallities of LMP you should get the **Debug** version
