@@ -23,5 +23,3 @@
 
 10) Once built, the plugin should automatically be updated in your Kerbal Space Program plugins folder.  
     You will need to restart Kerbal Space Program, if it's open.
-
-11) Alternatively, you can grab de compiled files from the `Artifacts` folder that will be created on the solution folder
