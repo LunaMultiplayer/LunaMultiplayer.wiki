@@ -1,1 +1,3 @@
-LMP started as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) and it evolved to a mod with a different architecture. I still use some concepts and snippets from the [DMP](https://github.com/godarklight/DarkMultiPlayer) and LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job and the other contributors
+I started LMP as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) and it evolved to a mod with a different architecture but it still uses some concepts and snippets from [DMP](https://github.com/godarklight/DarkMultiPlayer).
+  
+LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job and the other contributors
