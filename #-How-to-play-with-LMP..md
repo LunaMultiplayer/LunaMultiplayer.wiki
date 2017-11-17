@@ -1,0 +1,5 @@
+When you install LMP mod correctly (Info here **[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and start KSP, you should see a new window in the main menu. 
+
+We recomend to set up your username first, because you will be recognized by it on the servers.
+
+By clicking add, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers. Here you can see all running servers with information about their settings.
