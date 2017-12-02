@@ -1,3 +1,5 @@
 I started LMP as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) and it evolved to a mod with a different architecture but it still uses some concepts and snippets from [DMP](https://github.com/godarklight/DarkMultiPlayer).
   
 LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job and the other contributors
+
+At the same time, DMP was based on [KMP](https://forum.kerbalspaceprogram.com/index.php?/topic/51076-kmp-v0151-023-alpha-inactive/) and the latter was based on [Kerbal live feed](https://forum.kerbalspaceprogram.com/index.php?/topic/22945-021-kerbal-livefeed-passive-multiplayer-pluginclientserver-v071/)
