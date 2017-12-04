@@ -7,3 +7,4 @@
 - Currently we only support sandbox mode
 - Mod control has not been tested and there might be issues when playing with mods
 - Still there's not an api support for other mods
+- Interpolation is half supported but still not finished
