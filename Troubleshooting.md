@@ -1,6 +1,6 @@
 ### LINUX:
 
-- Use command LC_ALL=C in server and in client to avoid localization issues. More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems)
+- Use environment variable LC_ALL=C in server and in client to avoid localization issues. More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems)
 
 ### General:
 
