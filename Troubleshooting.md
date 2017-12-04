@@ -1,0 +1,9 @@
+### LINUX:
+
+- Use command LC_ALL=C in server and in client to avoid localization issues. More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems)
+
+### General:
+
+- Currently we only support sandbox mode
+- Mod control has not been tested and there might be issues when playing with mods
+- Still there's not an api support for other mods
