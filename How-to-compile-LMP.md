@@ -12,14 +12,12 @@
 6) Adjust the `Scripts\CopyToKSPDirectory.bat` file with the correct KSP Directory.  
     The line to edit is: `SET KSPPATH=C:\Kerbal Space Program`
 
-7) Copy the `Assembly-CSharp.dll` file from your Kerbal Installation to `External/KSPLibraries`.  
-    You MUST repeat this process every time KSP is updated. This file is located in  
-    `C:\Kerbal Space Program\KSP_x64_Data\Managed`
+7) Copy the `Assembly-CSharp.dll` and `UnityEngine.dll` file from `C:\Kerbal Space Program\KSP_x64_Data\Managed` to `External/KSPLibraries`. You **MUST** repeat this process every time KSP is updated.
 
-8) Make sure you have `Debug` mode set in Visual studio at the top.  
+10) Make sure you have `Debug` mode set in Visual studio at the top.  
     Do not use `Release` mode as developers only test with Debug.
 
-9) Compile in visual studio by going to `build->rebuild project`
+11) Compile in visual studio by going to `build->rebuild project`
 
-10) Once built, the plugin should automatically be updated in your Kerbal Space Program plugins folder.  
+12) Once built, the plugin should automatically be updated in your Kerbal Space Program plugins folder.  
     You will need to restart Kerbal Space Program, if it's open.
