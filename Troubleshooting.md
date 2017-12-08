@@ -1,7 +1,7 @@
 ### LINUX:
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues. More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems)
-- Get the latest version of mono as LMP uses several c#7 features
+- Get the latest version of mono [here](http://www.mono-project.com/download/#download-lin) as LMP uses several c#7 features
 
 ### General:
 
