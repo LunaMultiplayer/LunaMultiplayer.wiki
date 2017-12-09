@@ -9,7 +9,7 @@ First of all make sure that the "Tools for Unity" is installed in your VS2017. Y
 
 4- Launch KSP with the KSP_x64_Dbg.exe
 
-5- Attach to the correct unity instance using the "Debug->Attach to unity debugger" option from Visual Studio
+5- Attach to the correct unity instance using the "Debug->Attach to unity debugger" option from Visual Studio. If you don't know what instance you need to attach, check the status dialog or connection dialog as you will see there what debug port you should attach to.
 
 -----------------------------------
 
