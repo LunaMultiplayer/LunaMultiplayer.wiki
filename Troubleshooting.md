@@ -5,6 +5,7 @@
 
 ### General:
 
+- Docking while on the ground is not supported (Vessels are packed while in the ground)
 - Currently we only support sandbox mode
 - Mod control has not been tested and there might be issues when playing with mods
 - Still there's not an api support for other mods
