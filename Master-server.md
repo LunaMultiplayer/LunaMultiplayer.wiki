@@ -7,7 +7,7 @@ Once a *client* choose a *LMP server*, the *master server* **introduce** each ot
 
 **The *master server* needs to have an open port** (default is 8700 UDP) as otherwise it would not be possible to query or register servers against it.
 
-[This file](../../blob/master/MasterServersList/MasterServersList.txt) in the repo hold a list of all the master servers currently available.  
+[This file](../blob/master/MasterServersList/MasterServersList.txt) in the repo hold a list of all the master servers currently available.  
 It would be nice to have at least 5 servers as it will allow full-time support in case a master server is down, but to do that we need people that can have a computer turned on 24h and with an specific port open.  
 If you are willing to contribute as a *master server* please let me know either by opening an issue o by a push request to that file so I can list you and the clients can query your computer.
 
