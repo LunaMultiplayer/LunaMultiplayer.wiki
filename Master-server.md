@@ -1,3 +1,5 @@
+### A master server is **VERY DIFFERENT** than a standard LMP Server!
+
 LMP uses a system called "Nat punchtrough" in order to connect clients and servers.
 This system allows people to host LMP games and become a **server** without having to open specific ports in their routers.
 
