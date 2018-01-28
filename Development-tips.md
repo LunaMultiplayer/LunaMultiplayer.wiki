@@ -10,4 +10,4 @@ Usually the folder to pick the dlls in unity is: `C:\Program Files\Unity\Editor\
 
 -----
 
-If you want to see an example of how a new system can be added (in this case for syncing facilities between clients, check [this](../../commit/2adb3984e48559b1771103b674fd99e5d8b05d78) commit
+If you want to see an example of how a new system can be added (in this case for syncing facilities between clients, check [this](../commit/2adb3984e48559b1771103b674fd99e5d8b05d78) commit
