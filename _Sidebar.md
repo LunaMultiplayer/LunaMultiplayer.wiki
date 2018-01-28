@@ -7,7 +7,7 @@
 * [Troubleshooting](./Troubleshooting)
 
 ### Home
-* [Wiki Home](./wiki)
+* [Wiki Home](./)
 * [History](./History)
 ### Development
 * [How to compile LMP](./How-to-compile-LMP)
