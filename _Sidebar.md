@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
 
 * [How to play](../How-to-play-with-LMP)
-* [Installation] (../How-to-install-LMP)
+* [Installation](../How-to-install-LMP)
 * [Troubleshooting](../Troubleshooting)
 
 ### Home
