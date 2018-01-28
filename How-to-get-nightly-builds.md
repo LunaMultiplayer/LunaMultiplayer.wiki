@@ -4,7 +4,7 @@ This manual describes how to get a build from appveyor, alternatively, you can g
 
 ------
 
-1) go to [this website](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master) and follow this steps:
+1) Go to [this website](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master) and follow this steps:
 
 2) Check that the latest build is GREEN. This means that the code compiles correctly. Otherwise, press the "History" link and select the latest GREEN build.
 
