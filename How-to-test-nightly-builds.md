@@ -1,0 +1,27 @@
+Every time a developer pushes some code to this repo a new build is triggered in [Appveyor](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master).
+
+This manual describes how to get a build from appveyor, alternatively, you can get it from "Scott the bot" in the **#build-updates** channel of our [Discord](https://discord.gg/S6bQR5q) server
+
+------
+
+1) go to [this website](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master) and follow this steps:
+
+2) Check that the latest build is GREEN. This means that the code compiles correctly. Otherwise, press the "History" link and select the latest GREEN build.
+
+3) Now select the configuration you prefer.
+- DEBUG builds include more detailed information  about what's running on LMP and should be the preferred selection.
+- RELEASE builds have more simple UI and are intended for final releases to the public and non beta testers
+
+<img src="../blob/master/Documentation/Betatesters/1.png" alt="Step1"/>
+
+4) Once you've selected the configuration, press the "ARTIFACTS" button
+
+<img src="../blob/master/Documentation/Betatesters/2.png" alt="Step2"/>
+
+5) Now download the .zip file that contains the latest build. It doesn't matter wich .zip file you download as both are the same, the only diference is that the first file contain the build number and will be easier to identify if you've downloaded several versions.
+
+<img src="../blob/master/Documentation/Betatesters/3.png" alt="Step3"/>
+
+6) Once you've downloaded, follow the [installation manual](../How-to-install-LMP) to put the files where they belong
+
+7) Once testing, please be sure to
