@@ -1,6 +1,6 @@
 ### A master server is **VERY DIFFERENT** than a standard LMP Server!
 
-LMP uses a system called "[Nat punchtrough](../Nat-punchtrough)" in order to connect clients and servers.
+LMP uses a system called "[Nat punchtrough](./Nat-punchtrough)" in order to connect clients and servers.
 This system allows people to host LMP games and become a **server** without having to open specific ports in their routers.
 
 Basically the standard *LMP servers* anounce themselves to a *master server* at a minimum interval of 5 seconds and *clients* ask that *master server* what *LMP servers* are available (you can configure the max requests per millisecond, default is 500).
