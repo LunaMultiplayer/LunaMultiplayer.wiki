@@ -12,7 +12,7 @@
 ### Development
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
-* [Tips](./wiki)
+* [Tips](./Development-tips)
 * [Lock system](./Lock-system)
 ### Master server
 * [MasterServer](./Master-server)
