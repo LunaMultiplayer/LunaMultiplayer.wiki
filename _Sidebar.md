@@ -15,7 +15,8 @@
 * [Tips](./Development-tips)
 * [Lock system](./Lock-system)
 ### Master server
-* [MasterServer](./Master-server)
+* [Master server](./Master-server)
+* [Nat punchthrough](./Nat-punchthrough)
 ### Testing
 * [Get latest release](./How-to-get-the-latest-version-of-LMP)
 * [Get latest nightly build](./How-to-get-nightly-builds)
