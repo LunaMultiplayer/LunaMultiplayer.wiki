@@ -12,7 +12,7 @@ This manual describes how to get a build from appveyor, alternatively, you can g
 - DEBUG builds include more detailed information  about what's running on LMP and should be the preferred selection.
 - RELEASE builds have more simple UI and are intended for final releases to the public and non beta testers
 
-<img src="https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/1.png" alt="Step1"/>
+![](../master/Documentation/Betatesters/1.png)
 
 4) Once you've selected the configuration, press the "ARTIFACTS" button
 
