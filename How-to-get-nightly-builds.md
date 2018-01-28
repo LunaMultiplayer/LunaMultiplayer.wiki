@@ -18,10 +18,10 @@ This manual describes how to get a build from appveyor, alternatively, you can g
 
 <img src="https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/2.png" alt="Step2"/>
 
-5) Now download the .zip file that contains the latest build. It doesn't matter wich .zip file you download as both are the same, the only diference is that the first file contain the build number and will be easier to identify if you've downloaded several versions.
+5) Now download the .zip file that contains the latest build. It doesn't matter wich file you download as both are the same, the only difference is that the first one contains the build number and will be easier to identify if you've downloaded several versions.
 
 <img src="https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/3.png" alt="Step3"/>
 
-6) Once you've downloaded, follow the [installation manual](../How-to-install-LMP) to put the files where they belong
+6) Once you've downloaded the file, follow the [installation manual](../How-to-install-LMP) to put the files where they belong
 
-7) Once testing, please be sure to report bugs trough the [issues](../../issues) page
+7) If you find a bug while testing, please be sure to report them trough the [issues](../../issues) page
