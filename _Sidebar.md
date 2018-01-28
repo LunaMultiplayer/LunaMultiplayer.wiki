@@ -6,6 +6,8 @@
 * [Installation](./How-to-install-LMP)
 * [Troubleshooting](./Troubleshooting)
 
+### International
+* [Russian](./Russian)
 ### Home
 * [Wiki Home](./)
 * [History](./History)
