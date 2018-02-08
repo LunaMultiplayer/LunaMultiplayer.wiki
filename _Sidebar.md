@@ -8,6 +8,7 @@
 
 ### International
 * [Russian](./Russian)
+* [Russian] Russian Установка, конфигурация, и запуск сервера на Linux (./(Russian)-Установка,-конфигурация,-и-запуск-сервера-на-Linux)
 ### Home
 * [Wiki Home](./)
 * [History](./History)
