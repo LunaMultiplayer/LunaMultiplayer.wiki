@@ -7,7 +7,8 @@
 * [Troubleshooting](./Troubleshooting)
 
 ### International
-* [Russian](./Russian)
+* [Инро](./Инро)
+* [Установка, конфигурация, и запуск сервера на Linux](./Установка, конфигурация, и запуск сервера на Linux)
 ### Home
 * [Wiki Home](./)
 * [History](./History)
