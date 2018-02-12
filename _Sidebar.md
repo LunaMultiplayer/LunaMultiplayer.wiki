@@ -23,5 +23,6 @@
 ### Testing
 * [Get latest release](./How-to-get-the-latest-version-of-LMP)
 * [Get latest nightly build](./How-to-get-nightly-builds)
+* [Guidelines](./Beta-testing)
 ### Misc
 * [Timewarp ideas](./Timewarp-ideas)
