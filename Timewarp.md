@@ -1,4 +1,4 @@
-# Time warping ideas:
+# Time warping:
 
 Right now when you connect your planetarium time is synced with a NTP server time with the TimeSyncerSystem.
 
