@@ -25,4 +25,4 @@
 * [Get latest nightly build](./How-to-get-nightly-builds)
 * [Guidelines](./Beta-testing)
 ### Misc
-* [Timewarp ideas](./Timewarp-ideas)
+* [Timewarp](./Timewarp)
