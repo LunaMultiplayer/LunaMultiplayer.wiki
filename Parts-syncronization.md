@@ -10,7 +10,7 @@ By default all fields of a module that are **not customized** will be synced and
 
 Every time a part change is detected it will be displayed in the log.  
 Log line example:  
-**[LMP]: Detected a part module change. FlightId: {part_flightID} PartName: {part_name} Module: {module_name} Field: {module_field}**
+**[LMP]: Detected a part module change. FlightId: {part_flightID} PartName: {part_name} Module: {module_name} Field: {module_field} ValueBefore: {value_before} ValueNow: {value_now}**
 
 ### Customizations
 
@@ -19,6 +19,50 @@ To do it, you need to edit the file `PartsBehaviour.xml` located in the path `KS
 
 **IMPORTANT**: Bear in mind that even if you put a sync interval of 100ms the minimum rate is defined **by the server** at the setting **VesselPartsSyncMsInterval**
 
+### Example
+
+Let's say that you're using a mod and you see that a field is synced very often and the value can be synced less frequently without causing mach issue.
+
+Just get the needed values from the log message and customize the XML as needed.
+
+If the module name does not exist already in the XML, define it like:
+
+```XML
+<!--Custom module for the fantastic mod XXXX-->  
+<CustomModuleDefinition>  
+    <ModuleName>Mod_name_take_from_the_log_line</ModuleName>  
+    <Fields>  
+    <!--Here you need to insert the fields that you want to customize-->  
+    </Fields>  
+</CustomModuleDefinition>  
+```
+It's important that the module names **do not repeat** inside the XML file so be sure that the module name does not exist.  
+After you've found the module you want to add fields or you've defined the module, you need to insert the fields for it
+
+```XML
+<!--This field is ignored because it's not needed at all-->  
+<CustomFieldDefinition>  
+    <FieldName>Field_1_taken_from_the_log_line</FieldName>  
+    <Ignore>true</Ignore>  
+</CustomFieldDefinition>  
+<!--This field is sent every 60 seconds because it's not needed at all-->  
+<CustomFieldDefinition>  
+    <FieldName>Field_2_taken_from_the_log_line</FieldName>  
+    <Ignore>false</Ignore>  
+    <Interval>60000</Interval>  
+</CustomFieldDefinition>  
+<!--This field is important to have it updated as often as possible-->  
+<CustomFieldDefinition>  
+    <FieldName>Field_3_taken_from_the_log_line</FieldName>  
+    <Ignore>false</Ignore>  
+    <Interval>100</Interval>  
+</CustomFieldDefinition>  
+```
+It's important that the fields names **inside a module** are not repeated
+
 ### Final notes
 
-If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [following file](../blob/master/Client/ModuleStore/XML/PartsBehaviour.xml), feel free to add customizations for mod part modules aswell
+- It's a good practice to write an XML comment explaining what a field does and why it has been customized
+- The custom XML is read just when you start KSP and the loading screen is rendered.
+- If there's any error while reading the XML file the default one will be loaded and the error will be showed in the log.
+- If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [following file](../blob/master/Client/ModuleStore/XML/PartsBehaviour.xml), feel free to add customizations for mod part modules aswell
