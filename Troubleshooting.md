@@ -12,5 +12,5 @@
 
 ### Server:
 - If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port.  
-Be sure that the protocol is **UDP** as usually routers default to **TCP**. Also check that your firewall does not block traffic on that port.  
+Be sure that the port protocol is **UDP** as usually routers default to **TCP**. Also, check that your firewall does not block the traffic on that port.  
 _Note: Port 8800 is the default port on LMP but it can be changed in the settings file_
