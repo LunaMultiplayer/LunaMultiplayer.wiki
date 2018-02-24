@@ -1,5 +1,8 @@
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
 
+### Main
+* [Wiki Home](./)
+* [History](./History)
 * [How to play](./How-to-play-with-LMP)
 * [Installation](./How-to-install-LMP)
 * [Troubleshooting](./Troubleshooting)
@@ -8,9 +11,6 @@
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
 * [Как начать играть](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Как-начать-играть)
-### Home
-* [Wiki Home](./)
-* [History](./History)
 ### Development
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
