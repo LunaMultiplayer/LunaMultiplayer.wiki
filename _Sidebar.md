@@ -9,6 +9,7 @@
 ### International
 * [Справочник(Russian)](./Справочник(Russian))
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
+* [Как начать играть](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B8%D0%B3%D1%80%D0%B0%D1%82%D1%8C)
 ### Home
 * [Wiki Home](./)
 * [History](./History)
