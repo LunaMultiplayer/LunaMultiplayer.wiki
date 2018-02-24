@@ -58,7 +58,7 @@ After you've found the module you want to add fields or you've defined the modul
     <Interval>100</Interval>  
 </CustomFieldDefinition>  
 ```
-It's important that the fields names **inside a module** are not repeated
+It's important that the fields names **inside a module** are not repeated.  
 Also bear in mind that the `<Interval>` field must be specified in **milliseconds**
 
 ### Final notes
