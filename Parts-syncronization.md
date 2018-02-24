@@ -21,6 +21,4 @@ To do it, you need to edit the file `PartsBehaviour.xml` located in the path `KS
 
 ### Final notes
 
-If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [following file](../blob/master/Client/ModuleStore/XML/PartsBehaviour.xml)
-
-Also feel free to add customizations for mod part modules
+If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [following file](../blob/master/Client/ModuleStore/XML/PartsBehaviour.xml), feel free to add customizations for mod part modules aswell
