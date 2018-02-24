@@ -21,8 +21,7 @@ A player will try to acquire this lock once he approaches an uncontrolled vessel
 Once he depart and that vessel is unloaded, he will release the update lock.
 
 Unloaded update Lock:
-Once a player has this lock on a given vessel, he will be in charge of sending it's position and definition (parts and so on) to the server. You can get this lock if you are in the LOAD distance of a vessel (20km or less by default)
-
+Once a player has this lock on a given vessel, he will be in charge of sending it's position to the server.
 You can get this lock at any time if a vessel does not have a update lock and the unloaded update lock does not belong to another player already
 
 Control Lock:
