@@ -45,7 +45,7 @@ After you've found the module you want to add fields or you've defined the modul
     <FieldName>Field_1_taken_from_the_log_line</FieldName>  
     <Ignore>true</Ignore>  
 </CustomFieldDefinition>  
-<!--This field is sent every 60 seconds because it's not needed at all-->  
+<!--This field is sent every 60 seconds because it's not so important-->  
 <CustomFieldDefinition>  
     <FieldName>Field_2_taken_from_the_log_line</FieldName>  
     <Ignore>false</Ignore>  
@@ -59,6 +59,7 @@ After you've found the module you want to add fields or you've defined the modul
 </CustomFieldDefinition>  
 ```
 It's important that the fields names **inside a module** are not repeated
+Also bear in mind that the `<Interval>` field must be specified in **milliseconds**
 
 ### Final notes
 
