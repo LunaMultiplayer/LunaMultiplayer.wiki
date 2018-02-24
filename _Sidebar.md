@@ -1,11 +1,10 @@
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
 
-
-
 * [How to play](./How-to-play-with-LMP)
 * [Installation](./How-to-install-LMP)
 * [Troubleshooting](./Troubleshooting)
 * [Parts syncronization](./Parts-syncronization)
+
 ### International
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
