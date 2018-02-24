@@ -5,8 +5,12 @@
 
 ### General:
 
-- Docking while on the ground is not supported (Vessels are packed while in the ground)
 - Currently we only support sandbox mode
 - Mod control has not been tested and there might be issues when playing with mods
 - Still there's not an api support for other mods
 - Interpolation is half supported but still not finished
+
+### Server:
+- If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port.  
+Be sure that the protocol is **UDP** as usually routers default to **TCP**. Also check that your firewall does not block traffic on that port.  
+_Note: Port 8800 is the default port on LMP but it can be changed in the settings file_
