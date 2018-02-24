@@ -15,3 +15,5 @@
 Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 Check that your firewall does not block the traffic on that port aswell.  
 _Note: Port 8800 is the default port on LMP but it can be changed in the settings file_
+
+- If you want to connect manually to your own server use the loopback IP: 127.0.0.1
