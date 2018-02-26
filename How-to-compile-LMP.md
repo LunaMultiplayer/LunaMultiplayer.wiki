@@ -9,7 +9,7 @@
 
 5) Go to the main folder and double click the `LunaMultiPlayer.sln` file, opening it in Visual Studio.
 
-6) Adjust the `Scripts\CopyToKSPDirectory.bat` file with the correct KSP Directory.  
+6) Adjust the `Scripts\SetDirectories.bat` file with the correct KSP Directory.  
     The line to edit is: `SET KSPPATH=C:\Kerbal Space Program`
 
 7) Copy the `Assembly-CSharp.dll`, `UnityEngine.dll` and `UnityEngine.Ui.dll` files from `C:\Kerbal Space Program\KSP_x64_Data\Managed` to `External/KSPLibraries`. You **MUST** repeat this process every time KSP is updated.
