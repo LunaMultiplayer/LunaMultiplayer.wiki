@@ -3,8 +3,9 @@
 ### Main
 * [Wiki Home](./)
 * [History](./History)
-* [How to play](./How-to-play-with-LMP)
+* [Latest Version](./How-to-get-the-latest-version-of-LMP)
 * [Installation](./How-to-install-LMP)
+* [How to play](./How-to-play-with-LMP)
 * [Troubleshooting](./Troubleshooting)
 * [Parts syncronization](./Parts-syncronization)
 ### International
