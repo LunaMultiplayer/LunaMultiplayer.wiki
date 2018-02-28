@@ -25,3 +25,4 @@
 * [Guidelines](./Beta-testing)
 ### Misc
 * [Timewarp](./Timewarp)
+* [Performance](./Performance-tests)
