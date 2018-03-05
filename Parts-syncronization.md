@@ -21,7 +21,7 @@ To do it, you need to edit the file `PartsBehaviour.xml` located in the path `KS
 
 ### Example
 
-Let's say that you're using a mod and you see that a field is synced very often and the value can be synced less frequently without causing mach issue.
+Let's say that you're using a mod and you see that a field is synced very often and the value can be synced less frequently without causing much issues.
 
 Just get the needed values from the log message and customize the XML as needed.
 
