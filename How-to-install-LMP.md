@@ -1,6 +1,6 @@
 First of all get the version you want by reading: **[How to get the latest version of LMP](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-get-the-latest-version-of-LMP)**
 
-Once you've downloaded the desired version, you will see 3 folders in the .zip file.
+Once you've downloaded the desired version, you will see 2 folders in the .zip file.
 
 - Inside the **Client** folder you will see a folder called **GameData**. You must put the **GameData** folder into your main KSP folder.
 
