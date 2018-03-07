@@ -16,5 +16,5 @@ First of all make sure that the "Tools for Unity" is installed in your VS2017. Y
 _Original link:_
 _http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/_
 
-_Version of unity for KSP 1.3.1: 5.4.0p4_
-_(https://unity3d.com/es/unity/qa/patch-releases?version=5.4)_
+_Version of unity for KSP 1.4: 2017.1.3p1_
+_(https://unity3d.com/es/unity/qa/patch-releases?version=2017.1)_
