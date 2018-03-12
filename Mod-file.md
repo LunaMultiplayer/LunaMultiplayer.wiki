@@ -1,8 +1,23 @@
+Whenever you start a server, if a mod file control doesn't exist a default file `LMPModControl.xml` will be created next to the Server.exe
+
+Whenever a client connects to a server it gets the mod file info from it. If the setting **ModControl** is ON on the server side. You can turn **ModControl** off but then players will not see the vessels that have parts that they don't have
+
+
+### Mod control file sections
+
+---
+
+This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` list and that are NOT in the `ForbiddenPlugins`
 
 ```XML
 <AllowNonListedPlugins>true</AllowNonListedPlugins>
 ```
+---
 
+In this section you can specify mandatory plugins that every client must have. You can also specify the SHA256 hash of the file if you want to force the clients to have a specific version but that is optional
+To generate this hash you can go to [https://md5file.com/calculator](https://md5file.com/calculator)
+
+Example:
 ```XML
 <MandatoryPlugins>
   <MandatoryDllFile>
@@ -14,9 +29,24 @@
   </MandatoryDllFile>
 </MandatoryPlugins>
 ```
+---
 
+Here you can list the forbidden plugins. People with those mods won't be able to connect to your server
+
+Example:
 ```XML
 <ForbiddenPlugins>
   <string>forbiddenpluginpath2/forbiddenFile2.dll</string>
 </ForbiddenPlugins>
+```
+---
+
+Finally here you can specify the allowed parts on the server. Bear in mind that if a player does not have a part in his game that is listed here he **WILL NOT see that vessel** as you can't load a vessel with parts that you don't have!
+
+Also, if a player launch a vessel that have parts not listed here he will be sent to KSC and a popup listing the invalid parts will appear
+
+```XML
+<AllowedParts>
+  <string>StandardCtrlSrf</string>
+</AllowedParts>
 ```
