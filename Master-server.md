@@ -13,7 +13,8 @@ Once a *client* choose a *LMP server*, the *master server* **introduce** each ot
 It would be nice to have at least 5 servers as it will allow full-time support in case a master server is down, but to do that we need people that can have a computer turned on 24h and with an specific port open.  
 If you are willing to contribute as a *master server* please let me know either by opening an issue o by a push request to that file so I can list you and the clients can query your computer.
 
-Also, a master server can respond to GET requests on a given TCP port (default is 8701 TCP) so you can list the servers in a website. You can specify how many GET requests you accept per millisecond in the flood control parameter (500 by default)
+Also, a master server can respond to GET requests on a given TCP port (default is 8701 TCP) and return the servers as JSON so you can list the servers in a website. Example: http://yourip:8701
+You can also see a formatted list at http://yourip:8701/servers
 
 
 
