@@ -10,8 +10,8 @@
 * [Troubleshooting](./Troubleshooting)
 * [Parts syncronization](./Parts-syncronization)
 ### Server
-* [Mod file](./Mod-file)
 * [Create a server](./Create-a-server)
+* [Mod file](./Mod-file)
 ### International
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
