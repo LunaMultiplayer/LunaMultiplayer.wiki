@@ -7,10 +7,11 @@
 * [Get latest nightly build](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
-* [Create a server](./Create-a-server)
 * [Troubleshooting](./Troubleshooting)
 * [Parts syncronization](./Parts-syncronization)
+### Server
 * [Mod file](./Mod-file)
+* [Create a server](./Create-a-server)
 ### International
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
