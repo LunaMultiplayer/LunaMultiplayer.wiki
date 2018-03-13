@@ -1,7 +1,7 @@
 1: Download the latest mono by following [this guide](http://www.mono-project.com/download/stable/#download-lin-raspbian)  
 2: Get "screen" `sudo apt-get install screen`  
 3: Create the following commands in the `etc/rc.local` file  
-You might need to edit in nano and with sudo. That would be: `sudo nano /etc/rc.local`  ## 
+You might need to edit in nano and with sudo. That would be: `sudo nano /etc/rc.local` 
 
 ```
 sudo su pi -c "/usr/bin/screen -dmS MasterServer /home/pi/Desktop/AutorunMSNightly.sh" &
