@@ -1,4 +1,4 @@
-First of all get the version you want by reading: **[How to get the latest version of LMP](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-get-the-latest-version-of-LMP)**
+First of all get the version you want by reading: **[How to get the latest stable version of LMP](./How-to-get-the-latest-version-of-LMP)** or **[How to get the latest nightly version of LMP](./How-to-get-nightly-builds)**
 
 Once you've downloaded the desired version, you will see 2 folders in the .zip file.
 
