@@ -4,7 +4,7 @@
 * [Wiki Home](./)
 * [History](./History)
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
-* [Get latest nightly build](./How-to-get-nightly-builds)
+* [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
 * [Troubleshooting](./Troubleshooting)
