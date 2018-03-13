@@ -3,6 +3,8 @@ This build is more updated than the latest stable release but it might contain n
 
 This manual describes how to **manually** get a build from appveyor, alternatively, you can get it from "Scott the bot" in the **#build-updates** channel of our [Discord](https://discord.gg/S6bQR5q) server which is far more easy
 
+Also you can use the automatic update of [this repo](https://github.com/LunaMultiplayer/LunaMultiplayerUpdater)
+
 ------
 
 1) Go to [this website](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master) and follow this steps:
