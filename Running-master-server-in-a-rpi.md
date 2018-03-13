@@ -34,7 +34,7 @@ sleep 30s
 done
 ```
 Give them run permissions with   
-`chmod +x /home/pi/Desktop/AutorunMSNightly.sh`
+`chmod +x /home/pi/Desktop/AutorunMSNightly.sh`  
 `chmod +x /home/pi/Desktop/AutorunMS.sh`
 
 5: Download Master server and drop them in a desktop folder called MSNightly and another one called MS  
