@@ -25,6 +25,6 @@ Also you can use the automatic update of [this repo](https://github.com/LunaMult
 
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/3.png "Step3")
 
-6) Once you've downloaded the file, follow the [installation manual](../How-to-install-LMP) to put the files where they belong
+6) Once you've downloaded the file, follow the [installation manual](./How-to-install-LMP) to put the files where they belong
 
 7) If you find a bug while testing, please be sure to report them trough the [issues](../../issues) page
