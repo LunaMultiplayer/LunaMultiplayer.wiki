@@ -38,3 +38,4 @@ chmod +x /home/pi/Desktop/AutorunMSNightly.sh
 chmod +x /home/pi/Desktop/AutorunMS.sh
 
 5: Download Master server and drop them in a desktop folder called MSNightly and another one called MS
+6: Now after reboot (`sudo reboot`) you can see the processes running with `screen -list` and attach to them if needed
