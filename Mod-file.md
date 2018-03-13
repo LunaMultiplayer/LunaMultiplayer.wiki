@@ -16,9 +16,9 @@ This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` 
 
 In this section you can specify mandatory plugins that every client must have. 
 You can also specify:
-- The SHA256 hash of the file if you want to force the clients to have a specific version but that is optional
-To generate this hash you can go to [https://md5file.com/calculator](https://md5file.com/calculator) or press the button in the option screen and generate a mod file with the SHA values
-- A link to download this mod
+- The SHA256 hash of the file if you want to force the clients to have a specific version but that is optional.  
+To generate this hash you can go to [https://md5file.com/calculator](https://md5file.com/calculator) or generate a mod file within KSP in the LMP-options screen
+- A link to download the described mod
 - Some comment to display to users who don't have this mod
 
 Example:
@@ -28,7 +28,7 @@ Example:
     <Text>Version: 1.4.7.2 You need this mod because in our server we love it!</Text>
     <FilePath>gcmonitor/KSPUIHelper.dll</FilePath>
     <Sha>18-26-C5-88-E7-EB-E8-DC-A2-1C-F2-BD-B7-73-24-9B-CF-D9-9F-E1-03-91-D2-04-B6-EC-9E-44-BD-9B-46-99</Sha>
-    <Link>http://www.google.com</Link>
+    <Link>http://www.curse.com/supermodforKSP/download</Link>
   </MandatoryDllFile>
   <MandatoryDllFile>
     <FilePath>gcmonitor/GCMonitor.dll</FilePath>
