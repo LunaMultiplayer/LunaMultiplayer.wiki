@@ -16,5 +16,5 @@ If you are willing to contribute as a *master server* please let me know either 
 Also, a master server can respond to GET requests on a given TCP port (default is 8701 TCP) and return the servers as JSON so you can list the servers in a website. Example: http://yourip:8701
 You can also see a formatted list at http://yourip:8701/servers
 
-
+Bear in mind that master servers are version dependant, so only clients and servers **at the same version** will work. Therefore if you want to run a master server and keep it updated with the latest **nightly** version use the parameter `/nightly`. Otherwise the master server should update automatically once a new github release is available and run the latest **stable** version
 
