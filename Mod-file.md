@@ -5,14 +5,14 @@ Whenever a client connects to a server it gets the mod file info from it. If the
 
 ### Mod control file sections
 
----
+------------------------------------------------------------------------------------------
 
 This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` list and that are NOT in the `ForbiddenPlugins`
 
 ```XML
 <AllowNonListedPlugins>true</AllowNonListedPlugins>
 ```
----
+------------------------------------------------------------------------------------------
 
 This section allows to specify required expansions
 
@@ -21,7 +21,7 @@ This section allows to specify required expansions
     <string>MakingHistory</string>
   </RequiredExpansions>
 ```
----
+------------------------------------------------------------------------------------------
 
 In this section you can specify mandatory plugins that every client must have. 
 You can also specify:
@@ -44,7 +44,7 @@ Example:
   </MandatoryDllFile>
 </MandatoryPlugins>
 ```
----
+------------------------------------------------------------------------------------------
 
 Here you can list the forbidden plugins. People with those mods won't be able to connect to your server
 
@@ -54,13 +54,50 @@ Example:
   <ForbiddenDllFile>
     <Text>I hate this mod! do not use it around my server!</Text>
     <FilePath>examplemodfolder/mod.dll</FilePath>
-  <ForbiddenDllFile>
+  </ForbiddenDllFile>
   <ForbiddenDllFile>
     <FilePath>examplemodfolder2/mod2.dll</FilePath>
-  <ForbiddenDllFile>
+  </ForbiddenDllFile>
 </ForbiddenPlugins>
 ```
----
+------------------------------------------------------------------------------------------
+
+Here you can list the mandatory parts. People without those parts won't be able to connect to your server
+
+Example:
+```XML
+<MandatoryParts>
+  <MandatoryPart>
+    <Text>I love this part!!</Text>
+    <PartName>superpart1</PartName>
+    <Link>http://www.curse.com/superpart/download</Link>
+  </MandatoryPart>
+  <MandatoryPart>
+    <Text>This part is cool too</Text>
+    <PartName>superpart2</PartName>
+  </MandatoryPart>
+  <MandatoryPart>
+    <PartName>superpart3</PartName>
+  </MandatoryPart>
+</MandatoryParts>
+```
+------------------------------------------------------------------------------------------
+
+Here you can list the forbidden parts. People with those parts won't be able to connect to your server
+
+Example:
+```XML
+<ForbiddenParts>
+  <ForbiddenPart>
+    <Text>I hate this part! do not use it around my server!</Text>
+    <PartName>hatedpart1</PartName>
+  </ForbiddenPart>
+  <ForbiddenPart>
+    <PartName>hatedpart2</PartName>
+  </ForbiddenPart>
+</ForbiddenParts>
+```
+------------------------------------------------------------------------------------------
 
 Finally here you can specify the allowed parts on the server. Bear in mind that if a player does not have a part in his game that is listed here he **WILL NOT see that vessel** as you can't load a vessel with parts that you don't have!
 
