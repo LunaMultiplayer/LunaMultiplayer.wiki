@@ -14,6 +14,15 @@ This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` 
 ```
 ---
 
+This section allows to specify required expansions
+
+```XML
+  <RequiredExpansions>
+    <string>MakingHistory</string>
+  </RequiredExpansions>
+```
+---
+
 In this section you can specify mandatory plugins that every client must have. 
 You can also specify:
 - The SHA256 hash of the file if you want to force the clients to have a specific version but that is optional.  
