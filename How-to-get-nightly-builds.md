@@ -1,9 +1,7 @@
 Every time a developer pushes some code to this repo a new build is triggered in [Appveyor](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master).
 This build is more updated than the latest [stable release](./How-to-get-the-latest-version-of-LMP) but it might contain new bugs
 
-This manual describes how to **manually** get a build from appveyor, alternatively, you can get it from "Scott the bot" in the **#build-updates** channel of our [Discord](https://discord.gg/S6bQR5q) server which is far more easy
-
-Also you can use the automatic update of [this repo](https://github.com/LunaMultiplayer/LunaMultiplayerUpdater)
+This manual describes how to **manually** get a build from appveyor, alternatively, you can use the automatic updater of [this repo](https://github.com/LunaMultiplayer/LunaMultiplayerUpdater)
 
 ------
 
