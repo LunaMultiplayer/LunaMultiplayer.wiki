@@ -19,7 +19,7 @@ This manual describes how to **manually** get a build from appveyor, alternative
 
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/2.png "Step2")
 
-5) Now download the .zip file that contains the latest build. It doesn't matter wich file you download as both are the same, the only difference is that the first one contains the build number and will be easier to identify if you've downloaded several versions.
+5) Now download the .zip file that contains the latest build. 
 
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/3.png "Step3")
 
