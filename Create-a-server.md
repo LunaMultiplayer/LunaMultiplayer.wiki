@@ -7,3 +7,4 @@
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
+- Settings are stored in the file `Config/Settings.xml`
