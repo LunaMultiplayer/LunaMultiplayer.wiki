@@ -3,7 +3,7 @@
 LMP uses a system called "[Nat punchthrough](./Nat-punchthrough)" in order to connect clients and servers.
 This system allows people to host LMP games and become a **server** without having to open specific ports in their routers.
 
-Basically the standard *LMP servers* anounce themselves to a *master server* at a minimum interval of 5 seconds and *clients* ask that *master server* what *LMP servers* are available (you can configure the max requests per millisecond, default is 500).
+Basically the standard *LMP servers* anounce themselves to a *master server* at a minimum interval of 5 seconds and *clients* ask that *master server* what *LMP servers* are available.
 
 Once a *client* choose a *LMP server*, the *master server* **introduce** each other so they are connected. After they are introduced the *master server* leaves and data flows directly between *client* and the *LMP server*
 
