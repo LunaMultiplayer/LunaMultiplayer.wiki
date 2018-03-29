@@ -6,9 +6,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 
 ### General:
 
-- Currently we only support sandbox mode.
-- Mod control has not been tested and there might be issues when playing with mods.
-- Still there's not an api support for other mods.
+- There might be issues when playing with mods.
 - Interpolation is half supported but still not finished.
 
 ### Server:
