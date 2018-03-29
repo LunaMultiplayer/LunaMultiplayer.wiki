@@ -2,7 +2,7 @@ When you install LMP mod correctly (Info here **[LMP Installation](https://githu
 
 We recomend to set up your username first, because you will be recognized by it on the servers.
 
-By clicking add, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers. Here you can see all running servers with information about their settings.
+By clicking +, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers icon. Here you can see all running servers with information about their settings.
 
 Options button let you set up name color, keybinding, basic settings and other mods control.
 Interpolation is in testing phase and it can cause serious issues, we recomend to set it off.
