@@ -6,5 +6,6 @@
 - If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port or put your local IP address in the DMZ alternatively.
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
-- If you want to connect manually to your own server use the loopback IP: 127.0.0.1
+- If you host locally and want to connect, you should use your localhost IP: 127.0.0.1
+Your friends should use your public IP or the master server (with the server name) to connect.
 - Settings are stored in the file `Config/Settings.xml`
