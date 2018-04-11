@@ -1,3 +1,19 @@
+### Instructions:
+
+1. Download the latest release (or nightly alternatively)  
+https://github.com/LunaMultiplayer/LunaMultiplayer/releases
+2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
+3. Windows: Start the 'Server.exe'
+3. Linux: You need the latest 'mono' version and start the server with 'mono Server.exe'  
+https://www.mono-project.com/download/stable/#download-lin
+4. Windows: Stop the server with closing the 'Server.exe' application.
+4. Linux: To stop the server, kill the process with Ctrl + C
+5. You can now change the server configuration (Config/Settings.xml) and start again.
+6. To connect you need the LMPClient installed (move the folder 'LunaMultiplayer' inside your KSP GameData folder)
+7. If you host the server and want to connect on the same machine you should use your local IP: **127.0.0.1**
+7. All other client's can connect through the master server (if enabled you can search for the name of the server) or you can connect through the public IP address of the server (maybe needs port forwarding).
+8. Have fun!
+
 ### Important notes:
 
 - Do **not** put the LMPServer folder inside the GameData folder of KSP
