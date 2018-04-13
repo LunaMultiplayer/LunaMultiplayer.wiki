@@ -42,4 +42,4 @@ Add the following bold lines:
 @xscreensaver --splash  
 point-rpi  
 
-7: Now after reboot (`sudo reboot`) you can see the processes running with `screen -list` and attach to them if needed
+7: Now after reboot (`sudo reboot`) process will start
