@@ -1,16 +1,5 @@
 1: Download the latest mono by following [this guide](http://www.mono-project.com/download/stable/#download-lin-raspbian)  
-2: Get "screen" `sudo apt-get install screen`  
-3: Create the following commands in the `etc/rc.local` file  
-You might need to edit in nano and with sudo. That would be: `sudo nano /etc/rc.local` 
-
-```
-sudo su pi -c "/usr/bin/screen -dmS MasterServer /home/pi/Desktop/AutorunMSNightly.sh" &
-sudo su pi -c "/usr/bin/screen -dmS MasterServerNightly /home/pi/Desktop/AutorunMS.sh" &
-
-exit 0
-```
-Then press Control+X to exit and Enter twice  
-4: Create the following files in desktop:  
+2: Create the following files in desktop:  
 
 AutorunMSNightly.sh
 ```
@@ -38,4 +27,19 @@ Give them run permissions with
 `chmod +x /home/pi/Desktop/AutorunMS.sh`
 
 5: Download Master server and drop them in a desktop folder called MSNightly and another one called MS  
-6: Now after reboot (`sudo reboot`) you can see the processes running with `screen -list` and attach to them if needed
+6: Add the following 2 lines into the file: `/home/pi/.config/lxsession/LXDE-pi/autostart`
+
+You might need to run  
+`sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`  
+to edit it
+
+Add the following bold lines:
+
+@lxpanel --profile LXDE-p  
+@pcmanfm --desktop --profile LXDE  i  
+**@lxterminal -e /home/pi/Desktop/AutorunMS.sh**  
+**@lxterminal -e /home/pi/Desktop/AutorunMSNight.sh**  
+@xscreensaver --splash  
+point-rpi  
+
+7: Now after reboot (`sudo reboot`) you can see the processes running with `screen -list` and attach to them if needed
