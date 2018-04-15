@@ -12,6 +12,7 @@
 ### Server
 * [Create a server](./Create-a-server)
 * [Mod file](./Mod-file)
+* [Custom difficulty](./Set-custom-difficulty-server)
 ### International
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
