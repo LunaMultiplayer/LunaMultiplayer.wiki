@@ -1,0 +1,12 @@
+1) Close the server if it's already running
+2) Open Settings.xml file and set GameDifficulty to "Custom"
+
+```XML
+  <!--Specify the gameplay difficulty of the server. Values: Easy, Normal, Moderate, Hard, Custom-->
+  <GameDifficulty>Custom</GameDifficulty>
+```
+3) Start the server again  
+4) Close the server  
+5) Next to the `Settings.xml` file you should now have a `GameplaySettings.xml` file  
+6) Edit the `GameplaySettings.xml` file as you want  
+7) Start the server again  
