@@ -75,20 +75,16 @@ lxterminal -e /home/pi/Desktop/AutorunMSNightly.sh
 
 1: Install XRDP `sudo apt-get install xrdp`  
 2: Run `sudo nano /etc/xrdp/xrdp.ini`  
-3: Create the following entry ABOVE the [Xorg] entry and remove the old [vnc-any] entry
+3: Create the following entry ABOVE the [Xorg] entry
 
 ```
-[vnc-any]
-name=vnc-any
+[X11vnc]
+name=X11vnc
 lib=libvnc.so
-ip=ask127.0.0.1
-port=ask5900
+ip=127.0.0.1
+port=5900
 username=na
 password=ask
-#pamusername=asksame
-#pampassword=asksame
-#pamsessionmng=127.0.0.1
-#delay_ms=2000
 ```
 
 4: Now you can use windows remote desktop
