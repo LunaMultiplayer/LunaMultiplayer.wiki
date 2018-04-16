@@ -1,7 +1,8 @@
 1: Download the latest mono by following [this guide](http://www.mono-project.com/download/stable/#download-lin-raspbian)  
 2: Create the following files in desktop:  
+Those scripts will restart MasterServer even if there's an error and after an update  
 
-AutorunMSNightly.sh
+#### AutorunMSNightly.sh
 ```
 #!/bin/bash
 cd /home/pi/Desktop/MSNightly
@@ -12,7 +13,7 @@ sleep 30s
 done
 ```
 
-AutorunMS.sh  
+#### AutorunMS.sh  
 ```
 #!/bin/bash
 cd /home/pi/Desktop/MSNightly
@@ -22,29 +23,24 @@ mono /home/pi/Desktop/MS/MasterServer.exe
 sleep 30s
 done
 ```
-Give them run permissions with   
+
+3: Give them run permissions with   
 `chmod +x /home/pi/Desktop/AutorunMSNightly.sh`  
 `chmod +x /home/pi/Desktop/AutorunMS.sh`
 
-Those files will restart MasterServer even if there's an error
+4: Download Master server and drop them in a desktop folder called MSNightly and another one called MS  
+5: Run the command `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`  
 
-5: Download Master server and drop them in a desktop folder called MSNightly and another one called MS  
-6: Add the following 2 lines into the file: `/home/pi/.config/lxsession/LXDE-pi/autostart`
-
-You might need to run  
-`sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`  
-to edit it
-
-Add the following bold lines:
+Add the following bold lines and save:
 
 @lxpanel --profile LXDE-p  
 @pcmanfm --desktop --profile LXDE  i  
 **@lxterminal -e /home/pi/Desktop/AutorunMS.sh**  
-**@lxterminal -e /home/pi/Desktop/AutorunMSNight.sh**  
+**@lxterminal -e /home/pi/Desktop/AutorunMSNightly.sh**  
 @xscreensaver --splash  
 point-rpi  
 
-7: Now after reboot (`sudo reboot`) process will start
+6: Now after reboot (`sudo reboot`) process will start
 
 ---
 
