@@ -50,9 +50,9 @@ point-rpi
 
 ### If you need to setup a VNC:
 
-1: Download X11VNC: `sudo apt-get install x11vnc`
-2: Edit the file /boot/config.txt with: `sudo nano /boot/config.txt`
-3: Write the following at the bottom. This will make VNC work in a good resolution.
+1: Download X11VNC: `sudo apt-get install x11vnc`  
+2: Edit the file /boot/config.txt with: `sudo nano /boot/config.txt`  
+3: Write the following at the bottom. This will make VNC work in a good resolution.  
 
 ```
 hdmi_force_hotplug=1
@@ -62,7 +62,7 @@ hdmi_mode=34
 ```
 Other video modes can be found [here](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md)
 
-4: Write the bold line into the autostart file:
+4: Write the bold line into the autostart file:  
 
 @lxpanel --profile LXDE-pi  
 @pcmanfm --desktop --profile LXDE-pi  
