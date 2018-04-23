@@ -5,10 +5,10 @@ Those scripts will restart MasterServer even if there's an error and after an up
 #### AutorunMSNightly.sh
 ```
 #!/bin/bash
-cd /home/pi/Desktop/MSNightly
+cd /home/pi/Desktop/MasterServerNightly
 while :
 do
-mono /home/pi/Desktop/MSNightly/MasterServer.exe /nightly /p:8750 /g:8751
+mono /home/pi/Desktop/MasterServerNightly/MasterServer.exe /nightly /p:8750 /g:8751
 sleep 30s
 done
 ```
@@ -16,10 +16,10 @@ done
 #### AutorunMS.sh  
 ```
 #!/bin/bash
-cd /home/pi/Desktop/MSNightly
+cd /home/pi/Desktop/MasterServer
 while :
 do
-mono /home/pi/Desktop/MS/MasterServer.exe
+mono /home/pi/Desktop/MasterServer/MasterServer.exe
 sleep 30s
 done
 ```
