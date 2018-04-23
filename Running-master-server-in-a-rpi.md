@@ -2,18 +2,6 @@
 2: Create the following files in desktop:  
 Those scripts will restart MasterServer even if there's an error and after an update  
 
-#### AutorunMSNightly.sh
-```
-#!/bin/bash
-
-cd /home/pi/Desktop/MasterServerNightly
-while :
-do
-mono /home/pi/Desktop/MasterServerNightly/MasterServer.exe
-sleep 30s
-done
-```
-
 #### AutorunMS.sh  
 ```
 #!/bin/bash
@@ -21,6 +9,18 @@ cd /home/pi/Desktop/MasterServer
 while :
 do
 mono /home/pi/Desktop/MasterServer/MasterServer.exe
+sleep 30s
+done
+```
+
+#### AutorunMSNightly.sh
+```
+#!/bin/bash
+
+cd /home/pi/Desktop/MasterServerNightly
+while :
+do
+mono /home/pi/Desktop/MasterServerNightly/MasterServer.exe /nightly /p:8750 /g:8751
 sleep 30s
 done
 ```
