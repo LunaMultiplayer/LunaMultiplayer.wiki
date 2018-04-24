@@ -55,3 +55,4 @@ Also bear in mind that the `<Interval>` field must be specified in **millisecond
 - The custom XML is read just when you start KSP and the loading screen is rendered.
 - If there's any error while reading the XML file the whole module customization will be ignored and an error will be shown in the log.
 - If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/Client/ModuleStore/XML/), feel free to add customizations for mod part modules aswell or bundle them with your mod
+- Feel free to check out existing module customizations if you need more examples
