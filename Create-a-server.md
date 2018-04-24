@@ -16,7 +16,7 @@ you can get the latest version of mono [here](https://www.mono-project.com/downl
 8. Have fun!
 
 ### Important notes:
-
+- Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping in the server browser of KSP
 - Do **not** put the LMPServer folder inside the GameData folder of KSP
 - Port 8800 is the default **UDP** port on LMP but it can be changed in the settings file.
 - You don't need to open ports unless you want that the clients connect to your server manually without the use of a master server
