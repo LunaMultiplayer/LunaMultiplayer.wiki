@@ -4,7 +4,7 @@ First of all make sure that the "Tools for Unity" is installed in your VS2017. Y
 
 2- Open a command prompt in that directory (shift + right click in the empty space of the explorer and select "open command window here".  
 - Enter the command `mklink /J KSP_x64_Dbg_Data KSP_x64_Data` in the command window.  
-- You will now have a KSP_x64_Dbg_Data that points to the stock KSP_x64_Data.
+- Check that you now have a KSP_x64_Dbg_Data folder that points to the stock KSP_x64_Data folder.
 
 3- Put the PlayerConnectionConfigFile in the KSP_x64_Data directory (it makes the mono debugger starts its listening port)
 
