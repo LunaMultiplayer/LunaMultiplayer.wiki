@@ -1,6 +1,6 @@
 First of all make sure that the "Tools for Unity" is installed in your VS2017. You can do it by selecting the "Game development with Unity" node in the visual studio installer, also you can uncheck the "Unity XXXX 64-bit Editor" in the right panel to save some space
 
-1- Copy KSP_x64_Dbg.exe from the folder `LunaMultiPlayer\External\DebugLMP` to your root KSP directory (C:\Kerbal Space Program\)
+1- Copy KSP_x64_Dbg.exe from the folder `LunaMultiPlayer\External\DebugLMP` to your root KSP directory, next to the KSP.exe
 
 2- Open a command prompt in that directory (shift + right click in the empty space of the explorer and select "open command window here".  
 - Enter the command `mklink /J KSP_x64_Dbg_Data KSP_x64_Data` in the command window.  
