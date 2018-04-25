@@ -3,7 +3,7 @@ LMP uses the following libraries:
 ### Common:
 - [Lidgren](https://github.com/lidgren/lidgren-network-gen3)
 - [DotNetZip](https://github.com/haf/DotNetZip.Semverd) - [Nuget](https://www.nuget.org/packages/DotNetZip)
-- [JsonFx](https://github.com/jsonfx/jsonfx) - [Nuget](https://www.nuget.org/packages/JsonFx)
+- [JsonFx (Unity)](https://github.com/jimrogerz/unity-jsonfx)
 
 ### Client:
 - [TPL](https://www.nuget.org/packages/TaskParallelLibrary)
