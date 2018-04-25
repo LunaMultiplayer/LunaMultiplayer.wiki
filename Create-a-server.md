@@ -1,16 +1,16 @@
 ### Instructions:
 
-1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP)
+1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP).
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
  - Linux: You need the latest 'mono' version and start the server with 'mono Server.exe'  
-you can get the latest version of mono [here](https://www.mono-project.com/download/stable/#download-lin)
+you can get the latest version of mono [here](https://www.mono-project.com/download/stable/#download-lin).
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
- - Linux: To stop the server, kill the process with **Ctrl + C**
+ - Linux: To stop the server, kill the process with **Ctrl + C**.
 5. You can now change the server configuration (Config/Settings.xml) and start again.
-6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP)
+6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
 7. The other clients can connect through the master server (if enabled) or they can connect manually using your public IP address. Bear in mind that you will need to open a specific port.
 8. Have fun!
