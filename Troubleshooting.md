@@ -7,7 +7,6 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 ### General:
 
 - There might be issues when playing with mods.
-- Interpolation is half supported but still not finished.
 
 ### Server:
 
