@@ -16,4 +16,4 @@ LMP uses the following libraries:
 - [LiteDB](http://www.litedb.org) - [Repo](https://github.com/mbdavid/LiteDB) - [Nuget](https://www.nuget.org/packages/LiteDB)
 
 ### Master Server:
-- [µHttpSharp](https://github.com/Code-Sharp/uHttpSharp) - [Nuget](https://www.nuget.org/packages/uHttpSharp)
+- [µHttpSharp](https://github.com/Code-Sharp/uHttpSharp) - [Nuget (outdated)](https://www.nuget.org/packages/uHttpSharp)
