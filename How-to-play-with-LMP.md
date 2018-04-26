@@ -1,5 +1,7 @@
 After you've installed LMP correctly (**[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and you've started KSP, you should see a new window in the main menu. 
 
+We recomend to set up your username first, because you will be recognized by it on the servers.
+
 ### Main screen
 
 | Icon          | Description  |
@@ -31,10 +33,3 @@ After you've installed LMP correctly (**[LMP Installation](https://github.com/ga
 | ![Restart](../blob/master/Client/Resources/Icons/restartserverBig.png?raw=true) | Restarts the server |
 | ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kicks selected player |
 | ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Bans selected player |
-
-We recomend to set up your username first, because you will be recognized by it on the servers.
-
-By clicking +, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers icon. Here you can see all running servers with information about their settings.
-
-Options button let you set up your color, basic settings and other mods control.
-You can also generate universe world for your server with the corresponding button.
