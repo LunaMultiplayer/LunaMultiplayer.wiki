@@ -10,6 +10,17 @@ After you've installed LMP correctly (**[LMP Installation](https://github.com/ga
 | ![Add](../blob/master/Client/Resources/Icons/plus.png?raw=true) | Adds a custom server |
 | ![Delete](../blob/master/Client/Resources/Icons/delete.png?raw=true) | Deletes a custom server |
 
+### Once connected
+
+| Icon          | Description  |
+| ------------- |:-------------:|
+| ![Chat](../blob/master/Client/Resources/Icons/chatRed.png?raw=true) | Opens the chat screen |
+| ![Craft library](../blob/master/Client/Resources/Icons/rocketRed.png?raw=true) | Opens the craft library  |
+| ![Screenshot library](../blob/master/Client/Resources/Icons/cameraRed.png?raw=true) | Opens the screenshot library |
+| ![Admin](../blob/master/Client/Resources/Icons/admin.png?raw=true) | Opens the admin panel (if enabled) |
+| ![Disconnect](../blob/master/Client/Resources/Icons/disconnect.png?raw=true) | Disconnects from the server |
+| ![Sync](../blob/master/Client/Resources/Icons/sync.png?raw=true) | Syncs your subspace to the player subspace |
+
 We recomend to set up your username first, because you will be recognized by it on the servers.
 
 By clicking +, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers icon. Here you can see all running servers with information about their settings.
