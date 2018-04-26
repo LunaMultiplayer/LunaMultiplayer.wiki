@@ -12,10 +12,6 @@
 * [Create a server](./Create-a-server)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
-### International
-* [Справочник](./Справочник)
-* [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
-* [Как начать играть](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Как-начать-играть)
 ### Development
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
@@ -31,3 +27,7 @@
 * [Timewarp](./Timewarp)
 * [Performance](./Performance-tests)
 * [Acknowledgements](./Acknowledgements)
+### International
+* [Справочник](./Справочник)
+* [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
+* [Как начать играть](./Как-начать-играть)
