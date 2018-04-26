@@ -1,7 +1,7 @@
 Every time a developer pushes some code to this repo a new build is triggered in [Appveyor](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master).
 This build is more updated than the latest [stable release](./How-to-get-the-latest-version-of-LMP) but it might contain new bugs
 
-This manual describes how to **manually** get a build from appveyor, alternatively, you can use the automatic updater of [this repo](https://github.com/LunaMultiplayer/LunaMultiplayerUpdater)
+This manual describes how to **manually** get a build from appveyor, alternatively, you can use the automatic updater of [this repo](../../../../LunaMultiplayer/LunaMultiplayerUpdater)
 
 ------
 
@@ -13,15 +13,15 @@ This manual describes how to **manually** get a build from appveyor, alternative
 - DEBUG builds include more detailed information  about what's running on LMP and should be the preferred selection.
 - RELEASE builds have more simple UI and are intended for final releases to the public and non beta testers
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/1.png "Step1")
+![Step1](../blob/master/Documentation/Betatesters/1.png?raw=true)
 
 4) Once you've selected the configuration, press the "ARTIFACTS" button
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/2.png "Step2")
+![Step2](../blob/master/Documentation/Betatesters/2.png?raw=true)
 
 5) Now download the .zip file that contains the latest build. 
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/Betatesters/3.png "Step3")
+![Step3](../blob/master/Documentation/Betatesters/3.png?raw=true)
 
 6) Once you've downloaded the file, follow the [installation manual](./How-to-install-LMP) to put the files where they belong
 
