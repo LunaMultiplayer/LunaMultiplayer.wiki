@@ -10,7 +10,7 @@ After you've installed LMP correctly (**[LMP Installation](https://github.com/ga
 | ![Add](../blob/master/Client/Resources/Icons/plus.png?raw=true) | Adds a custom server |
 | ![Delete](../blob/master/Client/Resources/Icons/delete.png?raw=true) | Deletes a custom server |
 
-### Once connected
+### In-game icons
 
 | Icon          | Description  |
 | ------------- |:-------------:|
