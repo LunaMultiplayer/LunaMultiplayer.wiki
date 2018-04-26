@@ -22,6 +22,16 @@ After you've installed LMP correctly (**[LMP Installation](https://github.com/ga
 | ![Settings](../blob/master/Client/Resources/Icons/settings.png?raw=true) | Change settings |
 | ![Sync](../blob/master/Client/Resources/Icons/sync.png?raw=true) | Syncs your subspace to the player subspace |
 
+### Admin panel
+
+| Icon          | Description  |
+| ------------- |:-------------:|
+| ![Dekessler](../blob/master/Client/Resources/Icons/dekesslerBig.png?raw=true) | Runs a dekessler |
+| ![Nuke](../blob/master/Client/Resources/Icons/nukeBig.png?raw=true) | Nukes KSC  |
+| ![Restart](../blob/master/Client/Resources/Icons/restartserverBig.png?raw=true) | Restarts the server |
+| ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kicks selected player |
+| ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Bans selected player |
+
 We recomend to set up your username first, because you will be recognized by it on the servers.
 
 By clicking +, you can add servers manually, name them and set IP adress and port. Better way to connect to servers is by clicking servers icon. Here you can see all running servers with information about their settings.
