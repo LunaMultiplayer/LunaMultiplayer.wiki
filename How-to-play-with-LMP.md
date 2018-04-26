@@ -1,10 +1,12 @@
 After you've installed LMP correctly (**[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and you've started KSP, you should see a new window in the main menu. 
 
-
+### Main screen
 | Icon          | Description  |
 | ------------- |:-------------:|
+| ![ConnectButton](../blob/master/Client/Resources/Icons/connectBig.png?raw=true) | **Manually** connect to a server |
+| ![SettingsButton](../blob/master/Client/Resources/Icons/settingsBig.png?raw=true) | Change settings |
 | ![ServerButton](../blob/master/Client/Resources/Icons/serverBig.png?raw=true) | List available servers |
-| ![ConnectButton](../blob/master/Client/Resources/Icons/connectBig.png?raw=true) | Connect |
+
 
 
 We recomend to set up your username first, because you will be recognized by it on the servers.
