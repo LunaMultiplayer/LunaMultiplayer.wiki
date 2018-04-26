@@ -1,4 +1,4 @@
-After you've installed LMP correctly (Info here **[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and you've started KSP, you should see a new window in the main menu. 
+After you've installed LMP correctly (**[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and you've started KSP, you should see a new window in the main menu. 
 
 We recomend to set up your username first, because you will be recognized by it on the servers.
 
