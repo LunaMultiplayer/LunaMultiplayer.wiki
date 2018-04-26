@@ -1,17 +1,17 @@
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
 
 ### Main
-* [History](./History)
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
 * [Troubleshooting](./Troubleshooting)
-* [Parts syncronization](./Parts-syncronization)
 ### Server
 * [Create a server](./Create-a-server)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
+### Advanced features
+* [Parts syncronization](./Parts-syncronization)
 ### Development
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
@@ -24,6 +24,7 @@
 ### Testing
 * [Guidelines](./Beta-testing)
 ### Misc
+* [History](./History)
 * [Timewarp](./Timewarp)
 * [Performance](./Performance-tests)
 * [Acknowledgements](./Acknowledgements)
