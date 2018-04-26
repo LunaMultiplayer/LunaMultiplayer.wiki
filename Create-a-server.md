@@ -9,7 +9,7 @@ you can get the latest version of mono [here](https://www.mono-project.com/downl
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
  - Linux: To stop the server, kill the process with **Ctrl + C**.
-5. You can now change the server configuration (Config/Settings.xml) and start again.
+5. You can now change the server configuration (Config/*.xml files) and start again.
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
 7. The other clients can connect through the master server (if enabled) or they can connect manually using your public IP address. Bear in mind that you will need to open a specific port.
