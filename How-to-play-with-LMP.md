@@ -9,27 +9,27 @@ We recomend to set up your username first, because you will be recognized by it 
 | ![Connect](../blob/master/Client/Resources/Icons/connectBig.png?raw=true) | **Manually** connect to a custom server |
 | ![Settings](../blob/master/Client/Resources/Icons/settingsBig.png?raw=true) | Change settings |
 | ![Servers](../blob/master/Client/Resources/Icons/serverBig.png?raw=true) | List available servers |
-| ![Add](../blob/master/Client/Resources/Icons/plus.png?raw=true) | Adds a custom server |
-| ![Delete](../blob/master/Client/Resources/Icons/delete.png?raw=true) | Deletes a custom server |
+| ![Add](../blob/master/Client/Resources/Icons/plus.png?raw=true) | Add a custom server |
+| ![Delete](../blob/master/Client/Resources/Icons/delete.png?raw=true) | Delete a custom server |
 
 ### In-game icons
 
 | Icon          | Description  |
 | ------------- |:-------------:|
-| ![Chat](../blob/master/Client/Resources/Icons/chatRed.png?raw=true) | Opens the chat screen |
-| ![Craft library](../blob/master/Client/Resources/Icons/rocketRed.png?raw=true) | Opens the craft library  |
-| ![Screenshot library](../blob/master/Client/Resources/Icons/cameraRed.png?raw=true) | Opens the screenshot library |
-| ![Admin](../blob/master/Client/Resources/Icons/admin.png?raw=true) | Opens the admin panel (if enabled) |
-| ![Disconnect](../blob/master/Client/Resources/Icons/disconnect.png?raw=true) | Disconnects from the server |
+| ![Chat](../blob/master/Client/Resources/Icons/chatRed.png?raw=true) | Open the chat screen |
+| ![Craft library](../blob/master/Client/Resources/Icons/rocketRed.png?raw=true) | Open the craft library  |
+| ![Screenshot library](../blob/master/Client/Resources/Icons/cameraRed.png?raw=true) | Open the screenshot library |
+| ![Admin](../blob/master/Client/Resources/Icons/admin.png?raw=true) | Open the admin panel (if enabled) |
+| ![Disconnect](../blob/master/Client/Resources/Icons/disconnect.png?raw=true) | Disconnect from the server |
 | ![Settings](../blob/master/Client/Resources/Icons/settings.png?raw=true) | Change settings |
-| ![Sync](../blob/master/Client/Resources/Icons/sync.png?raw=true) | Syncs your subspace to the player subspace |
+| ![Sync](../blob/master/Client/Resources/Icons/sync.png?raw=true) | Sync your subspace to the player subspace |
 
 ### Admin panel
 
 | Icon          | Description  |
 | ------------- |:-------------:|
-| ![Dekessler](../blob/master/Client/Resources/Icons/dekesslerBig.png?raw=true) | Runs a dekessler |
-| ![Nuke](../blob/master/Client/Resources/Icons/nukeBig.png?raw=true) | Nukes KSC  |
-| ![Restart](../blob/master/Client/Resources/Icons/restartserverBig.png?raw=true) | Restarts the server |
-| ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kicks selected player |
-| ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Bans selected player |
+| ![Dekessler](../blob/master/Client/Resources/Icons/dekesslerBig.png?raw=true) | Run a dekessler |
+| ![Nuke](../blob/master/Client/Resources/Icons/nukeBig.png?raw=true) | Nuke KSC  |
+| ![Restart](../blob/master/Client/Resources/Icons/restartserverBig.png?raw=true) | Restart the server |
+| ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kick selected player |
+| ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Ban selected player |
