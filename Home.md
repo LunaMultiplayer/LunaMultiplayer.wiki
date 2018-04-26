@@ -5,5 +5,5 @@ Please select a topic from the side bar.
 
 <br><br><br>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png" alt="Logo" height="400" width="400"/>
+  <img src="../blob/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png?raw=true" alt="Logo" height="400" width="400"/>
 </p>
