@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
+![](..blob/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png?raw=true)
 
 ### Main
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
