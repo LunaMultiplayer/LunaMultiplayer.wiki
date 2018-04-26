@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png)
 
-### [Main](./)
+### Main
 * [History](./History)
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
 * [Nightly Version](./How-to-get-nightly-builds)
