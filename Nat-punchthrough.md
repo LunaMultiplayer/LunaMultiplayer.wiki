@@ -14,7 +14,7 @@ How does the router recognize the returning packets and know to let them through
 
 The port is used once again when the router decides which private IP address to put back into the packet before it sends it onto the private network, where your computer will be able to retrieve it. It remembers the port that your computer attached to the very first packet that came from your computer and arrived at the router and keeps a mapping table from that port to the port on the public side of the router that it chose to write into the packet it sent out the public side.
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/NATPunchtrough/nat.png "Nat")
+![NAT](../blob/master/Documentation/NATPunchtrough/nat.png?raw=true)
 
 ### How NAT Punch-through Works
 
@@ -32,15 +32,15 @@ Confusing? It is. Here are some diagrams that illustrate the steps.
 
 Step 1: Keith and Jon’s computers are behind their respective routers and start up Contraption Maker.
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/NATPunchtrough/initial-state.png "Initial state")
+![Initial state](../blob/master/Documentation/NATPunchtrough/initial-state.png?raw=true)
 
 Step 2: Keith starts up the Contraption Maker Server, which registers it with the Contraption Maker master server.
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/NATPunchtrough/game-server-registered-2.png "Game server registered")
+![Game server registered](../blob/master/Documentation/NATPunchtrough/game-server-registered-2.png?raw=true)
 
 Step 3: Jon’s Contraption Maker client requests the list of game servers from the Contraption Maker master server. Then it sends a packet to the master server saying that it wants to connect to Keith’s CM server. The master server sends a packet to Keith’s CM server telling it that Jon’s computer wants to connect to it. The CM server and client both then try to connect to each other, which triggers the routers on both sides to allow the packets through.
 
-![](https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Documentation/NATPunchtrough/game-client-connected.png "Game client connected")
+![Game client connected](../blob/master/Documentation/NATPunchtrough/game-client-connected.png?raw=true)
 
 ### Gotchas
 
