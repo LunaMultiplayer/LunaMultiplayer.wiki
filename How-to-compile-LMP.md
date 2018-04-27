@@ -22,4 +22,4 @@
 12) Once built, the plugin should automatically be updated in your Kerbal Space Program plugins folder.  
     You will need to restart Kerbal Space Program, if it's open.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-compile-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-compile-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
