@@ -26,3 +26,5 @@ you can get the latest version of mono [here](https://www.mono-project.com/downl
 - If you host locally and want to connect, you should use your localhost IP: 127.0.0.1
 Your friends should use your public IP or the master server (with the server name) to connect.
 - Settings are stored in the xml files located in the `Config` folder.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Create_a_server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
