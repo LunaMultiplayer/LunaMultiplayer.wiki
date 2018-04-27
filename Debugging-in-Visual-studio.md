@@ -20,4 +20,4 @@ _http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debuggin
 _Version of unity for KSP 1.4.1: 2017.1.3p1_
 _(https://unity3d.com/es/unity/qa/patch-releases?version=2017.1)_
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Debugging-in-Visual-studio?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Debugging-in-Visual-studio?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
