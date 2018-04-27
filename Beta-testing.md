@@ -12,4 +12,4 @@ In order to help developers to find the error faster, it's important that you ru
 
 4) Launch KSP with the KSP_x64_Dbg.exe
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Beta-testing?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Beta-testing?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
