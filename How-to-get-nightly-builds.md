@@ -27,4 +27,4 @@ This manual describes how to **manually** get a build from appveyor, alternative
 
 7) If you find a bug while testing, please be sure to report them trough the [issues](../../issues) page
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-get-nightly-builds?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-get-nightly-builds?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
