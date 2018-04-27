@@ -5,7 +5,7 @@ This system allows people to host LMP games and become a **server** without havi
 
 Basically the standard *LMP servers* anounce themselves to a *master server* at a minimum interval of 5 seconds and *clients* ask that *master server* what *LMP servers* are available.
 
-Once a *client* choose a *LMP server*, the *master server* **introduce** each other so they are connected. After they are introduced the *master server* leaves and data flows directly between *client* and the *LMP server*
+Once a *client* choose a *LMP server*, the *master server* **introduce** each other so they are connected. After they are introduced the *master server* leaves and data flows directly between *client* and the *LMP server*.
 
 **The *master server* needs to have an open port** (default is 8700 UDP) as otherwise it would not be possible to query or register servers against it.
 
@@ -16,5 +16,6 @@ If you are willing to contribute as a *master server* please let me know either 
 Also, a master server can respond to GET requests on a given TCP port (default is 8701 TCP) and return the servers in a HTML page: Example: http://yourip:8701
 In order to get them as a JSON, you can retrieve them at: http://yourip:8701/json
 
-Bear in mind that master servers are version dependant, so only clients and servers **at the same version** will work. Therefore if you want to run a master server and keep it updated with the latest **nightly** version use the parameter `/nightly`. Otherwise the master server should update automatically once a new github release is available and run the latest **stable** version
+By default the Master server will try to open both UDP and TCP ports using [UPnP](https://en.wikipedia.org/wiki/Universal_Plug_and_Play) but if your router does not support it you will have to open them manually.
 
+Bear in mind that master servers are version dependant, so only clients and servers **at the same version** will work. Therefore if you want to run a master server and keep it updated with the latest **nightly** version use the parameter `/nightly`. Otherwise the master server should update automatically once a new github release is available and run the latest **stable** version.
