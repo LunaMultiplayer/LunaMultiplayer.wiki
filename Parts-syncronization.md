@@ -56,3 +56,5 @@ Also bear in mind that the `<Interval>` field must be specified in **millisecond
 - If there's any error while reading the XML file the whole module customization will be ignored and an error will be shown in the log.
 - If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/Client/ModuleStore/XML/), feel free to add customizations for mod part modules aswell or bundle them with your mod
 - Feel free to check out existing module customizations if you need more examples
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Parts_syncronization?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
