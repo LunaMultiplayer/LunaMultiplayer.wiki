@@ -34,4 +34,4 @@ We recomend to set up your username first, because you will be recognized by it 
 | ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kick selected player |
 | ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Ban selected player |
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-play-with-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-play-with-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
