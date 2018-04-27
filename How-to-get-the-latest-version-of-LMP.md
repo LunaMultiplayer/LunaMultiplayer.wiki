@@ -1,3 +1,5 @@
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How_to_get_the_latest_version_of_LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+
 You can get the latest version of LMP by going to the **[Releases](../releases/latest "LMP Releases")** link on the main page.
 
 Bear in mind that you can download either a **Debug** or a **Release** version.  
