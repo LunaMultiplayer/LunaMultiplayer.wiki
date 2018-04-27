@@ -11,3 +11,5 @@ In order to help developers to find the error faster, it's important that you ru
 3) Put the PlayerConnectionConfigFile from [here](https://github.com/LunaMultiplayer/LunaMultiplayer/blob/master/External/DebugLMP/PlayerConnectionConfigFile) in the KSP_x64_Data directory (it makes the mono debugger starts its listening port)
 
 4) Launch KSP with the KSP_x64_Dbg.exe
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Beta-testing?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
