@@ -1,3 +1,5 @@
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+
 ### Linux:
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues.  
