@@ -1,5 +1,3 @@
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How_to_get_nightly_builds?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
-
 Every time a developer pushes some code to this repo a new build is triggered in [Appveyor](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master).
 This build is more updated than the latest [stable release](./How-to-get-the-latest-version-of-LMP) but it might contain new bugs
 
@@ -28,3 +26,5 @@ This manual describes how to **manually** get a build from appveyor, alternative
 6) Once you've downloaded the file, follow the [installation manual](./How-to-install-LMP) to put the files where they belong
 
 7) If you find a bug while testing, please be sure to report them trough the [issues](../../issues) page
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-get-nightly-builds?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
