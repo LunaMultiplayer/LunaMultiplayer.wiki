@@ -21,4 +21,4 @@ In this example it would be: {1, 10} (subspace id = 1, 10 seconds in the future)
 This subspace information is sent to your computer by the server so now your subspace id = 1 and your planetarium time is computed as:
 "Day 1, 06:30:00" (server time) + 10 seconds (taken from the subspace dictionary) = "Day 1, 06:30:10"
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
