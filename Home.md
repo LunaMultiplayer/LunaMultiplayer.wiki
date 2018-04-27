@@ -8,4 +8,4 @@ Please select a topic from the side bar.
   <img src="../blob/master/External/Logos/RedFont/LMP_Icon_Mediumbutbig.png?raw=true" alt="Logo" height="400" width="400"/>
 </p>
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Wiki/Home?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Home?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
