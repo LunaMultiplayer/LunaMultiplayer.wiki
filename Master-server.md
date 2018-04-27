@@ -19,3 +19,5 @@ In order to get them as a JSON, you can retrieve them at: http://yourip:8701/jso
 By default the Master server will try to open both UDP and TCP ports using [UPnP](https://en.wikipedia.org/wiki/Universal_Plug_and_Play) but if your router does not support it you will have to open them manually.
 
 Bear in mind that master servers are version dependant, so only clients and servers **at the same version** will work. Therefore if you want to run a master server and keep it updated with the latest **nightly** version use the parameter `/nightly`. Otherwise the master server should update automatically once a new github release is available and run the latest **stable** version.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Master-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
