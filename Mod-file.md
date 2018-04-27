@@ -108,3 +108,5 @@ Also, if a player launch a vessel that have parts not listed here he will be sen
   <string>StandardCtrlSrf</string>
 </AllowedParts>
 ```
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Mod_file?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
