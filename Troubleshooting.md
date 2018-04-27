@@ -1,5 +1,3 @@
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
-
 ### Linux:
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues.  
@@ -19,3 +17,5 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
