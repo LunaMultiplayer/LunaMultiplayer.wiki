@@ -1,5 +1,3 @@
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How_to_play_with_LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
-
 After you've installed LMP correctly (**[LMP Installation](https://github.com/gavazquez/LunaMultiPlayer/wiki/How-to-install-LMP)**) and you've started KSP, you should see a new window in the main menu. 
 
 We recomend to set up your username first, because you will be recognized by it on the servers.
@@ -35,3 +33,5 @@ We recomend to set up your username first, because you will be recognized by it 
 | ![Restart](../blob/master/Client/Resources/Icons/restartserverBig.png?raw=true) | Restart the server |
 | ![Kick](../blob/master/Client/Resources/Icons/kick.png?raw=true) | Kick selected player |
 | ![Ban](../blob/master/Client/Resources/Icons/ban.png?raw=true) | Ban selected player |
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-play-with-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
