@@ -11,4 +11,4 @@ The detail of the CPU usage is the following:
 
 The main CPU user is the lidgren library so not much can be done for this
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Performance-tests?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Performance-tests?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
