@@ -18,4 +18,4 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Wiki/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
