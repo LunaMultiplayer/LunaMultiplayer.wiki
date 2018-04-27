@@ -6,7 +6,7 @@ LMP uses the following libraries:
 - [JsonFx (Unity)](https://github.com/jimrogerz/unity-jsonfx)
 
 ### Client:
-- [TPL4Unity](https://github.com/gavazquez/TaskParallelLibrary4Unity)
+- [TPL (Task parallel library) for unity](https://github.com/couchbasedeps/dotnet-tpl35)
 - [Harmony](https://github.com/pardeike/Harmony)
 - [AddonVersionChecker](https://github.com/linuxgurugamer/KSPAddonVersionChecker)
 
