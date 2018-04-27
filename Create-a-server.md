@@ -1,11 +1,13 @@
+### Linux prerequisite
+- You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
+
 ### Instructions:
 
 1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP).
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
- - Linux: You need the latest 'mono' version and start the server with `mono Server.exe`  
-you can get the latest version of mono [here](https://www.mono-project.com/download/stable/#download-lin).
+ - Linux: Start the server with the command `mono Server.exe`  
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
  - Linux: To stop the server, kill the process with **Ctrl + C**.
