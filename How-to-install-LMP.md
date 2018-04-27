@@ -6,4 +6,4 @@ Once you've downloaded the desired version, you will see 2 folders in the .zip f
 
 - You will also find a **Server** folder. Put it somewhere like your desktop in order to host LMP games but **do not put it in the KSP folder**
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How-to-install-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-install-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
