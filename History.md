@@ -6,4 +6,4 @@ LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklig
 
 At the same time, [DMP](https://github.com/godarklight/DarkMultiPlayer) was based on [KMP](https://forum.kerbalspaceprogram.com/index.php?/topic/51076-kmp-v0151-023-alpha-inactive/) and the latter was based on [Kerbal live feed](https://forum.kerbalspaceprogram.com/index.php?/topic/22945-021-kerbal-livefeed-passive-multiplayer-pluginclientserver-v071/)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/History?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/History?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
