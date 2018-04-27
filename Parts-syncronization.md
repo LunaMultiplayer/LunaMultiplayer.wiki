@@ -57,4 +57,4 @@ Also bear in mind that the `<Interval>` field must be specified in **millisecond
 - If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/Client/ModuleStore/XML/), feel free to add customizations for mod part modules aswell or bundle them with your mod
 - Feel free to check out existing module customizations if you need more examples
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Parts-syncronization?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Parts-syncronization?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
