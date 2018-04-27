@@ -126,4 +126,4 @@ rm -r LMPClient
 Далее ищем файл в **GameData -> LunaMultiplayer -> Plugins** и там видим файл **LMPModControl.txt**
 Его переместим в папку Config. Еще 1 деталь, я честно сам не знаю работает ли на данный момент контроль по списку, так что в случае неработающего списка просто отключите контроль модификаций 1 способом.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Установка%2C-конфигурация%2C-и-запуск-сервера-на-Linux?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/Wiki/Установка%2C-конфигурация%2C-и-запуск-сервера-на-Linux?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
