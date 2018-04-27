@@ -1,3 +1,5 @@
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/How_to_install_LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+
 First of all get the version you want by reading: **[How to get the latest stable version of LMP](./How-to-get-the-latest-version-of-LMP)** or **[How to get the latest nightly version of LMP](./How-to-get-nightly-builds)**
 
 Once you've downloaded the desired version, you will see 2 folders in the .zip file.
