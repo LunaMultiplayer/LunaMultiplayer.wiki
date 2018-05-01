@@ -19,7 +19,7 @@
 
 ### Important notes:
 - Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
-- Do **not** put the LMPServer folder inside the GameData folder of KSP.
+- Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in the settings file.
 - You don't need to open ports unless you want that the clients connect to your server manually without the use of a master server.
 - If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port or put your local IP address in the DMZ alternatively.
