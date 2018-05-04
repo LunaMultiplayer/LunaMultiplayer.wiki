@@ -1,13 +1,11 @@
-# Time warping:
+## Time warping:
 
 Right now when you connect your planetarium time is synced with a NTP server time with the TimeSyncerSystem.
 
 Once you warp, you create your own subspace and now your planetarium time is computed as: 
 serverTime + extratime defined by your subspace id.
 
----
-
-## Example:
+#### Example:
 You connect and the server time is "Day 1, 06:30:00"
 
 You warp at 2x for 5 seconds so your time is "Day 1, 06:30:10".
@@ -20,5 +18,20 @@ In this example it would be: {1, 10} (subspace id = 1, 10 seconds in the future)
 
 This subspace information is sent to your computer by the server so now your subspace id = 1 and your planetarium time is computed as:
 "Day 1, 06:30:00" (server time) + 10 seconds (taken from the subspace dictionary) = "Day 1, 06:30:10"
+
+---
+
+## Positioning:
+
+Bear in mind that in a multiplayer game the positions of other vessels are kept in place **even if you warp to the future**
+
+#### Example:
+
+You are in position (0,0,0) and an asteroid is in position (1,1,1)
+You warp at 10000x so you are now in position (0+a,0+a,0+a)
+
+In single player the asteroid would be aswell in position (1+a,1+a,1+a) but we cannot replicate that functionallity in a multiplayer environment as then everyone would have objects at different positions
+
+In LMP the asteroid will still be at position (1,1,1)
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
