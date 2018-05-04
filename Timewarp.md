@@ -30,7 +30,7 @@ Bear in mind that in a multiplayer game the positions of other vessels are kept 
 You are in position (0,0,0) and another vessel is in position (1,1,1)
 You warp at 10000x so you are now in position (0+a,0+a,0+a)
 
-In single player the other vessel would be in position (1+a,1+a,1+a) but we cannot replicate that functionality in a multiplayer environment as then everyone would have objects at different positions
+In single player the other vessel would be in position (1+a,1+a,1+a) but we cannot replicate that functionality in a multiplayer environment as then everyone would have vessels at different positions, also, we cannot predict where a vessel will be in the future as we don't know what the other players might do
 
 In LMP the vessel will still be at position (1,1,1)
 
