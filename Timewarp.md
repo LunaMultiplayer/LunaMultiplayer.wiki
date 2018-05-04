@@ -34,7 +34,7 @@ In single player the other vessel would be in position (1+a,1+a,1+a) but we cann
 
 In LMP the vessel will still be at position (1,1,1)
 
-Aproximate representation from above (V=vessel Y=You)
+Aproximate representation from above (V = another vessel, Y = You)
 
 |          **Action**               |**Position representation**|
 | --------------------------------- | ------------------------- |
