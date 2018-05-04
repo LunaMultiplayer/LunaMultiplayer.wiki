@@ -36,13 +36,10 @@ In LMP the vessel will still be at position (1,1,1)
 
 Aproximate representation from above (V=vessel Y=You)
 
-| **Action**        | **Position**      |
-| ------------- |--------------|
-| Starting position:      | V----Y------------------- |
+|          **Action**               |       **Position**        |
+| --------------------------------- | ------------------------- |
+| Starting position:                | V----Y------------------- |
 | After warp in single player:      | --------------V----Y----- |
-| After warp in LMP | V------------------Y----- |
-
-
-
+| After warp in LMP                 | V------------------Y----- |
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
