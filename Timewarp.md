@@ -36,7 +36,7 @@ In LMP the vessel will still be at position (1,1,1)
 
 Aproximate representation from above (V=vessel Y=You)
 
-|          **Action**               |       **Position**        |
+|          **Action**               |**Position representation**|
 | --------------------------------- | ------------------------- |
 | Starting position:                | V----Y------------------- |
 | After warp in single player:      | --------------V----Y----- |
