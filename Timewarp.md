@@ -27,11 +27,19 @@ Bear in mind that in a multiplayer game the positions of other vessels are kept 
 
 #### Example:
 
-You are in position (0,0,0) and an asteroid is in position (1,1,1)
+You are in position (0,0,0) and another vessel is in position (1,1,1)
 You warp at 10000x so you are now in position (0+a,0+a,0+a)
 
-In single player the asteroid would be aswell in position (1+a,1+a,1+a) but we cannot replicate that functionallity in a multiplayer environment as then everyone would have objects at different positions
+In single player the other vessel would be in position (1+a,1+a,1+a) but we cannot replicate that functionality in a multiplayer environment as then everyone would have objects at different positions
 
-In LMP the asteroid will still be at position (1,1,1)
+In LMP the vessel will still be at position (1,1,1)
+
+Aproximate representation from above...
+
+V=vessel Y=You
+
+Starting position:            V----Y-------------------  
+In single player if you warp: --------------V----Y-----  
+In LMP if you warp:           V------------------Y-----  
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
