@@ -1,3 +1,6 @@
+### General prerequisite
+- Before creating a server you must have a clear knowledge of what is a LAN, external IP, internal IP and what opening ports does
+
 ### Linux prerequisite
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
