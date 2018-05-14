@@ -5,6 +5,7 @@
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
+* [Mod support](./Mod-support)
 * [Troubleshooting](./Troubleshooting)
 ### Server
 * [Create a server](./Create-a-server)
