@@ -1,0 +1,11 @@
+### Mods are NOT oficially supported on LMP
+
+Being said that, most part mods and mods that don't modify KSP to the extreme should work (Mechjeb, Kerbal engineer, etc) if they are correctly handled in the [server mod file](./Mod-file)
+
+Known mods that do not work:
+
+- BDArmory: We need a LMP-BDA-Sync mod that syncs all the events when firing weapons and such between players. There are not plans to implement that from LMP team in short term
+
+- USI or any other life support mods do not work as there are too many things to sync between players and a specific plugin is needed
+
+- Kethane or other resource mods. Untested but they may have issues if resources are shared between players
