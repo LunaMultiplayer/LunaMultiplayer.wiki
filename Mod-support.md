@@ -1,4 +1,4 @@
-### Mods are NOT oficially supported on LMP
+### Mods are NOT officially supported on LMP
 
 Being said that, most part mods and mods that don't modify KSP to the extreme should work (Mechjeb, Kerbal engineer, etc) if they are correctly handled in the [server mod file](./Mod-file)
 
