@@ -19,7 +19,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
 
 ---
-
+## Slow connections
 If you have a slow connection you might need to increase the timeout values.
 
 ### On the server:  
