@@ -15,7 +15,7 @@
  - Windows: Stop the server by closing the 'Server.exe' application.
  - Linux: To stop the server, kill the process with **Ctrl + C**.
 5. You can now change the server configuration (Config/*.xml files) and start again.
- - **Be sure to know how to correctly edit an XML!  **
+ - **Be sure to know how to correctly edit an XML!**  
    Example: This is an empty node: `<AdminPassword />`    
    To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
