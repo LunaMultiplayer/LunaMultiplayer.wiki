@@ -18,4 +18,25 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
 
+---
+
+If you have a slow connection you might need to increase the timeout values.
+
+### On the server:  
+In the `ConnectionSettings.xml` edit the node:
+
+```XML
+<!--Connection timeout in ms. If no heartbeats are received after this interval, the client is disconnected.-->
+<ConnectionMsTimeout>30000</ConnectionMsTimeout>
+```
+
+And increase it to 60000 (60 seconds) for example
+
+### On the client:
+
+- Get yourself a **DEBUG** version from the [github release page](../releases/latest).
+- Open KSP.
+- In the KSP menu, Go to the LMP settings.
+- In the **Advanced network fields** menu, increase the value or set it to infinite
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
