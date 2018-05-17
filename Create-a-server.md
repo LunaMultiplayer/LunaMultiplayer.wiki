@@ -16,8 +16,10 @@
  - Linux: To stop the server, kill the process with **Ctrl + C**.
 5. You can now change the server configuration (Config/*.xml files) and start again.
  - **Be sure to know how to correctly edit an XML!**  
-   Example: This is an empty node: `<AdminPassword />`    
-   To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`
+   Example:  
+   This is an empty node: `<AdminPassword />`  
+   This is also an empty node `<AdminPassword></AdminPassword>`  
+   To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`  
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
 7. The other clients can connect through the master server (if enabled) or they can connect manually using your public IP address. Bear in mind that you will need to open a specific port.
