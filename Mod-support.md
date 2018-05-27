@@ -10,4 +10,4 @@ Known mods that do not work:
 
 - Kethane or other resource mods. Untested but they may have issues if resources are shared between players
 
-- Procedural Parts. Some players reported disconnection issues when using it
+- Procedural Parts. Some players reported [disconnection issues](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) when using it
