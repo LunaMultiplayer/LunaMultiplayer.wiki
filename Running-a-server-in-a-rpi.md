@@ -16,3 +16,4 @@ To solve this please study the "RelaySettings.xml" file located in the Config fo
 
 - Also consider increaseing the RelaySaveIntervalMs value to something like 10000 to store positions only every 10 seconds for example. Bear in mind that the movement will be less precise tough!
 
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Running-a-server-in-a-rpi?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
