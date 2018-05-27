@@ -9,3 +9,5 @@ Known mods that do not work:
 - USI or any other life support mods do not work as there are too many things to sync between players and a specific plugin is needed
 
 - Kethane or other resource mods. Untested but they may have issues if resources are shared between players
+
+- Procedural Parts. Some players reported disconnection issues when using it
