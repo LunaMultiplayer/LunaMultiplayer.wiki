@@ -4,6 +4,10 @@
 More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems).
 - Get the latest version of mono [here](http://www.mono-project.com/download/#download-lin) as LMP uses several C#7 features.
 
+### Raspberry pi
+
+- Refer to specific configurations [here](./Running-a-server-in-a-rpi)
+
 ### General:
 
 - There might be issues when playing with mods. Check [mod support](./Mod-support)
