@@ -9,6 +9,7 @@
 * [Troubleshooting](./Troubleshooting)
 ### Server
 * [Create a server](./Create-a-server)
+* [Raspberry pi](./Running-a-server-in-a-rpi)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 ### Advanced features
@@ -21,7 +22,7 @@
 ### Master server
 * [Master server](./Master-server)
 * [Nat punchthrough](./Nat-punchthrough)
-* [Raspberry pi](./Running-master-server-in-a-rpi)
+* [Raspberry pi](./Running-a-master-server-in-a-rpi)
 ### Testing
 * [Guidelines](./Beta-testing)
 ### Misc
