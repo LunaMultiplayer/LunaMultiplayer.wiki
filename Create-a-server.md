@@ -4,6 +4,9 @@
 ### Linux prerequisite
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
+### Raspberry
+- After reading this page please refer to specific configurations [here](./Running-a-server-in-a-rpi)
+
 ### Instructions:
 
 1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP).
