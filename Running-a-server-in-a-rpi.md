@@ -2,7 +2,7 @@ Before trying to run a server on a raspberry pi it's recommended that you have a
 
 To do so follow [this](./Create-a-server) manual
 
---
+---
 
 Some considerations for running a server on a rpi:
 
