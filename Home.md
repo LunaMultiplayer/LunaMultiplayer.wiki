@@ -1,4 +1,4 @@
-Welcome to the LMP wiki.
+### Welcome to the LMP wiki.
 
 Please select a topic from the side bar.
 
