@@ -5,6 +5,7 @@
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ### Raspberry pi
+- You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
 - After reading this page please refer to specific configurations [here](./Running-a-server-in-a-rpi)
 
 ### Instructions:
@@ -13,10 +14,10 @@
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
- - Linux: Start the server with the command `mono Server.exe`  
+ - Linux/Raspberry pi: Start the server with the command `mono Server.exe`  
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
- - Linux: To stop the server, kill the process with **Ctrl + C**.
+ - Linux/Raspberry pi: To stop the server, kill the process with **Ctrl + C**.
 5. You can now change the server configuration (Config/*.xml files) and start again.
  - **Be sure to know how to correctly edit an XML!**  
    Example:  
