@@ -1,4 +1,4 @@
-Luna is the name of my dog... That's why it's named "Luna multiplayer" :)
+Luna is the name of my dog (spanish word for "moon") that's why this mod it's named "Luna multiplayer" :)
 
 I started LMP around March 2016 as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) and it evolved to a mod with a different architecture although it still uses some concepts from [DMP](https://github.com/godarklight/DarkMultiPlayer).
   
