@@ -8,4 +8,6 @@ It's **very** important that you attach the KSP logs and also the server logs + 
 
 ### Feel free to attach screenshots and/or youtube videos to make it even easier for us!
 
+Remember, the easier for us to reproduce it, the sooner we will fix it.
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Reporting-bugs?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
