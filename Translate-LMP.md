@@ -17,4 +17,4 @@ Ex: This is fine: `<Title>Test</Title>` This is wrong: `<Title> Test</Title>` Th
 Once you've finished, you can try opening LMP and checking if everything is fine.  
 Feel free to do a push request with your new language or tell us about it on the #localization channel of our [discord chat](https://discord.gg/wKVMhWQ)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Translating-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Translate-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
