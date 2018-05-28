@@ -12,7 +12,7 @@ After this, you should have several XML files inside the folder you've created b
 - Be sure to respect the [XML format!](https://en.wikipedia.org/wiki/XML) Do not leave tags without closing!
 - Do not enter empty trailing spaces neither before or after a XML tag:
 
-Ex: 
+Ex:  
 This is fine: `<Title>Test</Title>`   
 This is wrong: `<Title> Test</Title>`   
 This is wrong aswell: `<Title>Test </Title>`  
