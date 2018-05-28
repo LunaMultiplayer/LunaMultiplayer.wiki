@@ -2,8 +2,9 @@ If you want to add a new language to LMP:
 
 1) Go to `C:\Kerbal Space Program\GameData\LunaMultiplayer\Localization`
 2) Create a new folder with the language name
-3) Start KSP so the files are created
-4) Close KSP
+3) Start KSP
+4) On the LMP settings screen, select your new language
+5) Close KSP
 
 After this, you should have several XML files inside the folder you've created before. Now it's just a matter of editing them.
 
