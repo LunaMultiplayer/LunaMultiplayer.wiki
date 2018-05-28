@@ -1,9 +1,11 @@
-Whenever you find a bug please open a new github issue.
+### Whenever you find a bug please open a new github issue by following [this link](../issues/new) 
 
-To do so, follow [this link](../issues/new) and read carefully the bug template
+Please read the bug template carefully and fill it up accordingly
 
-Try to describe the reproduction steps as clear as possible as if we cannot reproduce your issue we will close it and mark it as "unreproducible"
+Try to **describe the reproduction steps as clear as possible** as if we cannot reproduce your issue we will close it and mark it as "unreproducible"
 
-Also, it's VERY important that you attach the KSP logs and also the server logs + universe folder if you are able.
+It's **very** important that you attach the KSP logs and also the server logs + universe folder if you are able.
+
+### Feel free to attach screenshots and/or youtube videos to make it even easier for us!
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Reporting-bugs?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
