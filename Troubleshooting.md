@@ -41,6 +41,8 @@ In the `ConnectionSettings.xml` edit the node:
 
 And increase it to 60000 (60 seconds) for example
 
+You can also try to decrease the MTU size value if screenshots take too much time to be sent to clients.
+
 ### On the client:
 
 - Open KSP.
