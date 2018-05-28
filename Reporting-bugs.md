@@ -1,4 +1,4 @@
-### Whenever you find a bug please open a new github issue by following [this link](../issues/new) 
+### Whenever you find a bug open a new github issue by following [this link](../issues/new) 
 
 ## Guidelines
 - Please read the bug template carefully and fill it up accordingly
