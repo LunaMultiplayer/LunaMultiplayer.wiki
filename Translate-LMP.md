@@ -5,7 +5,7 @@ If you want to add a new language to LMP:
 3) Start KSP so the files are created
 4) Close KSP
 
-After this, you should have several XML files inside the folder you created. Now it's just a matter of editing them.
+After this, you should have several XML files inside the folder you've created before. Now it's just a matter of editing them.
 
 ### CAUTION
 
