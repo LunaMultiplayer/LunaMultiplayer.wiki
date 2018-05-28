@@ -2,6 +2,8 @@
 
 Please read the bug template carefully and fill it up accordingly
 
+We don't [support mods](./Mod-support) so if your bug is related with a mod we might not fix it if it requires a huge code change
+
 Try to **describe the reproduction steps as clear as possible** as if we cannot reproduce your issue we will close it and mark it as "unreproducible"
 
 It's **very** important that you attach the KSP logs and also the server logs + universe folder if you are able.
