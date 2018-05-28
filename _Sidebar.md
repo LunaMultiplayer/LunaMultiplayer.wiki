@@ -15,6 +15,7 @@
 ### Advanced features
 * [Parts syncronization](./Parts-syncronization)
 ### Development
+* [Translate LMP](./Translate-LMP)
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
 * [Tips](./Development-tips)
