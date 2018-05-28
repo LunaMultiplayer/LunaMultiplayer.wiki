@@ -7,6 +7,7 @@
 * [How to play](./How-to-play-with-LMP)
 * [Mod support](./Mod-support)
 * [Troubleshooting](./Troubleshooting)
+* [Reporting bugs](./Reporting-bugs)
 ### Server
 * [Create a server](./Create-a-server)
 * [Raspberry pi](./Running-a-server-in-a-rpi)
