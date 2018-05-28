@@ -12,7 +12,10 @@ After this, you should have several XML files inside the folder you've created b
 - Be sure to respect the [XML format!](https://en.wikipedia.org/wiki/XML) Do not leave tags without closing!
 - Do not enter empty trailing spaces neither before or after a XML tag:
 
-Ex: This is fine: `<Title>Test</Title>` This is wrong: `<Title> Test</Title>` This is wrong aswell: `<Title>Test </Title>`
+Ex: 
+This is fine: `<Title>Test</Title>`   
+This is wrong: `<Title> Test</Title>`   
+This is wrong aswell: `<Title>Test </Title>`  
 
 Once you've finished, you can try opening LMP and checking if everything is fine.  
 Feel free to do a push request with your new language or tell us about it on the #localization channel of our [discord chat](https://discord.gg/wKVMhWQ)
