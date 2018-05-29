@@ -38,7 +38,7 @@
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you host locally and want to connect, you should use your localhost IP: 127.0.0.1
-Your friends should use your public IP or the master server (with the server name) to connect.
+Your friends should use your public IP (if you opened your ports) or the server browser to connect to your server.
 - Settings are stored in the xml files located in the `Config` folder.
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Create-a-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
