@@ -26,7 +26,7 @@
    To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`  
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
-7. The other clients can connect through the master server (if enabled) or they can connect manually using your public IP address. Bear in mind that you will need to open a specific port.
+7. The other clients can connect through the server browser or they can connect manually using your public IP address (you will need to open a specific port)
 8. Have fun!
 
 ### Important notes:
@@ -34,7 +34,7 @@
 - Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in the settings file.
 - You don't need to open ports unless you want that the clients connect to your server manually without the use of a master server.
-- If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port or put your local IP address in the DMZ alternatively.
+- If you want to allow clients to connect to your server manually, be sure to open your 8800 **UDP** port or put your local IP address in the DMZ alternatively.
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you host locally and want to connect, you should use your localhost IP: 127.0.0.1
