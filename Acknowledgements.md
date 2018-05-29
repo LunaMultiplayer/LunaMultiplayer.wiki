@@ -8,7 +8,6 @@ LMP uses the following libraries:
 ### Client:
 - [TPL (task parallel library) for unity](https://github.com/couchbasedeps/dotnet-tpl35)
 - [Harmony](https://github.com/pardeike/Harmony)
-- [AddonVersionChecker](https://github.com/linuxgurugamer/KSPAddonVersionChecker)
 
 ### Server & Master Server:
 - [OpenNAT](https://github.com/Aragas/Open.NAT.Core) - [Nuget](https://www.nuget.org/packages/Open.Nat)
