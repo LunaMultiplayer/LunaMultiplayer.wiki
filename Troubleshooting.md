@@ -14,19 +14,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 
 ### Server:
 
-- If you appear in the server browser with an infinite ping (∞), check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests).
-- Do **not** put the LMPServer folder inside the GameData folder of KSP.
-- Port 8800 is the default port on LMP but it can be changed in the settings file.
-- If you want that a client connects to your server manually, be sure to open your 8800 **UDP** port or put your local IP address in the DMZ alternatively.
-- Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
-- Check that your firewall does not block the traffic on that port aswell.  
-- If you want to connect manually to your own server use the loopback IP: 127.0.0.1
-Your friends should use your public IP (if you opened your ports) or the server browser to connect to your server.
-- Be sure to know how to correctly edit an XML!  
-   Example:  
-   This is an empty node: `<AdminPassword />`  
-   This is also an empty node `<AdminPassword></AdminPassword>`  
-   To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`  
+- Read the **important notes** section in the [create a server](./Create-a-server) page
 
 ---
 ## Slow connections
