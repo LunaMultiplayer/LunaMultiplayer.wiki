@@ -21,6 +21,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you want to connect manually to your own server use the loopback IP: 127.0.0.1
+Your friends should use your public IP or the master server (with the server name) to connect.
 - Be sure to know how to correctly edit an XML!  
    Example:  
    This is an empty node: `<AdminPassword />`  
