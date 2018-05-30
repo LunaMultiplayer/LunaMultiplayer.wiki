@@ -1,0 +1,34 @@
+Currently we only use the first 3 numbers of a version
+
+- Major
+- Minor
+- Build
+
+Defined as: Major.Minor.Build (example: 1.3.55)
+
+## Compatibility guidelines
+
+Version compatibility is only checked at Major and Minor values. This means that:
+
+| Version 1 | Version 2 | Compatible |
+|:---------:|:---------:|:----------:|
+|   1.1.3   |   1.1.56  |     YES    |
+|   1.1.3   |   1.2.56  |     NO     |
+|   1.1.3   |   3.1.3   |     NO     |
+
+## Increasing the number
+
+- Whenever there's a big functional change you must **increase the major** number (almost never)
+
+- Whenever you create or update a network message (adding a new field for example) you must **increase the minor** number
+
+You must increase the minor because a client and a server with different network packets fields will **not** synchronize correctly as their network definitions are not the same!
+
+- Whenever there is a small change you must increase the **build** number
+
+## Do not use the revision number
+
+The revision number is the fourth number in a version (1.5.32.X)
+The revision number is only specified in the github release text so we can track it on the appveyor but we don't care about it in the code.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Versioning-format?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
