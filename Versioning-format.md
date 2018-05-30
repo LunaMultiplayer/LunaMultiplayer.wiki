@@ -10,11 +10,11 @@ Defined as: Major.Minor.Build (example: 1.3.55)
 
 Version compatibility is only checked at Major and Minor values. This means that:
 
-| Version 1 | Version 2 | Compatible |
-|:---------:|:---------:|:----------:|
-|   1.1.3   |   1.1.56  |     YES    |
-|   1.1.3   |   1.2.56  |     NO     |
-|   1.1.3   |   3.1.3   |     NO     |
+| Version 1 |   Version 2   | Compatible |
+|:---------:|:-------------:|:----------:|
+|   1.1.3   |   1.1.**56**  |     YES    |
+|   1.1.3   |   1.**2**.3   |     NO     |
+|   1.1.3   |   **3**.1.3   |     NO     |
 
 ## Increasing the number
 
