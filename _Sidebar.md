@@ -19,6 +19,7 @@
 * [Translate LMP](./Translate-LMP)
 * [How to compile LMP](./How-to-compile-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
+* [Versioning format](./Versioning-format)
 * [Tips](./Development-tips)
 * [Lock system](./Lock-system)
 ### Master server
