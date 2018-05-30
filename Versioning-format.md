@@ -8,7 +8,7 @@ Defined as: Major.Minor.Build (example: 1.3.55)
 
 ## Compatibility guidelines
 
-Version compatibility is only checked at Major and Minor values. This means that:
+Version compatibility is only checked at **major** and **minor** values.
 
 | Version 1 |   Version 2   | Compatible |
 |:---------:|:-------------:|:----------:|
@@ -18,13 +18,13 @@ Version compatibility is only checked at Major and Minor values. This means that
 
 ## Increasing the number
 
-- Whenever there's a big functional change you must **increase the major** number (almost never)
+- Whenever there's a **massive** functionallity change you should increase the **major** number
 
-- Whenever you create or update a network message (adding a new field for example) you must **increase the minor** number
+- Whenever you create or update a network message (adding a new field for example) you **must** increase the **minor** number
 
-You must increase the minor because a client and a server with different network packets fields will **not** synchronize correctly as their network definitions are not the same!
+You **must** increase the minor because a client and a server with different network packets fields will **not** synchronize correctly as their network definitions are not the same!
 
-- Whenever there is a small change you must increase the **build** number
+- Whenever there is a small change you must increase the **build** number before doing the [github release](../releases)
 
 ## Do not use the revision number
 
