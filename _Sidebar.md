@@ -13,6 +13,7 @@
 * [Raspberry pi](./Running-a-server-in-a-rpi)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
+* [Memory usage](./Memory-usage)
 ### Advanced features
 * [Parts syncronization](./Parts-syncronization)
 ### Development
