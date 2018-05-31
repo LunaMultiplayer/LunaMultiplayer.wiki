@@ -17,4 +17,8 @@ This can make the _debug port_ text in the main window unreliable.
 In order to fix it add the parameter `-logFile "C:\Kerbal Space Program\output_log.txt"` to a shortcut to your KSP.exe.  
 This will force unity to write the output_log.txt to another location and you will have 2 independent output_log.txt files
 
+-----
+
+- Avoid doing multithread logic when receiveing a message as race conditions might appear (messages are recycled)
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Development-tips?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
