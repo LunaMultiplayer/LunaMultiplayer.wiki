@@ -29,7 +29,7 @@
 * [Raspberry pi](./Running-a-master-server-in-a-rpi)
 ### Testing
 * [Guidelines](./Beta-testing)
-* [Supported Mod testing](./Mod-testing)
+* [Working Mod testing](./Mod-testing)
 ### Misc
 * [LMP History](./History)
 * [Timewarp](./Timewarp)
