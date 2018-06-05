@@ -4,6 +4,7 @@ This is where all known working mods will be listed, the format is: Name, Versio
 
 
 ## Testing queue:
+* MechJeb - 2.7.3
 * DMagic Orbital Science - 1.3.12
 * Near Future Electrical - 0.10.1
 * Near Future Solar - 0.8.11
