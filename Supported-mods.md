@@ -1,3 +1,11 @@
 This is where all known working mods will be listed, the format is: Name, Version, list of dlls. This list will grow as more mods are tested, by default they will be tested working through SpaceDock's most popular however if you have mods that you know to work and have evidence that the [testing methodology](./Mod-testing) has been followed, then contact Abutler101 who is maintaining this list @ alexbutler1810@gmail.com and attach evidence of the test.
-## List of supported mods
+## List of supported mods:
 * Kerbal Engineer,1.1.3.0,{"KerbalEngineer","KerbalEngineer.Unity.dll","MiniAVC.dll"}
+
+
+## Testing queue:
+* DMagic Orbital Science - 1.3.12
+* Near Future Electrical - 0.10.1
+* Near Future Solar - 0.8.11
+* Near Future Construction - 1.0.2
+* Near Future Spacecraft - 0.7.9
