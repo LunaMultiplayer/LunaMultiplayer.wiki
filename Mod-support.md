@@ -15,4 +15,4 @@ Known mods that do not work:
 - Procedural Parts. Some players reported [disconnection issues](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) when using it
 
 For more information:
-- See Supported [Mods Page](./Mod-testing)
+- See Supported [Mods testing page](./Mod-testing)
