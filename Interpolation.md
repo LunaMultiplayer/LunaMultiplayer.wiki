@@ -57,5 +57,4 @@ This value must be similar to what you have in the **interpolation factor** sett
 - T+: This is the time **correction** that is being applied. If the `TimeDiff` is too different from the **interpolation factor** a correction will be applied to make the interpolation last longer or shorter. This value shows the value of that correction in milliseconds
 - Perc: The percentage of this interpolation. If this value increases above 100% it means that you are **extrapolating** as you don't have messages in the queue!
 
----
-
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Interpolation?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
