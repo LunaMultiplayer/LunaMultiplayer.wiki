@@ -34,6 +34,8 @@ There are some things you must be careful about it tough! If you, your friends a
 
 Whenever you connect to a server a "safety" offset will be set in case you have a lower value than SecondaryVesselUpdatesMsInterval * 4. This is just to be safe and it won't be saved (when you restart KSP you'll have the value you had before) but it's just to avoid complaints as it doesn't make sense to have a offset value lower than the server's SecondaryVesselUpdatesMsInterval
 
+---
+
 ### Best interpolation offset value
 
 There are some tricks to find the sweet spot if you're very picky and 1500ms is too much for you ;)
