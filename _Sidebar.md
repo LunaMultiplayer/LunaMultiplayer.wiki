@@ -16,6 +16,7 @@
 * [Memory usage](./Memory-usage)
 ### Advanced features
 * [Parts syncronization](./Parts-syncronization)
+* [Interpolation](./Interpolation)
 ### Development
 * [Translate LMP](./Translate-LMP)
 * [How to compile LMP](./How-to-compile-LMP)
