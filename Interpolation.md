@@ -58,3 +58,9 @@ This value must be similar to what you have in the **interpolation factor** sett
 - Perc: The percentage of this interpolation. If this value increases above 100% it means that you are **extrapolating** as you don't have messages in the queue!
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Interpolation?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+
+---
+
+### Warping
+
+Whenever a player warps, he will send it's position and you will just store them in your queue. Bear in mind that if he's very advanced in the future you may receive a lot of messages so your memory might end up leaking after several hours
