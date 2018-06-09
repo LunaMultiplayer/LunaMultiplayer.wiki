@@ -47,10 +47,11 @@ To do so, get a [**debug**](./How-to-get-the-latest-version-of-LMP) build and wh
 The most important field is the one just after `ad1dcb15` but here is a complete list of fields:
 
 - Cached: The amount of messages that are cached in order to reuse them and avoid memory leaks
-- ad1dcb15: First part of the GUID of a vessel ID. (You can see the vessel id's in the "Locks" menu)
-- 8: **Important!** This is the number of positions that we have in the queue. If its 0 it means that you're interpolating too fast and you should increase the interpolation factor. If it's very big, you can decrease it to be more in sync with the other players.
+- 34b250b5-514f-456e-a068-57ff973a8039: Vessel ID. (You can see the vessel id's and vessel name in the "Locks" menu)
+- Amt: **Important!** This is the number of positions that we have in the queue. If it is 0 **it means that you're interpolating too fast and you should increase the interpolation factor**. If it's very big, you can decrease it to be more in sync with the other players and not so back in time.
 CAUTION! Bear in mind that you should always test this when vessels are far away (so the SecondaryVesselUpdatesMsInterval is used) as if they are close the interval will be `VesselUpdatesMsInterval` and you may lower the offset too much!
-- Dur: Duration of the interpolation. In this example is 160ms and it makes total sense as the vessel is far away and the 
+That's the worst case scenario as you're gonna receive updates less frequently if they are far and if you have a good number of updates in the queue while they are far, when they get closer you're going to have even more updates.
+- Dur: Duration of the interpolation. In this example is 140ms and it makes total sense as the vessel is far away and the 
 SecondaryVesselUpdatesMsInterval is set to 150ms.
 - TimeDiff: This is the time difference between when the player sent the message and when we start to interpolate with it.
 This value must be similar to what you have in the **interpolation factor** setting (1500ms in my case)
