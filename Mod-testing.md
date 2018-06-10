@@ -22,7 +22,7 @@ on  a regular basis.
 1: Using one client create a craft containing the subject parts
 2: Launch and exit safety bubble, remain close to spawn position
 3: Using the other client create a craft, this will be the observer so 
-it's composition is fairly irrelevant
+   it's composition is fairly irrelevant
 4: Launch the second client and leave safety bubble
 5: With both clients visible carry out all animations etc of the modded parts on craft 1
 6: While that is going on watch with client 2 and confirm all is functioning
