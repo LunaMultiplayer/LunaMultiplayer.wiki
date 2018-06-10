@@ -12,7 +12,6 @@
 * [Raspberry pi](./Running-a-server-in-a-rpi)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
-* [Memory usage](./Memory-usage)
 ### Mods
 * [Mod support](./Mod-support)
 * [Supported mods](./Supported-mods)
