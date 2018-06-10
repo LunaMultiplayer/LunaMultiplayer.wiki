@@ -10,3 +10,5 @@ This is where all known working mods will be listed, the format is: Name, Versio
 * Near Future Solar - 0.8.11
 * Near Future Construction - 1.0.2
 * Near Future Spacecraft - 0.7.9
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Supported-mods?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)  
