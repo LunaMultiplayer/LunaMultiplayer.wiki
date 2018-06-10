@@ -64,4 +64,4 @@ This value must be similar to what you have in the **interpolation factor** sett
 
 ### Warping
 
-Whenever a player warps, he will send it's position and you will just store them in your queue. Bear in mind that if he's very advanced in the future you may receive a lot of messages so your memory might end up leaking after several hours
+Whenever a player warps, he will send it's position and you will just store them in your queue. Bear in mind that if he's very advanced in the future you may receive a lot of messages so your memory might end up leaking after several hours. Each packet is about 50 bytes
