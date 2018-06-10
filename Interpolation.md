@@ -32,7 +32,7 @@ By default, the value is 1500ms
 
 There are some things you must be careful about it tough! If you, your friends and the server have a good internet connection you can lower it down but if you lower it down too much you may see jittering as LMP doesn't have positions in the queue to interpolate against!
 
-Whenever you connect to a server a "safety" offset will be set in case you have a lower value than SecondaryVesselUpdatesMsInterval * 4. This is just to be safe and it won't be saved (when you restart KSP you'll have the value you had before) but it's just to avoid complaints as it doesn't make sense to have a offset value lower than the server's SecondaryVesselUpdatesMsInterval
+Whenever you connect to a server a "safety" offset will be set in case you have a lower value than `SecondaryVesselUpdatesMsInterval * 4`. This is just to be safe and it won't be saved (when you restart KSP you'll have the value you had before) but it's just to avoid complaints as it doesn't make sense to have a offset value lower than the server's `SecondaryVesselUpdatesMsInterval`
 
 ---
 
@@ -58,10 +58,10 @@ This value must be similar to what you have in the **interpolation factor** sett
 - T+: This is the time **correction** that is being applied. If the `TimeDiff` is too different from the **interpolation factor** a correction will be applied to make the interpolation last longer or shorter. This value shows the value of that correction in milliseconds
 - Perc: The percentage of this interpolation. If this value increases above 100% it means that you are **extrapolating** as you don't have messages in the queue!
 
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Interpolation?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
-
 ---
 
 ### Warping
 
 Whenever a player warps, he will send it's position and you will just store them in your queue. Bear in mind that if he's very advanced in the future you may receive a lot of messages so your memory might end up leaking after several hours. Each packet is about 50 bytes
+
+[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Interpolation?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
