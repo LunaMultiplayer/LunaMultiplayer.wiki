@@ -8,13 +8,13 @@ on  a regular basis.
 
 ### Overview:
 
-1- Install onto fresh client the subject mod and Luna
-2- Make a copy of client folder
-3- Run the 2 clients simultaneously
-4- Launch server and connect both clients
-5- Carry out visual test
-6- Carry out function test
-7- Carry out persistence test
+1- Install onto fresh client the subject mod and Luna  
+2- Make a copy of client folder  
+3- Run the 2 clients simultaneously  
+4- Launch server and connect both clients  
+5- Carry out visual test  
+6- Carry out function test  
+7- Carry out persistence test  
 
 ### Visual test: (best carried out on runway)
 
