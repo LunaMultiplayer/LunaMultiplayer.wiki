@@ -5,7 +5,6 @@
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
-* [Mod support](./Mod-support)
 * [Troubleshooting](./Troubleshooting)
 * [Reporting bugs](./Reporting-bugs)
 ### Server
@@ -14,6 +13,10 @@
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 * [Memory usage](./Memory-usage)
+### Mods
+* [Mod support](./Mod-support)
+* [Supported mods](./Supported-mods)
+* [Working Mod testing](./Mod-testing)
 ### Advanced features
 * [Parts syncronization](./Parts-syncronization)
 * [Interpolation](./Interpolation)
@@ -30,7 +33,6 @@
 * [Raspberry pi](./Running-a-master-server-in-a-rpi)
 ### Testing
 * [Guidelines](./Beta-testing)
-* [Working Mod testing](./Mod-testing)
 ### Misc
 * [LMP History](./History)
 * [Timewarp](./Timewarp)
