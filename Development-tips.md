@@ -20,5 +20,6 @@ This will force unity to write the output_log.txt to another location and you wi
 -----
 
 - Avoid doing multithread logic when receiveing a message as race conditions might appear (messages are recycled)
+- Systems must be aware of themselves only. If you need to call a function from another system from a different system, consider making an event and then subscribe to it from the other system
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Development-tips?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
