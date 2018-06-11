@@ -2,9 +2,6 @@ After doing a test run of 5 minutes and with 4 vessels I extracted this performa
 
 ![Imgur](https://i.imgur.com/l7GmlXy.png)
 
-You can see how the memory is around 50Mb and the cpu usage is quite low.
-Bear in mind that the **dictionary** mode was used. If you use the **database** mode the memory would be even lower.
-
 The detail of the CPU usage is the following:
 
 ![Imgur](https://i.imgur.com/Vcmi70d.png)
