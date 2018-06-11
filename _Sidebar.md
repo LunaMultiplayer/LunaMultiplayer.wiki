@@ -14,7 +14,7 @@
 ### Mods
 * [Mod support](./Mod-support)
 * [Supported mods](./Supported-mods)
-* [Working Mod testing](./Mod-testing)
+* [Working mod testing](./Mod-testing)
 ### Advanced features
 * [Parts syncronization](./Parts-syncronization)
 * [Interpolation](./Interpolation)
