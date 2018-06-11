@@ -6,7 +6,6 @@
 
 ### Raspberry pi
 - You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
-- After reading this page please refer to specific configurations [here](./Running-a-server-in-a-rpi)
 
 ### Instructions:
 
