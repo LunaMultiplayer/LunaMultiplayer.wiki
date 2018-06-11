@@ -9,7 +9,6 @@
 * [Reporting bugs](./Reporting-bugs)
 ### Server
 * [Create a server](./Create-a-server)
-* [Raspberry pi](./Running-a-server-in-a-rpi)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 ### Mods
