@@ -30,7 +30,7 @@ The amount of time **that we wait to draw** the other player vessels can be conf
 
 By default, the value is 1500ms
 
-There are some things you must be careful about it tough! If you, your friends and the server have a good internet connection you can lower it down but if you lower it down too much you may see jittering as LMP doesn't have positions in the queue to interpolate against!
+There are some things you must be careful about it though! If you, your friends and the server have a good internet connection you can lower it but if you lower it too much you may see jittering as LMP doesn't have positions in the queue to interpolate against!
 
 Whenever you connect to a server a "safety" offset will be set in case you have a lower value than `SecondaryVesselUpdatesMsInterval * 4`. This is just to be safe and it won't be saved (when you restart KSP you'll have the value you had before) but it's just to avoid complaints as it doesn't make sense to have a offset value lower than the server's `SecondaryVesselUpdatesMsInterval`
 
