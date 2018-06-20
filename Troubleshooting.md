@@ -11,6 +11,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 ### General:
 
 - There might be issues when playing with mods. Check [mod support](./Mod-support)
+- Be sure to use the **latest** version of KSP. We **do not support** old KSP versions
 
 ### Server:
 
