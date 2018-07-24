@@ -29,7 +29,7 @@ done
 `chmod +x /home/pi/Desktop/AutorunMSNightly.sh`  
 `chmod +x /home/pi/Desktop/AutorunMS.sh`
 
-4: Download Master server and drop them in a desktop folder called MasterServerNightly and another one called MasterServer
+4: Download Master server and drop them in a desktop folder called MasterServerNightly and another one called MasterServer  
 5: Run the command `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`  
 
 Add the following bold lines and save:
