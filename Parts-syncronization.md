@@ -3,6 +3,7 @@
 Most of the parts in KSP implement modules. Those modules have fields that define the state of a part.
 
 For example, a solar panel implements the _ModuleDeployablePart_ and that module has the field _currentRotation_ that defines the rotation of that panel (solar panels rotate to follow the position of the sun)
+Every time there's a change of that field based on the XML definition interval that new value will be sent to the server, the server will send that new value to the other players and then will patch the XML file of the vessel with this new data. XML patching can be expensive in terms of performance if it's done very often!
 
 ### Module sync in LMP
 
@@ -56,5 +57,6 @@ Also bear in mind that the `<Interval>` field must be specified in **millisecond
 - If there's any error while reading the XML file the whole module customization will be ignored and an error will be shown in the log.
 - If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/Client/ModuleStore/XML/), feel free to add customizations for mod part modules aswell or bundle them with your mod
 - Feel free to check out existing module customizations if you need more examples
+- If you want to ignore a part change at **server level** use the `<ServerIgnore>true</ServerIgnore>` field. For example, syncing the solar panels rotation might be nice for the players but it can take a lot of resources to patch the XML every few milliseconds. If that field is true then the server will just send that change to the other players but not patch the XML file.
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Parts-syncronization?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
