@@ -2,6 +2,10 @@
 
 Being said that, most part mods and mods that don't modify KSP to the extreme should work (Mechjeb, Kerbal engineer, etc) if they are correctly handled in the [server mod file](./Mod-file)
 
+Important notes:
+
+- Rendezvous autopilot (Mechjeb for example) will not work if you time-warp! [more info](./Timewarp)
+
 Known mods that do not work:
 
 - BDArmory: We need a LMP-BDA-Sync mod that syncs all the events when firing weapons and such between players. There are not plans to implement that from LMP team in short term
