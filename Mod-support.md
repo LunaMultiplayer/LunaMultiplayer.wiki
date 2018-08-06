@@ -4,7 +4,7 @@ Being said that, most part mods and mods that don't modify KSP to the extreme sh
 
 Important notes:
 
-- Rendezvous autopilot (Mechjeb for example) will not work if you time-warp! [more info](./Timewarp)
+- Rendezvous autopilots (Mechjeb for example) will not work if you time-warp! [more info](./Timewarp)
 
 Known mods that do not work:
 
