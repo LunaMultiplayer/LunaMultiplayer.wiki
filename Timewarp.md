@@ -42,4 +42,6 @@ Aproximate representation from above (V = another vessel, Y = You)
 | After warp in single player:      | --------------V----Y----- |
 | After warp in LMP                 | V------------------Y----- |
 
+For this reason any standard rendezvous autopilot (Mechjeb for example) **will not work if you time-warp!**
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
