@@ -29,6 +29,7 @@
 8. Have fun!
 
 ### Important notes:
+- Settings are stored in the xml files located in the `Config` folder. There you can set up a password to make your server private, change the game mode, difficulty, etc
 - Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
 - Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in the settings file.
@@ -38,6 +39,5 @@
 - Check that your firewall does not block the traffic on that port aswell.  
 - If you host locally and want to connect, you should use your localhost IP: 127.0.0.1
 Your friends should use your public IP (if you opened your ports) or the server browser to connect to your server.
-- Settings are stored in the xml files located in the `Config` folder.
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Create-a-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
