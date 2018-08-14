@@ -1,6 +1,6 @@
 ### Welcome to the LMP wiki.
 
-Thank you for taking the time on reading the wiki! Please select a topic from the side bar.
+Thank you for taking the time on reading the wiki! Please, select a topic from the side bar.
 
 ---
 
