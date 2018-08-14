@@ -2,15 +2,17 @@
 
 Please select a topic from the side bar.
 
+---
+
 ### Origin of the name
 
 Luna ("moon" in spanish) is the name of my dog, that's why this mod it's named "Luna multiplayer" :)
 
 ### LMP History
 
-I started LMP around March 2016 as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) and it evolved to a mod with a different architecture, **this means that the code is totally different** although it still uses some concepts from [DMP](https://github.com/godarklight/DarkMultiPlayer) like using subspaces and such.
+I started LMP around March 2016 as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) but it evolved to a mod with a different architecture, **this means that the code is totally different** although it still uses some ideas from [DMP](https://github.com/godarklight/DarkMultiPlayer) like the concept of subspaces.
   
-LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job and the other contributors.
+Nevertheless LMP wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job and the other contributors as it made a solid base.
 
 At the same time, [DMP](https://github.com/godarklight/DarkMultiPlayer) was based on [KMP](https://forum.kerbalspaceprogram.com/index.php?/topic/51076-kmp-v0151-023-alpha-inactive/) and the latter was based on [Kerbal live feed](https://forum.kerbalspaceprogram.com/index.php?/topic/22945-021-kerbal-livefeed-passive-multiplayer-pluginclientserver-v071/)
 
