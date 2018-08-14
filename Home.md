@@ -6,7 +6,7 @@ Please select a topic from the side bar.
 
 ### Origin of the name
 
-Luna ("moon" in spanish) is the name of my dog, that's why this mod it's named "Luna multiplayer" :)
+Luna ("moon" in Spanish) is the name of my border collie, that's why this mod it's named "Luna multiplayer" :)
 
 ### History
 
