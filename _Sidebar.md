@@ -36,7 +36,7 @@
 * [Timewarp](./Timewarp)
 * [Performance](./Performance-tests)
 * [Acknowledgements](./Acknowledgements)
-### International
+### Russian
 * [Справочник](./Справочник)
 * [Установка, конфигурация, и запуск сервера на Linux](./Установка,-конфигурация,-и-запуск-сервера-на-Linux)
 * [Как начать играть](./Как-начать-играть)
