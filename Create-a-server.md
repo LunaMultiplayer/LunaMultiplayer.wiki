@@ -5,6 +5,7 @@
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ### Raspberry pi
+- You **need to have** basic linux knowledge (how to run a console, apt-get, etc)
 - You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
 
 ### Instructions:
