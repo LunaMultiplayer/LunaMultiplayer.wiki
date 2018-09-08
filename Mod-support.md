@@ -6,7 +6,7 @@ Known mods that do not work:
 
 - BDArmory: We need a LMP-BDA-Sync mod that syncs all the events when firing weapons and such between players. There are not plans to implement that from LMP team in short term
 
-- USI or any other life support mods do not work as there are too many things to sync between players and a specific plugin is needed
+- USI or any other life support mods do not work as there are too many things to sync between players and someone should code a specific plugin for it
 
 - Kethane or other resource mods. Untested but they may have issues if resources are shared between players
 
