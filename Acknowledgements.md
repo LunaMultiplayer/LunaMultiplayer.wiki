@@ -3,6 +3,7 @@ LMP uses the following libraries:
 ### Common:
 - [Lidgren](https://github.com/lidgren/lidgren-network-gen3)
 - [DotNetZip](https://github.com/haf/DotNetZip.Semverd) - [Nuget](https://www.nuget.org/packages/DotNetZip)
+- [Fastmember](https://code.google.com/archive/p/fast-member/) - [Latest](https://github.com/mgravell/fast-member)
 - [JsonFx (Unity)](https://github.com/jimrogerz/unity-jsonfx)
 
 ### Client:
