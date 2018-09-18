@@ -1,4 +1,4 @@
-![](../blob/master/External/Logos/RedFont/LMP_Icon_Medium.png?raw=true)
+![](../blob/master/External/Logos/RedFont/LMP_Icon_Big.png?raw=true)
 
 ### Main
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
