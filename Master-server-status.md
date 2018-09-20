@@ -1,3 +1,5 @@
+Here you can check the uptime status of every master server and it's uptime ratio
+
 ### Release:
 
 | Master server | Now | 5min | 7 days | 30 days |
