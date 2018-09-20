@@ -1,4 +1,4 @@
-Here you can check the uptime status of every master server and it's uptime ratio
+Here you can check the uptime status of every master server and it's uptime ratio.
 
 ### Release:
 
