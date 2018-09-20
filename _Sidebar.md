@@ -29,6 +29,7 @@
 * [Master server](./Master-server)
 * [Nat punchthrough](./Nat-punchthrough)
 * [Raspberry pi](./Running-a-master-server-in-a-rpi)
+* [Current status](./Master-server-status)
 ### Testing
 * [Guidelines](./Beta-testing)
 ### Misc
