@@ -1,0 +1,15 @@
+### Release:
+
+| Master server | Now | 5min | 7 days | 30 days |
+| ------------  | --- | ---- | ------ | ------- |
+[Dagger](http://servers.lunamultiplayer.com:8701)| ![](https://img.shields.io/website-up-down-green-red/http/servers.lunamultiplayer.com:8701.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000509-099821b206842d6699a879ec.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000509-099821b206842d6699a879ec.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000509-099821b206842d6699a879ec.svg?label=status) |
+[Pictocube](http://pictocube.ddns.net:8701) | ![](https://img.shields.io/website-up-down-green-red/http/pictocube.ddns.net:8701.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000524-16ff87faa78c5551d59943da.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000524-16ff87faa78c5551d59943da.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000524-16ff87faa78c5551d59943da.svg?label=status) |
+[Tekbot](http://ms.lmp.dnsd.info:8701) | ![](https://img.shields.io/website-up-down-green-red/http/http://ms.lmp.dnsd.info:8701.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000527-3db22417d8d1f2b4dc15f3d9.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000527-3db22417d8d1f2b4dc15f3d9.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000527-3db22417d8d1f2b4dc15f3d9.svg?label=status) |
+
+### Nightly:
+
+| Master server | Now | 5min | 7 days | 30 days |
+| ------------  | --- | ---- | ------ | ------- |
+[Dagger](http://servers.lunamultiplayer.com:8751)| ![](https://img.shields.io/website-up-down-green-red/http/servers.lunamultiplayer.com:8751.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000514-d57617b849e3980c0a53478e.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000514-d57617b849e3980c0a53478e.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000514-d57617b849e3980c0a53478e.svg?label=status) |
+[Pictocube](http://pictocube.ddns.net:8711) | ![](https://img.shields.io/website-up-down-green-red/http/pictocube.ddns.net:8711.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000525-20a7f5de2fa7556ebd1ed41f.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000525-20a7f5de2fa7556ebd1ed41f.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000525-20a7f5de2fa7556ebd1ed41f.svg?label=status) |
+[Tekbot](http://ms.lmp.dnsd.info:8751) | ![](https://img.shields.io/website-up-down-green-red/http/http://ms.lmp.dnsd.info:8751.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000529-c1db3d7812e30e9f8c397237.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000529-c1db3d7812e30e9f8c397237.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000529-c1db3d7812e30e9f8c397237.svg?label=status) |
