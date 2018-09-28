@@ -8,6 +8,8 @@
 - You **need to have** basic linux knowledge (how to run a console, apt-get, etc)
 - You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
 
+---
+
 ### Instructions:
 
 1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP).
@@ -28,6 +30,8 @@
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
 7. The other clients can connect through the server browser or they can connect manually using your public IP address (you will need to open a specific port)
 8. Have fun!
+
+---
 
 ### Important notes:
 - Settings are stored in the xml files located in the `Config` folder. There you can set up a password to make your server private, change the game mode, difficulty, etc
