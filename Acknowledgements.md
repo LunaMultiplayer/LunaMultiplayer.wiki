@@ -7,7 +7,7 @@ LMP uses the following libraries:
 - [JsonFx (Unity)](https://github.com/jimrogerz/unity-jsonfx)
 
 ### Client:
-- [TPL (task parallel library) for unity](https://github.com/couchbasedeps/dotnet-tpl35)
+- [TPL (task parallel library)](https://www.nuget.org/packages/TaskParallelLibrary)
 - [Harmony](https://github.com/pardeike/Harmony)
 
 ### Server & Master Server:
