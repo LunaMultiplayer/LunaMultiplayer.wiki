@@ -28,7 +28,7 @@ Tips & Troubleshooting
 =======
 If you use git via WSL (Windows Subsystem for Linux), chances are your File Systems are Case Sensitive. The codebase and build files are not built with that in mind, so there can be errors about missing source files, e.g. KspCompatible.cs vs. KSPCompatible.cs 
 
-One approach is to turn it off per-directory, or to turn it off wholesale in /etc/wsl.conf - 
+One approach is to turn it off per-directory, or to turn it off wholesale by editing or creating a /etc/wsl.conf:
 ```
 [automount]
 enabled = true
