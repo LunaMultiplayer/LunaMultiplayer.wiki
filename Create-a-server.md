@@ -12,7 +12,7 @@
 
 ### Instructions:
 
-1. Download the latest release as described [here](./How-to-get-the-latest-version-of-LMP).
+1. Download the LMP [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds).
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
@@ -29,7 +29,6 @@
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 7. If you host the server and you want to connect to your own machine you should use your local IP: **127.0.0.1**
 7. The other clients can connect through the server browser or they can connect manually using your public IP address (you will need to open a specific port)
-8. Have fun!
 
 ---
 
