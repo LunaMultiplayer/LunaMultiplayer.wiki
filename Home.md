@@ -5,7 +5,7 @@ Thank you for taking the time to read the wiki! Please, select a topic from the 
 ---
 
 LMP supports windows, linux and mac. The installation of the client part is the same for every OS.  
-Check the [create a server page](./Create-a-server) to see how to install and run a server in every OS
+Check the [create a server page](./Create-a-server) to see how to install and run a server on win/linux/mac
 
 ---
 
