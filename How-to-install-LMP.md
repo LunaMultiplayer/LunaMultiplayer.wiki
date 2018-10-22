@@ -1,5 +1,7 @@
 First of all get the version you want by reading: **[How to get the latest stable version of LMP](./How-to-get-the-latest-version-of-LMP)** or **[How to get the latest nightly version of LMP](./How-to-get-nightly-builds)**
 
+The installation of the LMP client is the same for every OS
+
 Once you've downloaded the desired version, you will see 2 folders in the .zip file.
 
 - Inside the **Client** folder you will see a folder called **GameData**. You must put the **GameData** folder into your main KSP folder.
