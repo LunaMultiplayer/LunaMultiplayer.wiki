@@ -28,8 +28,8 @@ We recomend to set up your username first, because you will be recognized by it 
 
 | Icon          | Description  |
 | ------------- |:-------------:|
-| ![Dekessler](../blob/master/LmpClient/Resources/Icons/dekesslerBig.png?raw=true) | Run a dekessler |
 | ![Nuke](../blob/master/LmpClient/Resources/Icons/nukeBig.png?raw=true) | Nuke KSC  |
+| ![Dekessler](../blob/master/LmpClient/Resources/Icons/dekesslerBig.png?raw=true) | Run a dekessler |
 | ![Restart](../blob/master/LmpClient/Resources/Icons/restartServerBig.png?raw=true) | Restart the server |
 | ![Kick](../blob/master/LmpClient/Resources/Icons/kick.png?raw=true) | Kick selected player |
 | ![Ban](../blob/master/LmpClient/Resources/Icons/ban.png?raw=true) | Ban selected player |
