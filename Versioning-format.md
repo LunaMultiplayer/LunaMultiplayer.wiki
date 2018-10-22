@@ -26,6 +26,8 @@ You **must** increase the minor because a client and a server with different net
 
 - Whenever there is a small change you must increase the **build** number before doing the [github release](../releases)
 
+Important! Remember to set to 0 the **build** number whenever you change the **major** or the **minor** number
+
 ## Do not use the revision number
 
 The revision number is the fourth number in a version (1.5.32.X)
