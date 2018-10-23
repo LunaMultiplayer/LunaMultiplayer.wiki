@@ -4,6 +4,13 @@ Thank you for taking the time to read the wiki! Please, select a topic from the 
 
 ---
 
+### Generic FAQ:
+
+- LMP only supports the latest version of KSP. We don't support older KSP versions [More info](./Troubleshooting)
+- Mods are **not** officially supported on LMP. [More info](./Mod-support)
+
+---
+
 ### Origin of the name
 
 Luna ("moon" in Spanish) is the name of my border collie, that's why this mod it's named "Luna multiplayer" :)
@@ -15,6 +22,8 @@ I started LMP around March 2016 as a refactoring over [DMP](https://github.com/g
 Nevertheless, the mod wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job as it made a solid base and established a good example of where to start.
 
 At the same time, [DMP](https://github.com/godarklight/DarkMultiPlayer) was based on [KMP](https://forum.kerbalspaceprogram.com/index.php?/topic/51076-kmp-v0151-023-alpha-inactive/) and the latter was based on [Kerbal live feed](https://forum.kerbalspaceprogram.com/index.php?/topic/22945-021-kerbal-livefeed-passive-multiplayer-pluginclientserver-v071/)
+
+---
 
 <br><br><br>
 <p align="center">
