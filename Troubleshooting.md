@@ -1,3 +1,7 @@
+### Versioning:
+
+- LMP will only be compatible with the latest KSP version. We **do not support** older KSP versions
+
 ### Linux:
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues.  
