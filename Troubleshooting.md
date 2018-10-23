@@ -1,6 +1,6 @@
 ### Versioning:
 
-- LMP will only be compatible with the latest KSP version. We **don't support** older KSP versions
+- LMP will only be compatible with the latest KSP version. We **don't support** older KSP versions as this is very time consuming and we have limited resources. If you want LMP to work in an older KSP version, feel free to download the code and compile it for your needs
 
 ---
 
