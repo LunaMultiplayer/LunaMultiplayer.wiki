@@ -1,6 +1,8 @@
 ### Versioning:
 
-- LMP will only be compatible with the latest KSP version. We **do not support** older KSP versions
+- LMP will only be compatible with the latest KSP version. We **don't support** older KSP versions
+
+---
 
 ### Linux:
 
