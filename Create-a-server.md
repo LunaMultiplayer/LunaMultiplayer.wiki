@@ -29,7 +29,7 @@
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 
 - If you host the server and you want to **connect to your own machine** you should use your local IP: **127.0.0.1**
-- If you are in a LAN game, the other clients must connect to your machine using your LAN IP (usually something like 192.168.XXX.YYY)
+- If you are in a LAN game, the other clients must connect to your machine using your LAN IP (usually something like 192.168.---.---)
 - The other clients can connect through the server browser or they can connect manually using your public IP address (although you will need to open a specific port)
 
 ---
