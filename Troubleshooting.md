@@ -4,6 +4,12 @@
 
 ---
 
+### Limitations:
+
+- LMP experience is a bit different from the standard KSP experience. Be sure to check the [limitations](./Limitations) page to see what behaviours are different
+
+---
+
 ### Linux:
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues.  
