@@ -44,5 +44,7 @@
 - If you want to allow clients to connect to your server manually, be sure to open your **UDP** port or put your local IP address in the DMZ alternatively.
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.
+- Press Control+C when you want to close the server so a backup is made before exiting
+- Backup the "Universe" folder in case you want to keep your saved game somewhere safe
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Create-a-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
