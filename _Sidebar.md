@@ -5,6 +5,7 @@
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
+* [Limitations](./Limitations)
 * [Troubleshooting](./Troubleshooting)
 * [Reporting bugs](./Reporting-bugs)
 ### Server
