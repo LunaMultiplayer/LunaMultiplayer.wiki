@@ -1,4 +1,4 @@
-### Before creating a server you must have a clear knowledge of what is a LAN, external IP, internal IP and what opening ports does
+### Before creating a server you must have a clear knowledge of what is a [LAN](https://www.computerhope.com/jargon/l/lan.htm), [external IP](https://www.computerhope.com/jargon/e/externip.htm), [internal IP](https://www.computerhope.com/jargon/i/internip.htm) and what opening a port does
 
 ---
 
