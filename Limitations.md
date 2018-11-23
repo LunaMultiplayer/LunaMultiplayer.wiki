@@ -14,6 +14,6 @@ Loading a savegame implies going back in time. This doesn't make any sense in a 
 
 ## Pausing
 
-You cannot pause a multiplayer game!
+Pausing does not work. You cannot pause a multiplayer game!
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Limitations?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
