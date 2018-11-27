@@ -16,4 +16,8 @@ Loading a savegame implies going back in time. This doesn't make any sense in a 
 
 Pausing does not work. You cannot pause a multiplayer game!
 
+## Tourist contracts
+
+Tourist contracts in career mode are not supported. They are very difficult to sync across players as they involve having kerbals in the roster so we just disabled them
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Limitations?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
