@@ -20,4 +20,8 @@ Pausing does not work. You cannot pause a multiplayer game!
 
 Tourist contracts in career mode are not supported. They are very difficult to sync across players as they involve having kerbals in the roster so we just disabled them
 
+## Rescue contracts
+
+Rescue contracts are disabled for several syncing issues [More details here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/226#issuecomment-431831526)
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Limitations?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
