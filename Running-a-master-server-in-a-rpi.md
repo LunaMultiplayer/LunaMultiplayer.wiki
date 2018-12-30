@@ -74,6 +74,7 @@ lxterminal -e /home/pi/Desktop/AutorunMSNightly.sh
 ---
 ### If you also want to use windows remote dekstop:
 
+0: `sudo apt-get update`  
 1: Install XRDP `sudo apt-get install xrdp`  
 2: Run `sudo nano /etc/xrdp/xrdp.ini`  
 3: Create the following entry ABOVE the [Xorg] entry
