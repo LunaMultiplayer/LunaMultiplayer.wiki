@@ -5,6 +5,7 @@ This manual describes how to **manually** get a build from appveyor, alternative
 
 ------
 # Easiest Way
+
 The easiest way is to use the `$nightly` command in our [Discord server](http://lunamultiplayer.com/discord), which automatically outputs the latest nightly download URL.
 ------
 # Manually
