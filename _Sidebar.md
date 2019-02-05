@@ -1,7 +1,7 @@
 ![](../blob/master/External/Logos/RedFont/LMP_Icon_Big.png?raw=true)
 
 ### Main
-* [Latest Version](./How-to-get-the-latest-version-of-LMP)
+* [Latest Versiond](./How-to-get-the-latest-version-of-LMP)
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
