@@ -49,4 +49,39 @@
 - If you own a dedicated server, you can list it [here](../blob/master/MasterServersList/DedicatedServersList.txt) so it will appear with a rainbow effect on the server browser
 - If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
 
+---
+
+### Docker:
+To build and run the LunaMultiplayer Server as a container (on Linux, x86) with persistent data in /opt/LunaMultiplayer, create the directories:
+
+```
+mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMultiplayer/
+```
+
+Download the Dockerfile and build the container locally:
+```
+wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Dockerfile
+
+docker build . --tag=lunamultiplayer
+```
+
+Create the container and start it:
+```
+docker create \
+  --name=lunamultiplayer \
+  -e TZ=CET \
+  -p 8800:8800/udp  \
+  -p 8801:8801/udp  \
+  -v /opt/LunaMultiplayer/Config:/LMPServer/Config  \
+  -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe  \
+  -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins  \
+  -v /opt/LunaMultiplayer/logs:/LMPServer/logs  \
+  --restart unless-stopped lunamultiplayer
+
+docker start lunamultiplayer
+```
+Now you can start and stop the server with docker start lunamultiplayer / docker stop lunamultiplayer. If your docker service is starting on boot, so is your luna server (if not manually stopped).
+
+If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to /opt/LunaMultiplayer and start the container.
+
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Create-a-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
