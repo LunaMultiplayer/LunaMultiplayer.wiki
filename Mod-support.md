@@ -4,7 +4,7 @@ Being said that, most part mods and mods that don't modify KSP to the extreme sh
 
 Known mods that do not work:
 
-- BDArmory: We need a LMP-BDA-Sync mod that syncs all the events when firing weapons and such between players. There are not plans to implement that from LMP team in short term
+- BDArmory: We need a LMP-BDA-Sync mod that syncs all the events when firing weapons and such between players. There are not plans to implement that from LMP team in short term. **Important: There is LMP-BDA Plugin! [link](https://github.com/jrodrigv/BDAMultiplayer/releases)**
 
 - USI or any other life support mods do not work as there are too many things to sync between players and someone should code a specific plugin for it
 
