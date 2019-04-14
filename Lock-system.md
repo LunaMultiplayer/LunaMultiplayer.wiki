@@ -2,11 +2,11 @@ The idea of the lock system is to have a list of wich vessels are controled by s
 
 There are 4 lock types.
 
--Asteroid
--Spectator
--Control
--Update
--Unloaded update
+- Asteroid
+- Spectator
+- Control
+- Update
+- Unloaded update
 
 Asteroid Lock:
 The player that has this lock is the one in charge of spawning asteroids
