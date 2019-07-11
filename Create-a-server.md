@@ -47,7 +47,7 @@
 - Press `Control+C` when you want to close the server so a backup is made before exiting
 - Backup the `Universe` folder in case you want to keep your saved game somewhere safe
 - If you want to flag your server as dedicated and have a custom color or the rainbow effect in the browser check [this wiki page](./Dedicated-server)
-- Do not put flags manually in the `Universe/Flags` folder! The server will correctly put them once a player uses one in his vessel
+- Do not put flags manually in the `Universe/Flags` folder! The server will correctly put them once a player use one in his vessel
 - If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
 
 ---
