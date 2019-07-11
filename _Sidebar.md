@@ -10,6 +10,7 @@
 * [Reporting bugs](./Reporting-bugs)
 ### Server
 * [Create a server](./Create-a-server)
+* [Dedicated server](./Dedicated-server)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 ### Mods
