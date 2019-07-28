@@ -35,7 +35,6 @@
 ### Testing
 * [Guidelines](./Beta-testing)
 ### Misc
-* [LMP History](./History)
 * [Timewarp](./Timewarp)
 * [Performance](./Performance-tests)
 * [Acknowledgements](./Acknowledgements)
