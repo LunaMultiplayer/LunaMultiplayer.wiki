@@ -1,3 +1,9 @@
+### Current maintainers.
+
+ - [gavazquez](https://github.com/gavazquez)
+
+---
+
 ### Welcome to the LMP wiki.
 
 Thank you for taking the time to read the wiki! Please, select a topic from the side bar.
