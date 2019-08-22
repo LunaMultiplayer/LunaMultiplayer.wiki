@@ -1,6 +1,6 @@
 ### Current maintainers.
 
- - [gavazquez](https://github.com/gavazquez)
+ - [gavazquez (Dagger)](https://github.com/gavazquez)
 
 ---
 
