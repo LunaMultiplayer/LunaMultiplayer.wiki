@@ -1,4 +1,4 @@
-### Current maintainers.
+### Current maintainers:
 
  - [gavazquez (Dagger)](https://github.com/gavazquez)
 
