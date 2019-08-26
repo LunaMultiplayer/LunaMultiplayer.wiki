@@ -102,9 +102,9 @@ Example:
 ```
 ------------------------------------------------------------------------------------------
 
-Finally here you can specify the allowed parts on the server. Bear in mind that if a player does not have a part in his game that is listed here he **WILL NOT see that vessel** as you can't load a vessel with parts that you don't have!
+Finally here you can specify the allowed parts on the server. Bear in mind that if a player does not have a part in his game that is listed here they **WILL NOT see that vessel** as you can't load a vessel with parts that you don't have!
 
-Also, if a player launch a vessel that have parts not listed here he will be sent to KSC and a popup listing the invalid parts will appear
+Also, if a player launch a vessel that have parts not listed here they will be sent to KSC and a popup listing the invalid parts will appear
 
 ```XML
 <AllowedParts>
