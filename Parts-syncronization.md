@@ -74,7 +74,7 @@ This will leave the XML like:
 - It's a good practice to write an XML comment explaining what a field does and why it has been customized
 - The custom XML is read just when you start KSP and the loading screen is rendered.
 - If there's any error while reading the XML file the whole module customization will be ignored and an error will be shown in the log.
-- If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/Client/ModuleStore/XML/), feel free to add customizations for mod part modules or bundle them with your mod plugin
+- If you consider that a field of a module should be ignored or you have a better interval for a part field, please feel free to do a pull request to the [specific file](../blob/master/LmpClient/ModuleStore/XML/), feel free to add customizations for mod part modules or bundle them with your mod plugin
 - Feel free to check out existing module customizations if you need more examples
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Parts-syncronization?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
