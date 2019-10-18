@@ -4,7 +4,7 @@ LMP uses many standard windows libraries that KSP does not include for example:
 - System.Threading
 - System.Transactions
 
-KSP will require them upon start so in this case, install Unity 2017.1.3p1 and pick the correct dlls from there and copy them to External/Dependencies
+KSP will require them upon start so in this case, install Unity 1.8: 2019.2.2f1 and pick the correct dlls from there and copy them to External/Dependencies
 
 Usually the folder to pick the dlls in unity is:  
 `C:\Program Files\Unity\Editor\Data\Mono\lib\mono\unity`
