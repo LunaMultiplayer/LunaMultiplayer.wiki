@@ -1,7 +1,7 @@
 Here you can check the uptime status of every master server and it's uptime ratio.
 
 ### Release:
-
+<!---Comment--->
 | Master server | Now | 5min | 7 days ratio | 30 days ratio |
 | ------------  | --- | ---- | ------------ | ------------- |
 [Dagger](http://servers.lunamultiplayer.com:8701)| ![](https://img.shields.io/website-up-down-brightgreen-red/http/servers.lunamultiplayer.com:8701.svg?label=status) | ![](https://img.shields.io/uptimerobot/status/m781000509-099821b206842d6699a879ec.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/7/m781000509-099821b206842d6699a879ec.svg?label=status) | ![](https://img.shields.io/uptimerobot/ratio/m781000509-099821b206842d6699a879ec.svg?label=status) |
