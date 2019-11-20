@@ -36,6 +36,7 @@
 ---
 
 ### Important notes:
+- If you use Hamanchi, proxies, VPN or such things, you're on your own. LMP does not support them
 - Check [this page](./Mod-file) to see how to make mods/parts and expansions mandatory or forbidden
 - Settings are stored in the xml files located in the `Config` folder. There you can set up a password to make your server private, change the game mode (Career/Sandbox/Science), difficulty, etc
 - Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
