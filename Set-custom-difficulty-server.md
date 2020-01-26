@@ -1,6 +1,6 @@
 1) Close the server if it's already running
-2) Open Settings.xml file and set GameDifficulty to "Custom"
-**You MUST set it to custom if you want to eddit commnet values or other advanced settings!**
+2) Open Settings.xml file and set GameDifficulty to "Custom"  
+**You MUST set it to custom if you want to edit comm-net values or other advanced settings!**
 
 ```XML
   <!--Specify the gameplay difficulty of the server. Values: Easy, Normal, Moderate, Hard, Custom-->
