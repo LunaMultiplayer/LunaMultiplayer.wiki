@@ -30,6 +30,6 @@ The easiest way is to use the `$nightly` command in our [Discord server](http://
 
 6) Once you've downloaded the file, follow the [installation manual](./How-to-install-LMP) to put the files where they belong
 
-7) If you find a bug while testing, please be sure to report them trough the [issues](../../issues) page
+7) If you find a bug while testing, please be sure to report them trough the [issues](../issues) page
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-get-nightly-builds?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
