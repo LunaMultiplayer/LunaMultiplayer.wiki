@@ -1,3 +1,5 @@
+Kerbnet: If you use "Easy" as a value for Game difficulty you won't see Kerbnet as it's disabled by default. In order to use it you must use a custom game difficulty or change to Normal, Moderate or Hard
+
 1) Close the server if it's already running
 2) Open Settings.xml file and set GameDifficulty to "Custom"  
 **You MUST set it to custom if you want to edit comm-net values or other advanced settings!**
