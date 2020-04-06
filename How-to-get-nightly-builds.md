@@ -3,13 +3,6 @@ This build is more updated than the latest [stable release](./How-to-get-the-lat
 
 This manual describes how to **manually** get a build from appveyor, alternatively, you can use the automatic updater on [this repo](../../../../LunaMultiplayer/LunaMultiplayerUpdater)
 
-------
-# Easiest Way
-
-The easiest way is to use the `$nightly` command in our [Discord server](http://lunamultiplayer.com/discord), which automatically outputs the latest nightly download URL.
-------
-# Manually
-
 1) Go to [this website](https://ci.appveyor.com/project/gavazquez/lunamultiplayer/branch/master) and follow this steps:
 
 2) Check that the latest build is GREEN. This means that the code compiles correctly. Otherwise, press the "History" link and select the latest GREEN build.
