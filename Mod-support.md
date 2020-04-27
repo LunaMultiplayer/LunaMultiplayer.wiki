@@ -2,7 +2,7 @@
 
 Being said that, most part mods and mods that don't modify KSP to the extreme should work (Mechjeb, Kerbal engineer, etc) if they are correctly handled in the [server mod file](./Mod-file)
 
-**Bear in mind that if you use a dlc/mod part and another player don't have that mod installed he won't be able to see your vessel!**
+**Bear in mind that if you use a dlc/mod part and another player don't have that dlc/mod installed he won't be able to see your vessel!**
 
 Known mods that do not work:
 
