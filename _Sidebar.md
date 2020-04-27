@@ -1,12 +1,12 @@
 ![](../blob/master/External/Logos/RedFont/LMP_Icon_Big.png?raw=true)
 
 ### Main
+* [Troubleshooting](./Troubleshooting)
 * [Latest Version](./How-to-get-the-latest-version-of-LMP)
 * [Nightly Version](./How-to-get-nightly-builds)
 * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
 * [Limitations](./Limitations)
-* [Troubleshooting](./Troubleshooting)
 * [Reporting bugs](./Reporting-bugs)
 ### Server
 * [Create a server](./Create-a-server)
