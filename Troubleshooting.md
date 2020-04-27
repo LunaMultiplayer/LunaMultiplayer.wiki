@@ -1,3 +1,7 @@
+### I can see me friend but he can't see me / I can't see other players
+
+- This usually happens when you use a part that the other players don't have. This could happen if you use a part from a DLC that your friend doesn't have or you use a part from a mod that the other client doesn't have installed.
+
 ### Versioning:
 
 - LMP will only be compatible with the latest KSP version. We **don't support** older KSP versions as this is very time consuming and we have limited resources. If you want LMP to work in an older KSP version, feel free to download the code and compile it for your needs
