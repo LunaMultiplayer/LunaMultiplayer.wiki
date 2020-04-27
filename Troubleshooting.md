@@ -1,6 +1,6 @@
 ### I can see me friend but he can't see me / I can't see other players
 
-- This usually happens when you use a part that the other players don't have. This could happen if you use a part from a DLC that your friend doesn't have or you use a part from a mod that the other client doesn't have installed.
+- This usually happens when you use a part that the other players don't have. Probably you are using a part from a DLC or a mod that your friend doesn't have.
 
 ---
 
