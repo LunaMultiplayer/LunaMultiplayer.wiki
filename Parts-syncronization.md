@@ -3,7 +3,7 @@
 Most of the parts in KSP implement modules. Those modules have fields that define the state of a part.
 
 For example, a solar panel implements the `ModuleDeployablePart` and that module has the field `deployState` that defines if the panel is extended or not.
-When LMP starts, it reads the XML part configuration files and it will trigger an event adn send it to the other players every time a field that is defined in the XML changes it's value.
+When LMP starts, it reads the XML part configuration files and it will trigger an event and send it to the other players every time a field that is defined in the XML changes it's value.
 
 Also, every part module implement **events**. Those are the functions that are executed whenever you press a button in the right mouse button menu of a part.
 
