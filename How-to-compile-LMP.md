@@ -12,7 +12,7 @@
 6) Adjust the `Scripts\SetDirectories.bat` file with the correct KSP Directory.  
     The line to edit is: `SET KSPPATH=C:\Kerbal Space Program`
 
-7) Copy the `Assembly-CSharp.dll`, `UnityEngine.dll` and `UnityEngine.Ui.dll` files from `C:\Kerbal Space Program\KSP_x64_Data\Managed` to `External/KSPLibraries`. You **MUST** repeat this process every time KSP is updated.
+7) Copy the `Assembly-CSharp.dll`, `UnityEngine.dll`, `UnityEngine.AnimationModule.dll`, `UnityEngine.CoreModule.dll`, `UnityEngine.ImageConversionModule.dll`, `UnityEngine.IMGUIModule.dll`, `UnityEngine.InputLegacyModule.dll`, `UnityEngine.PhysicsModule.dll`, `UnityEngine.TextRenderingModule.dll`, `UnityEngine.UI.dll` and `UnityEngine.UnityWebRequestModule.dll` files from `C:\Kerbal Space Program\KSP_x64_Data\Managed` to `External/KSPLibraries`. You **MUST** repeat this process every time KSP is updated.
 
 10) Make sure you have `Debug` mode set in Visual studio at the top.  
     Do not use `Release` mode as developers only test with Debug.
