@@ -65,7 +65,7 @@ mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMult
 
 Download the Dockerfile and build the container locally:
 ```
-wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Dockerfile
+wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Dockerfile_Server
 
 docker build . --tag=lunamultiplayer
 ```
