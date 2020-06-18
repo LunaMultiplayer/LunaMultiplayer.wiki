@@ -2,7 +2,7 @@
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
 - If server list connection does not work try direct connection by opening your port.
 - Try to connect to a public server to see if it's a problem of the host or the client
-- Read **completely **the [Create a server](./Create-a-server)
+- Read **completely** the [Create a server](./Create-a-server) page
 
 ### I can see me friend but he can't see me / I can't see other players
 
