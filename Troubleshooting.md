@@ -1,3 +1,9 @@
+### Can't connect to my friend server / A friend cannot connect to my server
+- If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
+- If server list connection does not work try direct connection by opening your port.
+- Try to connect to a public server to see if it's a problem of the host or the client
+- Read **completely **the [Create a server](./Create-a-server)
+
 ### I can see me friend but he can't see me / I can't see other players
 
 - This usually happens when you use a part that the other players don't have. Probably you are using a part from a DLC or a mod that your friend doesn't have.
