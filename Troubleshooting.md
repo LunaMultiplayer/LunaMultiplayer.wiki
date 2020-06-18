@@ -1,6 +1,6 @@
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
-- Read **completely** the [Create a server](./Create-a-server) page
+- Read **completely** the [create a server](./Create-a-server) page
 - If server list connection does not work try direct connection by opening your port.
 - Try to connect to a public server to see if it's a problem of the host or the client
 - Network problems are difficult to solve ant there's no generic solution
