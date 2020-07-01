@@ -17,7 +17,7 @@ Note: Remember that you must set the "Debugging information" to ´portable´ in 
 _Original link:_
 _http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/_
 
-_Version of unity for KSP 1.8: 2019.2.2f1_
+_Version of unity for KSP 1.10: 2019.2.2f1_
 _(https://unity3d.com/unity/whats-new/2019.2.2)_
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Debugging-in-Visual-studio?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
