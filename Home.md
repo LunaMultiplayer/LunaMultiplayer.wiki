@@ -26,7 +26,7 @@ Luna ("moon" in Spanish) is the name of my border collie, that's why this mod it
 
 ### History
 
-[gavazquez (Dagger)](https://github.com/gavazquez) started LMP around March 2016 as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) but it evolved to a mod with a different architecture, **this means that the code is totally different** although it still uses some ideas from [DMP](https://github.com/godarklight/DarkMultiPlayer) like the concept of subspaces.
+[gavazquez (Dagger)](https://github.com/gavazquez) started LMP around March 2016 as a refactoring over [DMP](https://github.com/godarklight/DarkMultiPlayer) mod by [godarklight](https://github.com/godarklight) but it evolved to a mod with a different architecture, **this means that the code is totally different** although it uses some ideas from [DMP](https://github.com/godarklight/DarkMultiPlayer) like the concept of subspaces.
   
 Nevertheless, the mod wouldn't exist if it wasn't for [godarklight's](https://github.com/godarklight) job as it made a solid base and established a good example of where to start.
 
