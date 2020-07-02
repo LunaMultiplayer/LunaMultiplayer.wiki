@@ -3,7 +3,7 @@
 - Read **completely** the [create a server](./Create-a-server) page
 - If server list connection does not work try direct connection by opening your port.
 - Try to connect to a public server to see if it's a problem of the host or the client
-- Network problems are difficult to solve ant there's no generic solution
+- Network problems are difficult to solve ant there are no generic solutions
 
 ### I can see me friend but he can't see me / I can't see other players
 
