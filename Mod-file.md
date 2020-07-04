@@ -86,19 +86,16 @@ Example:
 ```
 ------------------------------------------------------------------------------------------
 
-Here you can list the forbidden parts. People with those parts won't be able to connect to your server
+Here you can list the allowed resources. If a player launch a vessel that have resources not listed here they will be sent to KSC and a popup listing the invalid resources will appear
 
 Example:
 ```XML
-<ForbiddenParts>
-  <ForbiddenPart>
-    <Text>I hate this part! do not use it around my server!</Text>
-    <PartName>hatedpart1</PartName>
-  </ForbiddenPart>
-  <ForbiddenPart>
-    <PartName>hatedpart2</PartName>
-  </ForbiddenPart>
-</ForbiddenParts>
+  <AllowedResources>
+    <string>LiquidFuel</string>
+    <string>MonoPropellant</string>
+    <string>Oxidizer</string>
+    <string>SolidFuel</string>
+  </AllowedResources>
 ```
 ------------------------------------------------------------------------------------------
 
