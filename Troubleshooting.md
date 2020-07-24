@@ -9,6 +9,9 @@
 
 - This usually happens when you use a part that the other players don't have. Probably you are using a part from a DLC or a mod that your friend doesn't have.
 
+### There's lagging
+- **If your KSP clock is yellow** it means that your KSP is struggling to keep the physics clock at 30fps. This usually happens when the vessel has too many parts and as LMP doesn't have server side physics the KSP clock will have to sync with the server clock once the difference is big. During that synchronization the throttle is reset and the vessel "jumps". Try to use vessels with less parts or reduce the amount of visual mods so the KSP clock is not yellow
+
 ---
 
 ### Versioning:
