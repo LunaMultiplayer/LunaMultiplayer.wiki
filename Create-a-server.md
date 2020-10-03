@@ -66,14 +66,15 @@ mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMult
 Download the Dockerfile and build the container locally:
 ```
 wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Dockerfile_Server
+edit Dockerfile_Server (vi nano or whatever you are using) and change ARG LMP_VERSION=0.25.0 to current version
 
-docker build . --tag=lunamultiplayer
+docker build --file Dockerfile_Server -t lmpsrv:latest .
 ```
 
 Create the container and start it:
 ```
 docker create \
-  --name=lunamultiplayer \
+  --name=lmpsrv\
   -e TZ=CET \
   -p 8800:8800/udp  \
   -p 8801:8801/udp  \
@@ -81,11 +82,11 @@ docker create \
   -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe  \
   -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins  \
   -v /opt/LunaMultiplayer/logs:/LMPServer/logs  \
-  --restart unless-stopped lunamultiplayer
+  --restart unless-stopped lmpsrv
 
-docker start lunamultiplayer
+docker start lmpsrv
 ```
-Now you can start and stop the server with docker start lunamultiplayer / docker stop lunamultiplayer. If your docker service is starting on boot, so is your luna server (if not manually stopped).
+Now you can start and stop the server with docker start lmpsrv / docker stop lmpsrv. If your docker service is starting on boot, so is your luna server (if not manually stopped).
 
 If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to /opt/LunaMultiplayer and start the container.
 
