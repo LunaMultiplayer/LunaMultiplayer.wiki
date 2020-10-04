@@ -77,7 +77,7 @@ docker create \
   --name=lmpsrv\
   -e TZ=CET \
   -p 8800:8800/udp  \
-  -p 8801:8801/udp  \
+  -p 8900:8900/udp  \
   -v /opt/LunaMultiplayer/Config:/LMPServer/Config  \
   -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe  \
   -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins  \
