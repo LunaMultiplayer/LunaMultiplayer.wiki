@@ -1,9 +1,9 @@
-1) Download and install Visual Studio 2017 to write and build the dll. Any version will work.  
-    You can get the community version [here](https://www.visualstudio.com/es/downloads/)
+1) Download and install Visual Studio 2019 to write and build the dll. Any version will work.  
+    You can get the community version [here](https://www.visualstudio.com/en/downloads/)
 
-2) Make sure that the `.NET framework 4.7 development tools` is installed in your VS2017. You can do it by selecting the `.NET desktop development` workload in the visual studio installer and then selecting the `.NET framework 4.7 development tools` component in the right panel
+2) Make sure that the `.NET framework 4.8 development tools` is installed in your VS2019. You can do it by selecting the `.NET desktop development` workload in the visual studio installer and then selecting the `.NET framework 4.8 development tools` component in the right panel
 
-3) Make sure that the `Tools for Unity` is installed in your VS2017. You can do it by selecting the `Game development with Unity` workload  in the visual studio installer, also you can uncheck the `Unity XXXX 64-bit Editor` in the right panel to save some space
+3) Make sure that the `Tools for Unity` is installed in your VS2019. You can do it by selecting the `Game development with Unity` workload  in the visual studio installer, also you can uncheck the `Unity XXXX 64-bit Editor` in the right panel to save some space
 
 4) Now that you've got the necessary tools, use git to checkout and pull the latest copy of the LunaMultiplayer project.
 
