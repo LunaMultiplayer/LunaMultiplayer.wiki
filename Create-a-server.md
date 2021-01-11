@@ -65,7 +65,7 @@ mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMult
 
 Download the Dockerfile and build the container locally:
 ```
-wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/master/Dockerfile_Server
+wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/0.27.0/Dockerfile_Server
 edit Dockerfile_Server (vi nano or whatever you are using) and change ARG LMP_VERSION=0.25.0 to current version
 
 docker build --file Dockerfile_Server -t lmpsrv:latest .
