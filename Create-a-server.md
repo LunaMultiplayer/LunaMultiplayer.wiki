@@ -25,7 +25,7 @@
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
- - Linux/Raspberry pi LMP version above or equal to 0.28 (KSP 1.12 and above): Start the server with the command `dotnet Server.exe`  
+ - Linux/Raspberry pi LMP version above or equal to 0.28 (KSP 1.12 and above): Start the server with the command `dotnet Server.dll`  
  - Linux/Raspberry pi LMP versions older than 0.28 (KSP below 1.12): Start the server with the command `mono Server.exe`  
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
