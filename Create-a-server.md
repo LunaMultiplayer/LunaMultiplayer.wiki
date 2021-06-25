@@ -4,18 +4,18 @@
 
 ### Linux prerequisite
 - You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
-##### LMP version above or equal to 0.28 (KSP 1.12 and above)
+##### LMP version above or equal to 0.28 (KSP >= 1.12)
 - You need dotnet installed. Check it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
-##### LMP versions older than 0.28 (KSP below 1.12)
+##### LMP versions older than 0.28 (KSP < 1.12)
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ---
 
 ### Raspberry pi prerequisite
 - You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
-##### LMP version above or equal to 0.28 (KSP 1.12 and above)
+##### LMP version above or equal to 0.28 (KSP >= 1.12)
 - You need dotnet installed. Check it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
-##### LMP versions older than 0.28 (KSP below 1.12)
+##### LMP versions older than 0.28 (KSP < 1.12)
 - You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
 ---
 
@@ -25,8 +25,8 @@
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
- - Linux/Raspberry pi LMP version above or equal to 0.28 (KSP 1.12 and above): Start the server with the command `dotnet Server.dll`  
- - Linux/Raspberry pi LMP versions older than 0.28 (KSP below 1.12): Start the server with the command `mono Server.exe`  
+ - Linux/Raspberry pi LMP version above or equal to 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
+ - Linux/Raspberry pi LMP versions older than 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
  - Linux/Raspberry pi: To stop the server, kill the process with **Ctrl + C**.
