@@ -4,7 +4,7 @@
 
 ### Windows prerequisite
 
-- You need dotnet runtime 5 or above installed. Get it [here](https://dotnet.microsoft.com/download/dotnet/5.0)
+- You need ".NET Runtime" 5 or above installed. Get it [here](https://dotnet.microsoft.com/download/dotnet/5.0)
 
 ---
 
