@@ -17,6 +17,9 @@ Note: Remember that you must set the "Debugging information" to ´portable´ in 
 _Original link:_
 _http://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/_
 
+_Updated version:_
+_https://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/page/7/&tab=comments#comment-3688332_
+
 _Version of unity for KSP 1.12: 2019.4.18f1_
 _(https://unity3d.com/unity/whats-new/2019.4.18)_
 
