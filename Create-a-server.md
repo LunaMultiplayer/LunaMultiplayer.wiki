@@ -3,16 +3,16 @@
 ---
 
 ### Linux prerequisite
-LMP version < 0.28
+##### LMP version < 0.28
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
-LMP version >= 0.28
+##### LMP version >= 0.28
 - You need dotnet installed. Check it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
 
 ### Raspberry pi
-- You **need to have** basic linux knowledge (how to run a console, apt-get, etc)
-LMP version < 0.28
+- You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
+##### LMP version < 0.28
 - You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
-LMP version >= 0.28
+##### LMP version >= 0.28
 - You need dotnet installed. Check it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
 ---
 
