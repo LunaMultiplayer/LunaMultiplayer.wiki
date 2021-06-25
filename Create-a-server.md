@@ -9,7 +9,9 @@
 ##### LMP versions older than 0.28 (KSP below 1.12)
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
-### Raspberry pi
+---
+
+### Raspberry pi prerequisite
 - You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
 ##### LMP version above or equal to 0.28 (KSP 1.12 and above)
 - You need dotnet installed. Check it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
