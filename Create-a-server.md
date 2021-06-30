@@ -8,21 +8,14 @@
 
 ---
 
-### Linux prerequisite
+# Linux/Raspberry pi prerequisite
+
 - You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
 ##### LMP version >= 0.28 (KSP >= 1.12)
-- You need dotnet installed. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
+- You need dotnet installed. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux) or [here](http://www.mono-project.com/download/stable/#download-lin-raspbian) if you're using a raspberry pi
 ##### LMP versions < 0.28 (KSP < 1.12)
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
----
-
-### Raspberry pi prerequisite
-- You **need to have** basic linux knowledge (how to run a console, apt-get, etc)  
-##### LMP version >= to 0.28 (KSP >= 1.12)
-- You need dotnet installed. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
-##### LMP versions < 0.28 (KSP < 1.12)
-- You will need the latest mono version. You can get it following the manual [here](http://www.mono-project.com/download/stable/#download-lin-raspbian)
 ---
 
 ### Instructions:
