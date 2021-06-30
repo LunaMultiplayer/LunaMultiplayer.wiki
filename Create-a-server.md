@@ -6,6 +6,8 @@
 
 - You need ".NET Runtime" 5 or above installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)
 
+![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
+
 ---
 
 # Linux/Raspberry pi prerequisite
