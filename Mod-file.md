@@ -15,7 +15,7 @@ This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` 
 <AllowNonListedPlugins>true</AllowNonListedPlugins>
 ```
 
-Turning this to false disable mods unless they are specified
+Turning this to false disable mods except the ones that are mandatory
 
 ------------------------------------------------------------------------------------------
 
