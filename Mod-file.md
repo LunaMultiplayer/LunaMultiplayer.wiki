@@ -14,7 +14,9 @@ This setting allows to load .dlls that are NOT listed on the `MandatoryPlugins` 
 ```XML
 <AllowNonListedPlugins>true</AllowNonListedPlugins>
 ```
+
 Turning this to false disable mods unless they are specified
+
 ------------------------------------------------------------------------------------------
 
 This section allows to specify required expansions
