@@ -6,7 +6,7 @@ First of all make sure that you've read the [How to compile LMP](./How-to-compil
 2- Windows: Copy the files `UnityPlayer.dll` and `WinPixEventRuntime.dll` from the folder `LunaMultiPlayer\External\DebugLMP` to your root KSP directory, next to the KSP.exe. You also have a backup of the original `UnityPlayer_ORIGINAL.dll` in case you want to go back  
    Linux: Copy the file `UnityPlayer.so` from the folder `LunaMultiPlayer\External\DebugLMP` to your root KSP directory, next to the KSP.x86_64. You also have a backup of the original `UnityPlayer_ORIGINAL.so` in case you want to go back  
 
-3- Open the file `boot.config` inside the KSP_x64_Data directory and add the following line at the bottom: `player-connection-debug=1`
+3- Open the file `boot.config` inside the `KSP_x64_Data` (Windows) or `KSP_Data` (macOS/Linux) directory and add the following line at the bottom: `player-connection-debug=1`
 
 4- Launch KSP
 
