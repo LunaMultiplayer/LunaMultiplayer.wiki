@@ -54,8 +54,8 @@
 - If you set "Easy" as difficulty you won't see Kerbnet. Check [custom difficulty](./Set-custom-difficulty-server) page to see how to set a custom difficulty
 - Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in one of the settings files.
-- You don't need to open ports unless you want that the clients connect to your server manually without the use of a master server.
-- If you want to allow clients to connect to your server manually, be sure to open your **UDP** port or put your local IP address in the DMZ alternatively.
+- You **don't need to open ports** unless you want that the clients connect to your server **manually** (entering the IP) and without the use of the [master server](./Master-server).
+- If you want to allow clients to connect to your server **manually**, be sure to open your **UDP** port or put your local IP address in the DMZ alternatively.
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.
 - Press `Control+C` when you want to close the server so a backup is made before exiting
