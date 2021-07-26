@@ -47,23 +47,29 @@
 ---
 
 ### Important notes:
+#### Network:
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
-- Check [this page](./Mod-file) to see how to make mods/parts and expansions mandatory or forbidden
-- Settings are stored in the xml files located in the `Config` folder. There you can set up a password to make your server private, change the game mode (Career/Sandbox/Science), difficulty, etc
 - Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
-- If you set "Easy" as difficulty you won't see Kerbnet. Check [custom difficulty](./Set-custom-difficulty-server) page to see how to set a custom difficulty
-- Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in one of the settings files.
 - You **don't need to open ports** unless you want that the clients connect to your server **manually** (entering the IP) and without the use of the [master server](./Master-server).
 - If you want to allow clients to connect to your server **manually**, be sure to open your **UDP** port or put your local IP address in the DMZ alternatively.
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.
+- If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
+- The current 0.29 nightlies have support for IPv6. With IPv6, even clients behind symmetric NAT or CGNAT can connect to your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
+
+#### Mods:
+- Check [this page](./Mod-file) to see how to make mods/parts and expansions mandatory or forbidden
+
+#### General:
+- Settings are stored in the xml files located in the `Config` folder. There you can set up a password to make your server private, change the game mode (Career/Sandbox/Science), difficulty, etc
+- If you set "Easy" as difficulty you won't see Kerbnet. Check [custom difficulty](./Set-custom-difficulty-server) page to see how to set a custom difficulty
+- Do **not** put the LMPServer folder inside the `GameData` folder of KSP.
 - Press `Control+C` when you want to close the server so a backup is made before exiting
 - Backup the `Universe` folder in case you want to keep your saved game somewhere safe
 - Remove the `Universe` folder to start a new game from scratch
 - If you want to flag your server as dedicated and have a custom color or the rainbow effect in the browser check [this wiki page](./Dedicated-server)
 - Do not put flags manually in the `Universe/Flags` folder! The server will correctly put them once a player use one in his vessel
-- If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
 
 ---
 
