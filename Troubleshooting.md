@@ -39,6 +39,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 
 ### Server:
 
+- Console window closes instantly, server doesn't start: Make sure you have .NET 5 installed. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
 - Read the **important notes** section in the [create a server](./Create-a-server) page
 
 ---
