@@ -93,7 +93,7 @@ RUN apk add icu-libs libstdc++ libgcc wget
 
 RUN wget $LMP_URL && \
     unzip $LMP_FILENAME && \
-    rm -rf $LMP_FILENAME LMPClient LMP\ Readme.txt
+    rm -rf $LMP_FILENAME LMP\ Readme.txt
 
 EXPOSE 8800/udp 8900/tcp
 VOLUME "/LMPServer/Config" "/LMPServer/Plugins" "/LMPServer/Universe" "/LMPServer/logs"
