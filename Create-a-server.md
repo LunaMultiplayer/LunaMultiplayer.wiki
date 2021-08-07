@@ -76,34 +76,55 @@
 ### Docker:
 To build and run the LunaMultiplayer Server as a container (on Linux, x86) with persistent data in /opt/LunaMultiplayer, create the directories:
 
-```
+```bash
 mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMultiplayer/
 ```
 
-Download the Dockerfile and build the container locally:
-```
-wget https://raw.githubusercontent.com/LunaMultiplayer/LunaMultiplayer/0.27.0/Dockerfile_Server
-edit Dockerfile_Server (vi nano or whatever you are using) and change ARG LMP_VERSION=0.25.0 to current version
+Make the Dockerfile whos contents are:
+```Dockerfile
+FROM mcr.microsoft.com/dotnet/aspnet:5.0-alpine
 
-docker build --file Dockerfile_Server -t lmpsrv:latest .
+ARG LMP_VERSION=0.28.0
+ARG LMP_FILENAME=LunaMultiplayer-Server-Debug.zip
+
+ARG LMP_URL=https://github.com/LunaMultiplayer/LunaMultiplayer/releases/download/$LMP_VERSION/$LMP_FILENAME
+
+RUN apk add icu-libs libstdc++ libgcc wget
+
+RUN wget $LMP_URL && \
+    unzip $LMP_FILENAME && \
+    rm -rf $LMP_FILENAME LMPClient LMP\ Readme.txt
+
+EXPOSE 8800/udp 8900/tcp
+VOLUME "/LMPServer/Config" "/LMPServer/Plugins" "/LMPServer/Universe" "/LMPServer/logs"
+STOPSIGNAL sigint
+WORKDIR /LMPServer
+CMD ["dotnet", "Server.dll"]
 ```
+
+Then build the image with
+```bash
+docker build -t lmpsrv:latest .
+```
+You can change the server version by adding `--build-arg LMP_VERSION=versionNumber` to the build command, where `versionNumber` is a release tag from [Releases](https://github.com/LunaMultiplayer/LunaMultiplayer/releases). and must be equals to or newer than version `0.28.0`
 
 Create the container and start it:
-```
+```bash
 docker create \
-  --name=lmpsrv\
+  --name=lmpsrv \
+  --tty \
   -e TZ=CET \
-  -p 8800:8800/udp  \
-  -p 8900:8900  \
-  -v /opt/LunaMultiplayer/Config:/LMPServer/Config  \
-  -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe  \
-  -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins  \
-  -v /opt/LunaMultiplayer/logs:/LMPServer/logs  \
+  -p 8800:8800/udp \
+  -p 8900:8900 \
+  -v /opt/LunaMultiplayer/Config:/LMPServer/Config \
+  -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe \
+  -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins \
+  -v /opt/LunaMultiplayer/logs:/LMPServer/logs \
   --restart unless-stopped lmpsrv
 
 docker start lmpsrv
 ```
-Now you can start and stop the server with docker start lmpsrv / docker stop lmpsrv. If your docker service is starting on boot, so is your luna server (if not manually stopped).
+Now you can start and stop the server with `docker start lmpsrv` / `docker stop lmpsrv`. If your docker service is starting on boot, so is your luna server (if not manually stopped).
 
 If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to /opt/LunaMultiplayer and start the container.
 
