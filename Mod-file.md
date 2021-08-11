@@ -24,7 +24,7 @@ This section allows to specify required expansions
 ```XML
   <RequiredExpansions>
     <string>MakingHistory</string>
-    <string>Serenity</string><!-- Serenity = Breaking ground -->
+    <string>Serenity</string><!-- Serenity = Breaking Ground -->
   </RequiredExpansions>
 ```
 ------------------------------------------------------------------------------------------
