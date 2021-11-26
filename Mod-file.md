@@ -1,8 +1,8 @@
 Whenever you start a server, if a mod file control doesn't exist a default file `LMPModControl.xml` will be created next to the `Server.exe`
 
-Whenever a client connects to a server it gets the mod file info from it. If the setting **ModControl** is ON (`true` in `GeneralSettings.xml`) on the server side. You can turn **ModControl** off (`false`) but then players will not see the vessels that have parts that they don't have
+Whenever a client connects to a server it gets the mod file info from it. If the setting **ModControl** is ON (`true` in `GeneralSettings.xml`) on the server side. You can turn **ModControl** off (`false`) but then players will not see the vessels that have parts that they don't have.
 
-Please note that the easiest way to create a mod file is trough the LMP settings menu inside KSP and then clicking on the `Generate a server LMPModControl.xml` button. This generates an `LMPModControl.xml` inside the root of your KSP instance, copy this file over into the server folder
+Please note that the easiest way to create a mod file is trough the LMP settings menu inside KSP and then clicking on the `Generate a server LMPModControl.xml` button. This generates an `LMPModControl.xml` inside the root of your KSP instance, copy this file over into the server folder (for 0.29 and above, copy into the `LMPSever/Config/` folder).
 
 
 ### Mod control file sections
