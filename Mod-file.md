@@ -1,4 +1,4 @@
-Whenever you start a server, if a mod file control doesn't exist a default file `LMPModControl.xml` will be created next to the `Server.exe`
+Whenever you start a server, if a mod file control doesn't exist a default file `LMPModControl.xml` will be created next to the `Server.exe` (for 0.29 and above, the file will be located in the `Config/` subfolder).
 
 Whenever a client connects to a server it gets the mod file info from it. If the setting **ModControl** is ON (`true` in `GeneralSettings.xml`) on the server side. You can turn **ModControl** off (`false`) but then players will not see the vessels that have parts that they don't have.
 
