@@ -4,7 +4,7 @@
 
 # Windows prerequisite
 
-- You need ".NET Runtime" 5 or above installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)   
+- You **need ".NET Runtime" 5** or above installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)   
    
 
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
@@ -27,8 +27,9 @@
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
  - Windows: Start the 'Server.exe'
- - Linux/Raspberry pi LMP version >= 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
- - Linux/Raspberry pi LMP versions < 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
+   If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
+ - Linux/Raspberry Pi LMP version >= 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
+ - Linux/Raspberry Pi LMP versions < 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
 4. Stop the server:
  - Windows: Stop the server by closing the 'Server.exe' application.
  - Linux/Raspberry pi: To stop the server, kill the process with **Ctrl + C**.
