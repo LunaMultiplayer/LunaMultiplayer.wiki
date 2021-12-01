@@ -29,7 +29,7 @@
 * [Lock system](./Lock-system)
 ### Master server
 * [Master server](./Master-server)
-* [Nat punchthrough](./Nat-punchthrough)
+* [NAT punchthrough](./NAT-punchthrough)
 * [Raspberry pi](./Running-a-master-server-in-a-rpi)
 * [Current status](./Master-server-status)
 ### Testing
