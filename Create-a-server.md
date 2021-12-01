@@ -57,7 +57,7 @@
 - Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
 - Check that your firewall does not block the traffic on that port aswell.
 - If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
-- The current 0.29 nightlies have support for IPv6. With IPv6, even clients behind symmetric NAT or CGNAT can connect to your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
+- The current 0.29 nightlies have support for IPv6. With IPv6, even clients behind [symmetric NAT](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/NAT-punchthrough) or CGNAT can connect to your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
 
 #### Mods:
 - Check [this page](./Mod-file) to see how to make mods/parts and expansions mandatory or forbidden
