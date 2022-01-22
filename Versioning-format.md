@@ -31,14 +31,4 @@ You **must** increase the minor because a client and a server with different net
 The revision number is the fourth number in a version (1.5.32.X)
 The revision number is only specified in the before doing the [github release](../releases) text so we can track it on the appveyor but we don't care about it in the code.
 
----
-
-### Standard nightly procedure
-
-1) If you update a network message and you are on version 0.15.2 create a new version defined as: 0.16.999  
-If your make a massive functionallity create a new major number defined as: 1.0.999
-This version will be your **NIGHTLY** version number
-2) Once you've done what you need, **replace** the build number '999' for a '0'  
-Examples: `0.16.999 -> 0.16.0` and `1.0.999 -> 1.0.0`
-
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Versioning-format?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
