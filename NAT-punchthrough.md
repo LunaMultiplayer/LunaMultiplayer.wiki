@@ -1,4 +1,8 @@
-### [Original link](https://keithjohnston.wordpress.com/2014/02/17/nat-punch-through-for-multiplayer-games/)
+### Foreword
+
+This is a copy of the [original text](https://keithjohnston.wordpress.com/2014/02/17/nat-punch-through-for-multiplayer-games/) by Keith Johnston.
+
+There is also a very well-written, extensive [blog post by Tailscale](https://tailscale.com/blog/how-nat-traversal-works/) about various ways to traverse even the hardest of NATs.
 
 ---
 
