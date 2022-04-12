@@ -9,6 +9,7 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Angryjoshi][Angryjoshi-Link]   | ![][Angryjoshi-Now] | ![][Angryjoshi-5m] | ![][Angryjoshi-7d] | ![][Angryjoshi-30d]
 [Piro][Piro-Link]               | ![][Piro-Now] | ![][Piro-5m] | ![][Piro-7d] | ![][Piro-30d]
 [Bloodfallen][Bloodfallen-Link] | ![][Bloodfallen-Now] | - | - | -
+[DasSkelett][DasSkelett-Link] | ![][DasSkelett-Now] | - | - | -
 
 [Dagger-Link]: http://servers.lunamultiplayer.com:8701
 [Dagger-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/servers.lunamultiplayer.com:8701.svg?label=status
@@ -38,6 +39,9 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Bloodfallen-Link]: http://direct.imexile.moe:8701/
 [Bloodfallen-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/direct.imexile.moe:8701.svg?label=status
 
+[DasSkelett-Link]: http://ms.lmp.dasskelett.dev/
+[DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/ms.lmp.dasskelett.dev:8701.svg?label=status
+
 
 ### Nightly:
 
@@ -48,6 +52,7 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Angryjoshi][Nightly-Angryjoshi-Link]   | ![][Nightly-Angryjoshi-Now] | ![][Nightly-Angryjoshi-5m] | ![][Nightly-Angryjoshi-7d] | ![][Nightly-Angryjoshi-30d]
 [Piro][Nightly-Piro-Link]               | ![][Nightly-Piro-Now] | ![][Nightly-Piro-5m] | ![][Nightly-Piro-7d] | ![][Nightly-Piro-30d]
 [Bloodfallen][Nightly-Bloodfallen-Link] | ![][Nightly-Bloodfallen-Now] | - | - | -
+[DasSkelett][Nightly-DasSkelett-Link] | ![][Nightly-DasSkelett-Now] | - | - | -
 
 [Nightly-Dagger-Link]: http://servers.lunamultiplayer.com:8751
 [Nightly-Dagger-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/servers.lunamultiplayer.com:8751.svg?label=status
@@ -75,5 +80,8 @@ Here you can check the uptime status of every master server and it's uptime rati
 
 [Nightly-Bloodfallen-Link]: http://direct.imexile.moe:8703/
 [Nightly-Bloodfallen-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/direct.imexile.moe:8703.svg?label=status
+
+[Nightly-DasSkelett-Link]: http://ms-nightly.lmp.dasskelett.dev/
+[Nightly-DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/ms-nightly.lmp.dasskelett.dev:8751.svg?label=status
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Master-server-status?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
