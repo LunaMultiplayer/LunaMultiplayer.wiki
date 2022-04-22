@@ -16,6 +16,8 @@ Known mods that do not work:
 
 - Procedural Parts. Some players reported [disconnection issues](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) when using it
 
+- KSP Recall and thus also TweakScale: KSP Recall adds tons of "hidden resources" to vessels which overflow the maximum possible message size and cause vessel sync to fail.
+
 For more information:
 - See Working [Mods testing page](./Mod-testing) and [List of working mods](./Supported-mods)
 
