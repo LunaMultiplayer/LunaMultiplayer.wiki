@@ -8,7 +8,6 @@ If you are confident a mod not yet on this list is working well and you followed
 * CST-100 Starliner 2.1.0 (CST-100 Command Pod and abort motors)
 * SpaceY Expanded 1.4 (SpaceY SRB's and Rocket engines)
 * SpaceY Heavy Lifters 1.17.1 (SpaceY SRB's and Rocket engines)
-* TweakScale 2.4.4.2 (Modify part size's)
 
 
 [![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Supported-mods?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)  
