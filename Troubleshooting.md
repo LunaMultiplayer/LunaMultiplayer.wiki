@@ -1,3 +1,17 @@
+### Swivel and Reliant are blocked on KSP 1.12.2+
+
+If you are using LMP 0.28 on KSP 1.12.2+ with `ModControl` enabled (default), the Swivel and Reliant engines might be banned. They are called `liquidEngine.v2` and `liquidEngine2.v2` internally and LVT-45 / LV-T30 in short in the UI.
+
+This is due to a rework of the engines in KSP 1.12.2.
+
+You can fix this by either using 0.29 nightly builds, or adjusting `LMPModControl.xml` ([more information](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Mod-file)) to allow-list the reworked variants in `AllowedParts`:
+```xml
+<AllowedParts>
+    <string>liquidEngine2.v2</string>
+    <string>liquidEngine.v2</string>
+</AllowedParts>
+```
+
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
 - Read **completely** the [create a server](./Create-a-server) page
