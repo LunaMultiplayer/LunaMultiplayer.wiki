@@ -78,5 +78,3 @@ You can try to decrease the MTU size value if screenshots take too much time to 
 - In the KSP menu, Go to the LMP settings.
 - In the **Network configuration** menu, increase the timeout value or set it to infinite.
 - Consider lowering the MTU value if the screenshots take too much time to be uploaded. 
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Troubleshooting?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
