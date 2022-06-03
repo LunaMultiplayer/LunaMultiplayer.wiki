@@ -42,5 +42,3 @@ How does LMP solves this?
 
 - If the other player is in a **stable orbit or escaping** you will see their vessel extrapolated to your time (as in single player)
 - This is not possible if the trajectory is suborbital or while in atmosphere, as in your time their [true anomaly](https://en.wikipedia.org/wiki/True_anomaly) might be inside Kerbin's atmosphere! Thus the vessel stays in the same position.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Timewarp?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
