@@ -90,5 +90,3 @@ password=ask
 ```
 
 4: Now you can use windows remote desktop
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Running-a-master-server-in-a-rpi?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
