@@ -20,5 +20,3 @@ Known mods that do not work:
 
 For more information:
 - See Working [Mods testing page](./Mod-testing) and [List of working mods](./Supported-mods)
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Mod-support?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
