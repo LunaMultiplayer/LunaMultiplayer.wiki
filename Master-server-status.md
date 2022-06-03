@@ -7,7 +7,6 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Dagger][Dagger-Link]           | ![][Dagger-Now] | ![][Dagger-5m] | ![][Dagger-7d] | ![][Dagger-30d]
 [Tekbot][Tekbot-Link]           | ![][Tekbot-Now] | ![][Tekbot-5m] | ![][Tekbot-7d] | ![][Tekbot-30d]
 [Angryjoshi][Angryjoshi-Link]   | ![][Angryjoshi-Now] | ![][Angryjoshi-5m] | ![][Angryjoshi-7d] | ![][Angryjoshi-30d]
-[Piro][Piro-Link]               | ![][Piro-Now] | ![][Piro-5m] | ![][Piro-7d] | ![][Piro-30d]
 [Bloodfallen][Bloodfallen-Link] | ![][Bloodfallen-Now] | - | - | -
 [DasSkelett][DasSkelett-Link] | ![][DasSkelett-Now] | - | - | -
 
@@ -29,13 +28,6 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Angryjoshi-7d]: https://img.shields.io/uptimerobot/ratio/7/m782067497-7755d39ac42fe82eb4042bab.svg?label=status
 [Angryjoshi-30d]: https://img.shields.io/uptimerobot/ratio/m782067497-7755d39ac42fe82eb4042bab.svg?label=status
 
-
-[Piro-Link]: http://91.126.41.111:8701
-[Piro-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/178.33.167.161:8701.svg?label=status
-[Piro-5m]: https://img.shields.io/uptimerobot/status/m785647102-f221a1649dd9d8dc6e092c80.svg?label=status
-[Piro-7d]: https://img.shields.io/uptimerobot/ratio/7/m785647102-f221a1649dd9d8dc6e092c80.svg?label=status
-[Piro-30d]: https://img.shields.io/uptimerobot/ratio/m785647102-f221a1649dd9d8dc6e092c80.svg?label=status
-
 [Bloodfallen-Link]: http://direct.imexile.moe:8701/
 [Bloodfallen-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/direct.imexile.moe:8701.svg?label=status
 
@@ -50,7 +42,6 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Dagger][Nightly-Dagger-Link]           | ![][Nightly-Dagger-Now] | ![][Nightly-Dagger-5m] | ![][Nightly-Dagger-7d] | ![][Nightly-Dagger-30d]
 [Tekbot][Nightly-Tekbot-Link]           | ![][Nightly-Tekbot-Now] | ![][Nightly-Tekbot-5m] | ![][Nightly-Tekbot-7d] | ![][Nightly-Tekbot-30d]
 [Angryjoshi][Nightly-Angryjoshi-Link]   | ![][Nightly-Angryjoshi-Now] | ![][Nightly-Angryjoshi-5m] | ![][Nightly-Angryjoshi-7d] | ![][Nightly-Angryjoshi-30d]
-[Piro][Nightly-Piro-Link]               | ![][Nightly-Piro-Now] | ![][Nightly-Piro-5m] | ![][Nightly-Piro-7d] | ![][Nightly-Piro-30d]
 [Bloodfallen][Nightly-Bloodfallen-Link] | ![][Nightly-Bloodfallen-Now] | - | - | -
 [DasSkelett][Nightly-DasSkelett-Link] | ![][Nightly-DasSkelett-Now] | - | - | -
 
