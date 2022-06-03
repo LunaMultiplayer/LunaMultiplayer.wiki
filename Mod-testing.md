@@ -41,5 +41,3 @@ on  a regular basis.
 4: Exit the crafts (back to space centre or tracking station)
 5: Return with client 2 to craft 1 and confirm the update has been maintained
 ```
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Mod-testing?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
