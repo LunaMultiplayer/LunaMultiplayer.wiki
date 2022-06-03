@@ -33,5 +33,3 @@ We recomend to set up your username first, because you will be recognized by it 
 | ![Restart](../blob/master/LmpClient/Resources/Icons/restartServerBig.png?raw=true) | Restart the server |
 | ![Kick](../blob/master/LmpClient/Resources/Icons/kick.png?raw=true) | Kick selected player |
 | ![Ban](../blob/master/LmpClient/Resources/Icons/ban.png?raw=true) | Ban selected player |
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/How-to-play-with-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
