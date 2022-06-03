@@ -29,5 +29,3 @@ _To start the download copy the Unity Hub link and pass it as argument to the Un
 
 _Version of unity for KSP 1.12: 2019.4.18f1_
 _(https://unity3d.com/unity/whats-new/2019.4.18)_
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Debugging-in-Visual-studio?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
