@@ -17,5 +17,3 @@ Please follow these steps:
 As a benefit, you can choose to have your own custom color or have the rainbow effect in the `DedicatedServerSettings.xml` file.
 
 If you run a dedicated server it means that it must be available almost 24h. From time to time we do checks and will purge the ones that are offline.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Dedicated-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
