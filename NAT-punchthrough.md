@@ -63,5 +63,3 @@ Resources:
 http://www.brynosaurus.com/pub/net/p2pnat/
 http://www.mindcontrol.org/~hplus/nat-punch.html
 http://www.raknet.net/raknet/manual/natpunchthrough.html
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Nat-punchthrough?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
