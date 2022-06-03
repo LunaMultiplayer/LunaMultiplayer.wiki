@@ -20,5 +20,3 @@ This is wrong aswell: `<Title>Test </Title>`
 
 Once you've finished, you should open KSP and check that everything is fine.  
 Feel free to do a push request with your new language or tell us about it on the #localization channel of our [discord chat](https://discord.gg/wKVMhWQ)
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Translate-LMP?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
