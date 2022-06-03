@@ -50,14 +50,13 @@
 ### Important notes:
 #### Network:
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
-- Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
 - Port 8800 is the default **UDP** port on LMP but it can be changed in one of the settings files.
-- You **don't need to open ports** unless you want that the clients connect to your server **manually** (entering the IP) and without the use of the [master server](./Master-server).
-- If you want to allow clients to connect to your server **manually**, be sure to open your **UDP** port or put your local IP address in the DMZ alternatively.
-- Be sure that the port protocol is **UDP** as usually routers default to **TCP**.  
-- Check that your firewall does not block the traffic on that port aswell.
+- You **don't need to open ports** unless you want that the clients connect to your server **manually** (entering the IP, not using the server browser) and without the use of the [master server](./Master-server).
+- If you set up port forwarding, make sure that the port protocol is **UDP**.
+- Check that your (PC & router) firewall does not block the traffic on that port as well.
+- LMP >= 0.29 supports IPv6. With IPv6, even clients behind [symmetric NAT](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/NAT-punchthrough) or CGNAT can connect to your server. If you have connection problems, try enabling IPv6 for your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
+- Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
 - If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
-- The current 0.29 nightlies have support for IPv6. With IPv6, even clients behind [symmetric NAT](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/NAT-punchthrough) or CGNAT can connect to your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
 
 #### Mods:
 - Check [this page](./Mod-file) to see how to make mods/parts and expansions mandatory or forbidden
@@ -81,7 +80,7 @@ To build and run the LunaMultiplayer Server as a container (on Linux, x86) with 
 mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMultiplayer/
 ```
 
-Make the Dockerfile whos contents are:
+Create the Dockerfile whose contents are:
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:5.0-alpine
 
@@ -125,6 +124,6 @@ docker create \
 
 docker start lmpsrv
 ```
-Now you can start and stop the server with `docker start lmpsrv` / `docker stop lmpsrv`. If your docker service is starting on boot, so is your luna server (if not manually stopped).
+Now you can start and stop the server with `docker start lmpsrv` / `docker stop lmpsrv`. If your Docker service is starting on boot, so is your LMP server (if not manually stopped).
 
-If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to /opt/LunaMultiplayer and start the container.
+If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to `/opt/LunaMultiplayer` and start the container.
