@@ -74,5 +74,3 @@ Here you can check the uptime status of every master server and it's uptime rati
 
 [Nightly-DasSkelett-Link]: http://ms-nightly.lmp.dasskelett.dev/
 [Nightly-DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/ms-nightly.lmp.dasskelett.dev:8751.svg?label=status
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Master-server-status?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
