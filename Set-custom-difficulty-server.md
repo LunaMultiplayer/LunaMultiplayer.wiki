@@ -12,6 +12,4 @@
 4) Close the server  
 5) Next to the `GeneralSettings.xml` file you should now have a `GameplaySettings.xml` file  
 6) Edit the `GameplaySettings.xml` file as you want  
-7) Start the server again  
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Set-custom-difficulty-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
+7) Start the server again 
