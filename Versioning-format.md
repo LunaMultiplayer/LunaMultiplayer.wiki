@@ -30,5 +30,3 @@ You **must** increase the minor because a client and a server with different net
 
 The revision number is the fourth number in a version (1.5.32.X)
 The revision number is only specified in the before doing the [github release](../releases) text so we can track it on the appveyor but we don't care about it in the code.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Versioning-format?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
