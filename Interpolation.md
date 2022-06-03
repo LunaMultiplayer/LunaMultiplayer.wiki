@@ -25,5 +25,3 @@ If you want to learn more about it here is an explaining [video](https://www.you
 ### Warping
 
 Whenever a player warps, he will send it's position and you will just store them in your queue. Bear in mind that if he's very advanced in the future you may receive a lot of messages so your memory might end up leaking after several hours. Each packet is about 50 bytes
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Interpolation?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
