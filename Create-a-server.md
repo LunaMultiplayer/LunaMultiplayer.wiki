@@ -128,5 +128,3 @@ docker start lmpsrv
 Now you can start and stop the server with `docker start lmpsrv` / `docker stop lmpsrv`. If your docker service is starting on boot, so is your luna server (if not manually stopped).
 
 If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to /opt/LunaMultiplayer and start the container.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Create-a-server?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
