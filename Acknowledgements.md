@@ -12,5 +12,3 @@ LMP uses the following libraries:
 ### Server & Master Server:
 - [OpenNAT](https://github.com/Aragas/Open.NAT.Core) - [Nuget](https://www.nuget.org/packages/Open.Nat)
 - [µHttpSharp](https://github.com/Code-Sharp/uHttpSharp) - [Nuget (outdated)](https://www.nuget.org/packages/uHttpSharp)
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Acknowledgements?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
