@@ -27,5 +27,3 @@ You can get this lock at any time if a vessel does not have a update lock and th
 Control Lock:
 This lock defines what vessels are controlled by a player.
 If you own the control lock of a vessel and you are actively controlling it, you also own the update lock and unloaded update lock of that vessel.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Lock-system?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
