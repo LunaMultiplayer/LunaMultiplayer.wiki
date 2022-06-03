@@ -111,5 +111,3 @@ Also, if a player launch a vessel that have parts not listed here they will be s
   <string>StandardCtrlSrf</string>
 </AllowedParts>
 ```
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Mod-file?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
