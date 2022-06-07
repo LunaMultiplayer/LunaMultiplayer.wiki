@@ -4,7 +4,7 @@ If you are using LMP 0.28 on KSP 1.12.2+ with `ModControl` enabled (default), th
 
 This is due to a rework of the engines in KSP 1.12.2.
 
-You can fix this by either using 0.29 nightly builds, or adjusting `LMPModControl.xml` ([more information](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Mod-file)) to allow-list the reworked variants in `AllowedParts`:
+You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more information](../Mod-file)) to allow-list the reworked variants in `AllowedParts`:
 ```xml
 <AllowedParts>
     <string>liquidEngine2.v2</string>
@@ -14,16 +14,16 @@ You can fix this by either using 0.29 nightly builds, or adjusting `LMPModContro
 
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
-- Read **completely** the [create a server](./Create-a-server) page
+- Read the [Create a server](../Create-a-server) page _completely_
 - If server list connection does not work try direct connection by opening your port.
 - Try to connect to a public server to see if it's a problem of the host or the client
-- Network problems are difficult to solve ant there are no generic solutions
+- Try enabling IPv6 on the server (see [Create a server # Network](../Create-a-server#network), it can help with (symmetric) NAT issues.
 
-### I can see me friend but he can't see me / I can't see other players
+### I can see me friend but they can't see me / I can't see other players
 
-- This usually happens when you use a part that the other players don't have. Probably you are using a part from a DLC or a mod that your friend doesn't have.
+- This usually happens when you use a part that the other players don't have. You are probably using a part from a DLC or a mod that your friend doesn't have.
 
-### There's lagging
+### There are lags
 - **If your KSP clock is yellow** it means that your KSP is struggling to keep the physics clock at 30fps. This usually happens when the vessel has too many parts and as LMP doesn't have server side physics the KSP clock will have to sync with the server clock once the difference is big. During that synchronization the throttle is reset and the vessel "jumps". Try to use vessels with less parts or reduce the amount of visual mods so the KSP clock is not yellow
 
 ---
@@ -44,7 +44,6 @@ You can fix this by either using 0.29 nightly builds, or adjusting `LMPModContro
 
 - Use environment variable LC_ALL=C in server and in client to avoid localization issues.  
 More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-English_localized_systems).
-- Get the latest version of mono [here](http://www.mono-project.com/download/#download-lin) as LMP uses several C#7 features.
 
 ### General:
 
@@ -54,7 +53,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 ### Server:
 
 - Console window closes instantly, server doesn't start: Make sure you have .NET 5 installed. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
-- Read the **important notes** section in the [create a server](./Create-a-server) page
+- Read the **important notes** section in the [create a server](../Create-a-server) page
 
 ---
 ## Slow connections
