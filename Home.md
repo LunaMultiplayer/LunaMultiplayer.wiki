@@ -12,12 +12,11 @@ Thank you for taking the time to read the wiki! Please, select a topic from the 
 
 ### Generic FAQ:
 
-- IPv6 is not supported at the moment
-- I can see my friend but he can't see me: Check you both have same mods and the same dlc's. Check [troubleshooting](./Troubleshooting)
-- LMP is compatible with windows, linux and mac.
+- I can see my friend but he can't see me: Check you both have same mods and the same DLCs. Check [troubleshooting](./Troubleshooting)
+- LMP is compatible with Windows, Linux and macOS.
 - LMP only supports the latest version of KSP. We don't support older KSP versions. Check [troubleshooting](./Troubleshooting)
-- Mods are **not** officially supported on LMP. [Mod support](./Mod-support)
-- Some KSP default behaviours like reverting and quickloading are limited on LMP. Check the [limitations](./Limitations) page for details
+- Mods are **not** officially supported on LMP. They may or may not work regardless: [Mod support](./Mod-support)
+- Some KSP features like reverting and quickloading are limited on LMP. Check the [limitations](./Limitations) page for details
 
 ---
 
