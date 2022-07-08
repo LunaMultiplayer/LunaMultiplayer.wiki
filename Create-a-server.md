@@ -9,9 +9,9 @@
 
 # Linux/Raspberry Pi prerequisite
 
-- You **need to have** basic Linux knowledge (how to run a console, apt-get, etc)  
+- You need to have basic Linux knowledge (how to open a terminal and run commands, apt, etc)  
 ##### LMP version >= 0.28 (KSP >= 1.12)
-- You need dotnet installed. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
+- **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
 ##### LMP versions < 0.28 (KSP < 1.12)
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
@@ -23,7 +23,7 @@
 1. Download the `LunaMultiplayer-Server-Release.zip` asset of the [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds) and extract it.
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
- - Windows: Start the 'Server.exe'
+ - Windows: Start the 'Server.exe'.  
    If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
  - Linux/Raspberry Pi LMP version >= 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
  - Linux/Raspberry Pi LMP versions < 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
@@ -81,7 +81,7 @@ Create the Dockerfile whose contents are:
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:5.0-alpine
 
-ARG LMP_VERSION=0.28.0
+ARG LMP_VERSION=0.29.0
 ARG LMP_FILENAME=LunaMultiplayer-Server-Debug.zip
 
 ARG LMP_URL=https://github.com/LunaMultiplayer/LunaMultiplayer/releases/download/$LMP_VERSION/$LMP_FILENAME
@@ -103,7 +103,7 @@ Then build the image with
 ```bash
 docker build -t lmpsrv:latest .
 ```
-You can change the server version by adding `--build-arg LMP_VERSION=versionNumber` to the build command, where `versionNumber` is a release tag from [Releases](https://github.com/LunaMultiplayer/LunaMultiplayer/releases). and must be equals to or newer than version `0.28.0`
+You can change the server version by adding `--build-arg LMP_VERSION=versionNumber` to the build command, where `versionNumber` is a release tag from [Releases](https://github.com/LunaMultiplayer/LunaMultiplayer/releases).
 
 Create the container and start it:
 ```bash
