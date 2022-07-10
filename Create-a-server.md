@@ -1,13 +1,12 @@
-# Windows prerequisite
+## Prerequisites
+### Windows prerequisites
 
 - You **need ".NET Runtime 5"** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)   
    
 
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
 
----
-
-# Linux/Raspberry Pi prerequisite
+### Linux/Raspberry Pi prerequisites
 
 - You need to have basic Linux knowledge (how to open a terminal and run commands, apt, etc)  
 ##### LMP version >= 0.28 (KSP >= 1.12)
@@ -70,14 +69,20 @@
 
 ---
 
-### Docker:
-To build and run the LunaMultiplayer Server as a container (on Linux, x86) with persistent data in /opt/LunaMultiplayer, create the directories:
+### Docker
 
-```bash
-mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMultiplayer/
-```
+#### Pre-built images:
 
-Create the Dockerfile whose contents are:
+There are [Docker images available here](https://github.com/LunaMultiplayer/LunaMultiplayer/pkgs/container/lunamultiplayer%2Fserver).  
+The `master` tag corresponds to the nightly builds, there are no release builds yet. As of 2022-07-11, the nightly builds are compatible with the 0.29 release.
+
+Run `docker pull ghcr.io/lunamultiplayer/lunamultiplayer/server:master` to pull the image to your system.
+
+#### Build your own images:
+
+##### Simple:
+
+Create a Dockerfile (for example in `/opt/LunaMultiplayer`) with the following content:
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:5.0-alpine
 
@@ -103,13 +108,28 @@ Then build the image with
 ```bash
 docker build -t lmpsrv:latest .
 ```
+
 You can change the server version by adding `--build-arg LMP_VERSION=versionNumber` to the build command, where `versionNumber` is a release tag from [Releases](https://github.com/LunaMultiplayer/LunaMultiplayer/releases).
+
+##### Advanced (build from source)
+
+If you want to build the server from source inside the Dockerfile, clone the repository and build an image using `Dockerfile_Server`.
+
+---
+
+#### Usage
+
+To run the LunaMultiplayer Server as a container with persistent data in `/opt/LunaMultiplayer`, create the directories:
+
+```bash
+mkdir -p /opt/LunaMultiplayer/{Config,Universe,Plugins,logs} && cd /opt/LunaMultiplayer/
+```
 
 Create the container and start it:
 ```bash
 docker create \
   --name=lmpsrv \
-  --tty \
+  -it \
   -e TZ=CET \
   -p 8800:8800/udp \
   -p 8900:8900 \
@@ -117,10 +137,14 @@ docker create \
   -v /opt/LunaMultiplayer/Universe:/LMPServer/Universe \
   -v /opt/LunaMultiplayer/Plugins:/LMPServer/Plugins \
   -v /opt/LunaMultiplayer/logs:/LMPServer/logs \
-  --restart unless-stopped lmpsrv
+  --restart unless-stopped ghcr.io/lunamultiplayer/lunamultiplayer/server:master
 
 docker start lmpsrv
 ```
+Replace `ghcr.io/lunamultiplayer/lunamultiplayer/server:master` with `lmpserv:latest` if you've built the image yourself instead of using the pre-built ones.
+
 Now you can start and stop the server with `docker start lmpsrv` / `docker stop lmpsrv`. If your Docker service is starting on boot, so is your LMP server (if not manually stopped).
 
-If you already had a server running elsewhere and want to migrate to container, just copy the Config, Universe and Plugins directories to `/opt/LunaMultiplayer` and start the container.
+You can use the server console with `docker attach lmpsrv`, enter `/help` to see a list of commands. Detach from it using `CTRL-P CTRL-Q`.
+
+If you already had a server running elsewhere and want to migrate to container, just copy the `Config`, `Universe` and `Plugins` directories to `/opt/LunaMultiplayer` and start the container.
