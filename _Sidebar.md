@@ -10,6 +10,8 @@
 * [Reporting bugs](./Reporting-bugs)
 ### Server
 * [Create a server](./Create-a-server)
+  * [Important notes](./Create-a-server#important-notes)
+  * [Docker](./Create-a-server#docker)
 * [Dedicated server](./Dedicated-server)
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
