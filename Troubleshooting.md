@@ -15,12 +15,15 @@ You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more i
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
 - Read the [Create a server](../Create-a-server) page _completely_
-- If server list connection does not work try direct connection by opening your port.
+- If server list connection does not work try direct connection after opening the port in your router interface.
 - Try to connect to a public server to see if it's a problem of the host or the client
-- Try enabling IPv6 on the server (see [Create a server # Network](../Create-a-server#network), it can help with (symmetric) NAT issues.
+- Try **enabling IPv6** on the server (see [Create a server # Network](../Create-a-server#network), it can help with (symmetric) NAT issues.
+- Make sure the firewall on the server is configured to **allow incoming traffic** for LMP, especially if the client is in the same local network as the server.
+    - Windows: [**Set the network profile to private**](https://support.microsoft.com/en-us/windows/make-a-wi-fi-network-public-or-private-in-windows-0460117d-8d3e-a7ac-f003-7a0da607448d)
 
 ### I can see me friend but they can't see me / I can't see other players
 
+- Make sure you are out of the safety bubble around the space center.
 - This usually happens when you use a part that the other players don't have. You are probably using a part from a DLC or a mod that your friend doesn't have.
 
 ### There are lags
@@ -52,7 +55,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 
 ### Server:
 
-- Console window closes instantly, server doesn't start: Make sure you have .NET 5 installed. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
+- Console window closes instantly, server doesn't start: You have to install .NET 5. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
 - Read the **important notes** section in the [create a server](../Create-a-server) page
 
 ---
