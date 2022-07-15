@@ -50,6 +50,7 @@
 - You **don't need to open ports** unless you want that the clients connect to your server **manually** (entering the IP, not using the server browser) and without the use of the [master server](./Master-server).
 - If you set up port forwarding, make sure that the port protocol is **UDP**.
 - Check that your (PC & router) firewall does not block the traffic on that port as well.
+    - Windows: [**Set the network profile to private**](https://support.microsoft.com/en-us/windows/make-a-wi-fi-network-public-or-private-in-windows-0460117d-8d3e-a7ac-f003-7a0da607448d)
 - LMP >= 0.29 supports IPv6. With IPv6, even clients behind [symmetric NAT](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/NAT-punchthrough) or CGNAT can connect to your server. If you have connection problems, try enabling IPv6 for your server. To make your server accept IPv6 connections, change the `ListenAddress` option in `ConnectionSettings.xml` to `[::]`.
 - Check that neither your router nor your computer block [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) packets (ping requests) as otherwise you will appear with an infinite ping (∞) in the server browser.
 - If you do bad stuff your IP might get banned so behave decently. You can check the ban list [here](../blob/master/MasterServersList/BannedIpList.txt)
