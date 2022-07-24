@@ -31,8 +31,8 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Bloodfallen-Link]: http://direct.imexile.moe:8701/
 [Bloodfallen-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/direct.imexile.moe:8701.svg?label=status
 
-[DasSkelett-Link]: http://ms.lmp.dasskelett.dev/
-[DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/ms.lmp.dasskelett.dev:8701.svg?label=status
+[DasSkelett-Link]: https://ms.lmp.dasskelett.dev/
+[DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/https/ms.lmp.dasskelett.dev.svg?label=status
 
 
 ### Nightly:
@@ -72,5 +72,5 @@ Here you can check the uptime status of every master server and it's uptime rati
 [Nightly-Bloodfallen-Link]: http://direct.imexile.moe:8703/
 [Nightly-Bloodfallen-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/direct.imexile.moe:8703.svg?label=status
 
-[Nightly-DasSkelett-Link]: http://ms-nightly.lmp.dasskelett.dev/
-[Nightly-DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/ms-nightly.lmp.dasskelett.dev:8751.svg?label=status
+[Nightly-DasSkelett-Link]: https://ms-nightly.lmp.dasskelett.dev/
+[Nightly-DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/https/ms-nightly.lmp.dasskelett.dev.svg?label=status
