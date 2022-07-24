@@ -1,4 +1,4 @@
-Here you can check the uptime status of every master server and it's uptime ratio.
+Here you can check the status of every master server. Note that the shields.io badge might not accurately reflect their current status, click the link yourself to check.
 
 ### Release:
 
