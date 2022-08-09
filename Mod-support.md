@@ -6,7 +6,7 @@ Being said that, most part mods and mods that don't modify KSP to the extreme sh
 
 Known mods that do not work:
 
-- **BDArmory** does not work on its own, however there is a [LMP-BDA plugin](https://github.com/jrodrigv/BDAMultiplayer/releases) to make it work. It syncs the weapon firing events and such between players.
+- The standard **BDArmory** mods do not work,  however there is a patched [BDAMultiplayer](https://github.com/jrodrigv/BDAMultiplayer/releases) fork to make it work. It syncs the weapon firing events and such between players.
 
 - USI or any other **life support mods** do not work as there are too many things to sync between players and someone should code a specific plugin for it
 
