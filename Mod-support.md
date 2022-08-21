@@ -18,5 +18,7 @@ Known mods that do not work:
 
 - **KSP Recall** and thus also TweakScale: KSP Recall adds tons of "hidden resources" to vessels which overflow the maximum possible message size and cause vessel sync to fail.
 
+- For **VesselMover** there are many user reports about it being broken.
+
 For more information:
 - See the [Mod testing page](./Mod-testing) and [List of working mods](./Supported-mods)
