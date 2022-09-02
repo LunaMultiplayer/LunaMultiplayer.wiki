@@ -2,9 +2,11 @@
 
 ### Main
 * [Troubleshooting](./Troubleshooting)
-* [Latest Version](./How-to-get-the-latest-version-of-LMP)
-* [Nightly Version](./How-to-get-nightly-builds)
-* [Installation](./How-to-install-LMP)
+* Client
+  * Download
+    * [Latest Version](./How-to-get-the-latest-version-of-LMP)
+    * [Nightly Version](./How-to-get-nightly-builds)
+  * [Installation](./How-to-install-LMP)
 * [How to play](./How-to-play-with-LMP)
 * [Limitations](./Limitations)
 * [Reporting bugs](./Reporting-bugs)
@@ -16,11 +18,11 @@
 * [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 ### Mods
-* [Mod support](./Mod-support)
+* [General mod support](./Mod-support)
 * [Supported mods](./Supported-mods)
 * [Working mod testing](./Mod-testing)
 ### Advanced features
-* [Parts syncronization](./Parts-syncronization)
+* [Parts synchronization](./Parts-syncronization)
 * [Interpolation](./Interpolation)
 ### Development
 * [Translate LMP](./Translate-LMP)
