@@ -1,17 +1,20 @@
 ## Prerequisites
-### Windows prerequisites
-
-- You **need ".NET Runtime 5"** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)   
-   
-
+### LMP nightlies >= 0.29.0.600
+- There are separate builds for Windows x64 (PC), Linux x64 (PC) and Linux arm64 (Raspberry Pi).  
+  Choose the zip matching your operating system and architecture (Windows: `win-x64`, Linux: `linux-x64`, Raspberry Pi: `linux-arm64`)
+- These builds are completely _self-contained_, you don't need to install .NET.
+- If you are on a different system (e.g. macOS or Windows arm64), there is a framework-dependent built called 'any'.  
+  You will also have to install .NET 6, and run the server using `dotnet Server.dll` from a terminal.
+### LMP version >= 0.28 (KSP >= 1.12)
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
-
-### Linux/Raspberry Pi prerequisites
-
-- You need to have basic Linux knowledge (how to open a terminal and run commands, apt, etc)  
-##### LMP version >= 0.28 (KSP >= 1.12)
+#### Windows
+- **You need .NET Runtime 5** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)  
+#### Linux
 - **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
-##### LMP versions < 0.28 (KSP < 1.12)
+### LMP versions < 0.28 (KSP < 1.12)
+#### Windows
+- You need the .NET Framework 4.8 installed. It might come pre-installed with your Windows installation depending on the version.
+#### Linux
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ---
@@ -24,6 +27,7 @@
 3. Start the server:
  - Windows: Start the 'Server.exe'.  
    If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
+ - Linux/Raspberry Pi LMP version >= 0.29.0.600 (nightly, KSP >= 1.12): Start the server with the command `./Server`  
  - Linux/Raspberry Pi LMP version >= 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
  - Linux/Raspberry Pi LMP versions < 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
 4. Stop the server:
