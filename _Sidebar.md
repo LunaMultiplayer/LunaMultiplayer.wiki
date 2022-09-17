@@ -15,12 +15,12 @@
   * [Important notes](./Create-a-server#important-notes)
   * [Docker](./Create-a-server#docker)
 * [Dedicated server](./Dedicated-server)
-* [Mod file](./Mod-file)
 * [Custom difficulty](./Set-custom-difficulty-server)
 ### Mods
-* [General mod support](./Mod-support)
-* [Supported mods](./Supported-mods)
-* [Working mod testing](./Mod-testing)
+* [General mod support infos](./Mod-support)
+* [Working/supported mods](./Supported-mods)
+* [Mod file (LMPModControl.xml)](./Mod-file)
+* [Mod testing](./Mod-testing)
 ### Advanced features
 * [Parts synchronization](./Parts-syncronization)
 * [Interpolation](./Interpolation)
