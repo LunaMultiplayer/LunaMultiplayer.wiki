@@ -14,12 +14,13 @@ You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more i
 
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPN or something similar, **you're on your own**. LMP **does not support them**
-- Read the [Create a server](../Create-a-server) page _completely_
+- Read the [Create a server](../Create-a-server) page including the _Important notes_ section
 - If server list connection does not work try direct connection after opening the port in your router interface.
 - Try to connect to a public server to see if it's a problem of the host or the client
 - Try **enabling IPv6** on the server (see [Create a server # Network](../Create-a-server#network), it can help with (symmetric) NAT issues.
 - Make sure the firewall on the server is configured to **allow incoming traffic** for LMP, especially if the client is in the same local network as the server.
     - Windows: [**Set the network profile to private**](https://support.microsoft.com/en-us/windows/make-a-wi-fi-network-public-or-private-in-windows-0460117d-8d3e-a7ac-f003-7a0da607448d)
+- Read the page on [NAT punchthrough](./NAT-punchthrough) to get an understanding of LMP's connection setup process and where it might fail.
 
 ### I can see me friend but they can't see me / I can't see other players
 
