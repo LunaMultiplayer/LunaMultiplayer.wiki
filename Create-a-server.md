@@ -14,11 +14,11 @@
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ### LMP nightlies >= 0.29.0.600
-- There are separate builds for Windows x64 (PC), Linux x64 (PC) and Linux arm64 (Raspberry Pi).  
+- There are separate builds for Windows x64 (PC), Linux x64 (PC) and Linux arm64 (Raspberry Pi with 64-bit OS).  
   Choose the zip matching your operating system and architecture (Windows: `win-x64`, Linux: `linux-x64`, Raspberry Pi: `linux-arm64`)
 - These builds are completely _self-contained_, you don't need to install .NET.
-- If you are on a different system (e.g. macOS or Windows arm64), there is a framework-dependent built called 'any'.  
-  You will also have to install .NET 6, and run the server using `dotnet Server.dll` from a terminal.
+- If you are on a different system (e.g. macOS, Windows arm64, Raspberry Pi 32-bit), there is a framework-dependent built called 'any'.  
+  For this one you will also have to install .NET 6, and run the server using `dotnet Server.dll` from a terminal.
 
 ---
 
