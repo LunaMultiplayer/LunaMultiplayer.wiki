@@ -4,7 +4,7 @@ If you are using LMP 0.28 on KSP 1.12.2+ with `ModControl` enabled (default), th
 
 This is due to a rework of the engines in KSP 1.12.2.
 
-You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more information](../Mod-file)) to allow-list the reworked variants in `AllowedParts`:
+You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more information](./Mod-file)) to allow-list the reworked variants in `AllowedParts`:
 ```xml
 <AllowedParts>
     <string>liquidEngine2.v2</string>
@@ -14,12 +14,12 @@ You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more i
 
 ### Can't connect to my friend server / A friend cannot connect to my server
 - If you use **Hamachi**, proxies, VPNs or something similar, disable them. Hamachi is confirmed to break LMP.
-- Read the [Create a server](../Create-a-server) page including the _Important notes_ section
+- Read the [Create a server](./Create-a-server) page including the _Important notes_ section
 - Check that automatic port forwarding worked. The server will print `UPnP active. Port: 8800 Udp opened!` if it was successful.  
   If you don't see this line, open the port in your router interface.
 - If server list connection does not work try direct connection
 - Try to connect to a public server to see if it's a problem of the host or the client
-- Try **enabling IPv6** on the server (see [Create a server # Network](../Create-a-server#network), it can help with (symmetric) NAT issues
+- Try **enabling IPv6** on the server (see [Create a server # Network](./Create-a-server#network), it can help with (symmetric) NAT issues
 - Make sure the **firewall** on the server is configured to **allow incoming traffic** for LMP, especially if the client is in the same local network as the server.
     - Windows: [**Set the network profile to private**](https://support.microsoft.com/en-us/windows/make-a-wi-fi-network-public-or-private-in-windows-0460117d-8d3e-a7ac-f003-7a0da607448d)
 - Read the page on [NAT punchthrough](./NAT-punchthrough) to get an understanding of LMP's connection setup process and where it might fail.  
@@ -62,7 +62,7 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 ### Server:
 
 - Console window closes instantly, server doesn't start: You have to install .NET 5. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
-- Read the **important notes** section in the [create a server](../Create-a-server) page
+- Read the **important notes** section in the [create a server](./Create-a-server) page
 
 ---
 ## Slow connections
