@@ -6,15 +6,21 @@
 
 ### Welcome to the LMP wiki.
 
-Thank you for taking the time to read the wiki! Please, select a topic from the side bar.
+Thank you for taking the time to read the wiki! Please, select a topic from the side bar.  
+Important pages:
+
+- [Create a server](./Create-a-server)
+- [Troubleshooting](./Troubleshooting)
+- [Mod support](./Mod-support)
 
 ---
 
 ### Generic FAQ:
 
 - I can see my friend but he can't see me: Check you both have same mods and the same DLCs. Check [troubleshooting](./Troubleshooting)
+- Guide for creating a server: [Create a server](./Create-a-server)
 - LMP is compatible with Windows, Linux and macOS.
-- LMP only supports the latest version of KSP. We don't support older KSP versions. Check [troubleshooting](./Troubleshooting)
+- LMP only supports the latest version of KSP. We don't support older KSP versions.
 - Mods are **not** officially supported on LMP. They may or may not work regardless: [Mod support](./Mod-support)
 - Some KSP features like reverting and quickloading are limited on LMP. Check the [limitations](./Limitations) page for details
 
@@ -38,5 +44,3 @@ At the same time, [DMP](https://github.com/godarklight/DarkMultiPlayer) was base
 <p align="center">
   <img src="../blob/master/External/Logos/RedFont/LMP_Icon_Big.png?raw=true" alt="Logo" height="400" width="400"/>
 </p>
-
-[![Analytics](https://ga-beacon.appspot.com/UA-118326748-1/wiki/Home?pixel&useReferer)](https://github.com/igrigorik/ga-beacon)
