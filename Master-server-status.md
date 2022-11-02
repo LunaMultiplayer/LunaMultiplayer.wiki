@@ -9,6 +9,7 @@ Here you can check the status of every master server. Note that the shields.io b
 [Angryjoshi][Angryjoshi-Link]   | ![][Angryjoshi-Now] | ![][Angryjoshi-5m] | ![][Angryjoshi-7d] | ![][Angryjoshi-30d]
 [Bloodfallen][Bloodfallen-Link] | ![][Bloodfallen-Now] | - | - | -
 [DasSkelett][DasSkelett-Link] | ![][DasSkelett-Now] | - | - | -
+[Nightshade][Nightshade-Link] | ![][Nightshade-Now] | - | - | -
 
 [Dagger-Link]: http://servers.lunamultiplayer.com:8701
 [Dagger-Now]: https://img.shields.io/website-up-down-brightgreen-red/http/servers.lunamultiplayer.com:8701.svg?label=status
@@ -79,5 +80,5 @@ Here you can check the status of every master server. Note that the shields.io b
 [Nightly-DasSkelett-Link]: https://ms-nightly.lmp.dasskelett.dev/
 [Nightly-DasSkelett-Now]: https://img.shields.io/website-up-down-brightgreen-red/https/ms-nightly.lmp.dasskelett.dev.svg?label=status
 
-[Nightly-Nightshade-Link]: https://lmp.nightshade.fun/
-[Nightly-Nightshade-Now]: https://img.shields.io/website-up-down-brightgreen-red/https/lmp.nightshade.fun.svg?label=status
+[Nightly-Nightshade-Link]: https://lmp.nightshade.fun/nightly/
+[Nightly-Nightshade-Now]: https://img.shields.io/website-up-down-brightgreen-red/https/lmp.nightshade.fun/nightly.svg?label=status
