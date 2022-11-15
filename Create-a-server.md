@@ -3,7 +3,7 @@
 ### LMP version >= 0.28 (KSP >= 1.12)
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
 #### Windows
-- **You need .NET Runtime 5** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0)  
+- **You need .NET Runtime 5** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0). Any other version (.NET 6, .NET 7) will _not_ work.  
 #### Linux
 - **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
 
