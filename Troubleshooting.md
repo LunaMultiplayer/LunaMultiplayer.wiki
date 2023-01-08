@@ -35,6 +35,11 @@ You can fix this by upgrading to 0.29, or adjusting `LMPModControl.xml` ([more i
 ### There are lags
 - **If your KSP clock is yellow** it means that your KSP is struggling to keep the physics clock at 30fps. This usually happens when the vessel has too many parts and as LMP doesn't have server side physics the KSP clock will have to sync with the server clock once the difference is big. During that synchronization the throttle is reset and the vessel "jumps". Try to use vessels with less parts or reduce the amount of visual mods so the KSP clock is not yellow
 
+### I am getting an error message
+
+1) `Lidgren: ERRORMESSAGE -- Failed to send packet: System.Net.Sockets.SocketException (10051): A socket operation was attempted to an unreachable network.`  
+   This means your `ListenAddress` in `ConnectionSettings.xml` is invalid. It needs to be either `[::]` or `0.0.0.0`, with the first one allowing IPv6 connections, which can help in some difficult NAT/firewall situations.
+
 ---
 
 ### Versioning:
