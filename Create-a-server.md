@@ -7,6 +7,8 @@
 #### Linux
 - **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
 
+If you are having troubles installing .NET 5 because it is out of support, try the nightly builds. They are based on .NET 6, and come with the runtime bundled. See below for instructions.
+
 ### LMP versions < 0.28 (KSP < 1.12)
 #### Windows
 - You need the .NET Framework 4.8 installed. It might come pre-installed with your Windows installation depending on the version.
@@ -28,25 +30,25 @@
 1. Download the `LunaMultiplayer-Server-Release.zip` asset of the [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds) and extract it.
 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 3. Start the server:
- - Windows: Start the 'Server.exe'.  
-   If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
- - Linux/Raspberry Pi LMP version >= 0.29.0.600 (nightly, KSP >= 1.12): Start the server with the command `./Server`  
- - Linux/Raspberry Pi LMP version >= 0.28 (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
- - Linux/Raspberry Pi LMP versions < 0.28 (KSP < 1.12): Start the server with the command `mono Server.exe`  
+ - **Windows**: Start the `Server.exe`. If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
+ - **Linux/Raspberry Pi LMP version >= 0.29.0.600** (nightly, KSP >= 1.12): Start the server with the command `./Server`  
+ - **Linux/Raspberry Pi LMP version >= 0.28** (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
+ - **Linux/Raspberry Pi LMP versions < 0.28** (KSP < 1.12): Start the server with the command `mono Server.exe`  
 4. Stop the server:
- - Windows: Stop the server by closing the 'Server.exe' application.
- - Linux/Raspberry pi: To stop the server, kill the process with **Ctrl + C**.
+ - Windows: Stop the server by pressing CTRL + C or closing the server console window.
+ - Linux/Raspberry Pi: Stop the server by pressing CTRL + C.
 5. You can now change the server configuration (Config/*.xml files) and start again.
  - **Be sure to know how to correctly edit an XML!**  
    Example:  
    This is an empty node: `<AdminPassword />`  
-   This is also an empty node `<AdminPassword></AdminPassword>`  
-   To add a password you need to do `<AdminPassword>MYPASSWORD</AdminPassword>`  
+   This is also an empty node (same meaning): `<AdminPassword></AdminPassword>`  
+   To add a value you need to add it between the two tags, e.g.: `<AdminPassword>MYPASSWORD</AdminPassword>`  
 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 
-- If you host the server and you want to **connect to your own machine** you should use your local IP: **127.0.0.1**
+- If you host the server on the same PC that your KSP is running on,use your local IP address: **127.0.0.1**
 - If you are in a **LAN game**, the other clients must connect to your machine using your LAN IP (usually something like 192.168.---.---)
-- The other clients can connect through the server browser (no need to open ports) or they can connect manually using your public IP address (you will need to open the UDP port that LMP uses (8800 by default))
+- The other clients can connect through the server browser (no need to open ports manually, usually).  
+  This is preferred over connecting manually with the public IP address + port, because only with the server browser LMP does NAT+firewall punchthrough.
 
 ---
 
