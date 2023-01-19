@@ -20,7 +20,7 @@ If you are having troubles installing .NET 5 because it is out of support, try t
   Choose the zip matching your operating system and architecture (Windows: `win-x64`, Linux: `linux-x64`, Raspberry Pi: `linux-arm64`)
 - These builds are completely _self-contained_, you don't need to install .NET.
 - If you are on a different system (e.g. macOS, Windows arm64, Raspberry Pi 32-bit), there is a framework-dependent built called 'any'.  
-  For this one you will also have to install .NET 6, and run the server using `dotnet Server.dll` from a terminal.
+  For this one you will also have to [install .NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and run the server using `dotnet Server.dll` from a terminal.
 
 ---
 
