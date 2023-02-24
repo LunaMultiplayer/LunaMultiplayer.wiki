@@ -6,6 +6,9 @@
 - **You need .NET Runtime 5** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0). Any other version (.NET 6, .NET 7) will _not_ work.  
 #### Linux
 - **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
+#### macOS
+- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices use the nightly builds based on .NET 6.
+- **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
 If you are having troubles installing .NET 5 because it is out of support, try the nightly builds. They are based on .NET 6, and come with the runtime bundled. See below for instructions.
 
@@ -16,10 +19,10 @@ If you are having troubles installing .NET 5 because it is out of support, try t
 - You need the latest mono version. You can get it following the manual [here](https://www.mono-project.com/download/stable/#download-lin)
 
 ### LMP nightlies >= 0.29.0.600
-- There are separate builds for Windows x64 (PC), Linux x64 (PC) and Linux arm64 (Raspberry Pi with 64-bit OS).  
-  Choose the zip matching your operating system and architecture (Windows: `win-x64`, Linux: `linux-x64`, Raspberry Pi: `linux-arm64`)
+- There are separate builds for Windows x64 (PC), Linux x64 (PC), Linux arm64 (Raspberry Pi with 64-bit OS) and Linux arm32 (Raspberry Pi with 32-bit OS, default Raspberry Pi OS / Raspbian).  
+  Choose the zip matching your operating system and architecture (Windows: `win-x64`, Linux: `linux-x64`, Raspberry Pi: `linux-arm32` or `linux-arm64`)
 - These builds are completely _self-contained_, you don't need to install .NET.
-- If you are on a different system (e.g. macOS, Windows arm64, Raspberry Pi 32-bit), there is a framework-dependent built called 'any'.  
+- If you are on a different system (e.g. macOS, Windows arm64), there is a framework-dependent built called `any`.  
   For this one you will also have to [install .NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and run the server using `dotnet Server.dll` from a terminal.
 
 ---
