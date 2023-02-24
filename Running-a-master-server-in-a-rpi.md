@@ -1,4 +1,4 @@
-** Note: This guide is outdated**
+**Note: This guide is outdated**
 
 1: Download the latest mono by following [this guide](http://www.mono-project.com/download/stable/#download-lin-raspbian)  
 2: Create the following files in desktop:  
