@@ -23,3 +23,7 @@ Tourist contracts in career mode are not supported. They are very difficult to s
 ## Rescue contracts
 
 Rescue contracts are disabled for several syncing issues. [More details here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/226#issuecomment-431831526)
+
+## Ground Deployables
+
+Ground deployables vanish when reconnecting to a server, since no vessel is created for them. [More details here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/308)
