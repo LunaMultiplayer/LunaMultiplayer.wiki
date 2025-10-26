@@ -9,7 +9,7 @@ Inside the **Client** zip you will see a folder called **GameData**. You must pu
 
 ### Server
 
-You only need the server of you want to host your own. You don't need it to simply join a public server or one which a friend has already set up.
+You only need the server if you want to host your own. You don't need it to simply join a public server or one which a friend has already set up.
 
 1. Inside the **Server** zip you will see a folder called **LMPServer**. Put it somewhere like your desktop in order to host LMP games but **do not put it in the KSP folder**.
 2. Follow the instructions in [Create a server](./Create-a-server) to complete installation and set up a server.
