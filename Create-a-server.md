@@ -1,16 +1,18 @@
 ## Prerequisites
 
-### LMP version >= 0.28 (KSP >= 1.12)
+### LMP Public builds [0.28, 0.30)
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
+To run versions of the public branch LMP server before 0.30, you need .NET 5 installed. Later versions (.NET 6 and onwards) do __not__ work.
 #### Windows
-- **You need .NET Runtime 5** installed. Get the x64 version (unless you're running a 32 bit OS) [here](https://dotnet.microsoft.com/download/dotnet/5.0). Any other version (.NET 6, .NET 7) will _not_ work.  
+- Get the x64 version (unless you're running a 32 bit OS) of .NET 5 runtime [here](https://dotnet.microsoft.com/download/dotnet/5.0).
 #### Linux
-- **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux). If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions.
+- Get .NET 5 from [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
+- If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions instead.
 #### macOS
-- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices use the nightly builds based on .NET 6.
-- **You need .NET 5 installed**. Get it [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
+- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices, you have to use the 0.29 nightly builds (made with .NET 10, see below) or the 0.30 public version once it releases.
+- If your device is compatible, get .NET 5 [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
-If you are having troubles installing .NET 5 because it is out of support, try the nightly builds. They are based on .NET 6, and come with the runtime bundled. See below for instructions.
+If you are having troubles installing .NET 5 because it is out of support, you should try the nightly builds, which are made with .NET 10 rather than .NET 5.
 
 ### LMP versions < 0.28 (KSP < 1.12)
 #### Windows
@@ -25,34 +27,38 @@ If you are having troubles installing .NET 5 because it is out of support, try t
 - If you are on a different system (e.g. macOS, Windows arm64), there is a framework-dependent built called `any`.  
   For this one you will also have to [install .NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and run the server using `dotnet Server.dll` from a terminal.
 
+### LMP nightlies >= 0.29.0.750 or LMP Public builds >= 0.30
+To run current versions of the LMP nightly branch, or LMP public builds starting with 0.30, you'll need to install the .NET 10 runtime rather than .NET 5.
+On all platforms, get the .NET 10 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 ---
 
 ### Instructions:
 
-0. Before creating a server you must have a clear knowledge of what is a [LAN](https://www.computerhope.com/jargon/l/lan.htm), [external IP](https://www.computerhope.com/jargon/e/externip.htm), [internal IP](https://www.computerhope.com/jargon/i/internip.htm) and what opening a port does.
-1. Download the `LunaMultiplayer-Server-Release.zip` asset of the [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds) and extract it.
-2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
-3. Start the server:
+#### 0. Before creating a server you must have a clear knowledge of what is a [LAN](https://www.computerhope.com/jargon/l/lan.htm), [external IP](https://www.computerhope.com/jargon/e/externip.htm), [internal IP](https://www.computerhope.com/jargon/i/internip.htm) and what opening a port does.
+#### 1. Download the `LunaMultiplayer-Server-Release.zip` asset of the [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds) and extract it.
+#### 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
+#### 3. Start the server:
  - **Windows**: Start the `Server.exe`. If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
  - **Linux/Raspberry Pi LMP version >= 0.29.0.600** (nightly, KSP >= 1.12): Start the server with the command `./Server`  
  - **Linux/Raspberry Pi LMP version >= 0.28** (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
  - **Linux/Raspberry Pi LMP versions < 0.28** (KSP < 1.12): Start the server with the command `mono Server.exe`  
-4. Stop the server:
+#### 4. Stop the server:
  - Windows: Stop the server by pressing CTRL + C or closing the server console window.
  - Linux/Raspberry Pi: Stop the server by pressing CTRL + C.
-5. You can now change the server configuration (Config/*.xml files) and start again.
+#### 5. You can now change the server configuration (Config/*.xml files) and start again.
  - **Be sure to know how to correctly edit an XML!**  
    Example:  
    This is an empty node: `<AdminPassword />`  
    This is also an empty node (same meaning): `<AdminPassword></AdminPassword>`  
    To add a value you need to add it between the two tags, e.g.: `<AdminPassword>MYPASSWORD</AdminPassword>`  
-6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
+#### 6. To connect you need the LMPClient installed. Follow the installation instructions [here](./How-to-install-LMP).
 
-- If you host the server on the same PC that your KSP is running on,use your local IP address: **127.0.0.1**
-- If you are in a **LAN game**, the other clients must connect to your machine using your LAN IP (usually something like 192.168.---.---)
-- The other clients can connect through the server browser (no need to open ports manually, usually).  
-  This is preferred over connecting manually with the public IP address + port, because only with the server browser LMP does NAT+firewall punchthrough.
-
+- If you host the server on the same PC that your KSP is running on, you can use the loopback IP address: **127.0.0.1**
+- Clients on the same network as you can use your private IP, which usually begins with **192.168**.
+  You can also port forward traffic to your private IP, but this isn't usually necessary.
+- All clients can connect to your server through the server browser, unless you specifically disable it.
+  This is preferred over connecting manually with the public IP address + port, because the server browser allows you to do NAT punchthrough. (no port forwarding required)
+- No matter what connection method clients use, they'll have to know the password to your server if it has one.
 ---
 
 ### Important notes:
