@@ -1,24 +1,21 @@
-### Mods are NOT officially supported on LMP
+Most mods, including part mods, (mods that add new parts) visual mods (mods that improve the visuals of KSP) and planet packs (mods that add new planets/moons/stars/more exotic stuff) should work completely fine with LMP.
+Some other mods, like MechJeb and Kerbal Engineer also work, but anything complex tends to break.
 
-Being said that, most part mods and mods that don't modify KSP to the extreme should work (Mechjeb, Kerbal engineer, etc) if they are correctly handled in the [server mod file](./Mod-file)
+To control what parts/mods clients are allowed to use, server owners can use the [LMPModControl](./Mod-file) config file.
+If mod control is turned off, some clients might not have the same mods as other clients. Players will not be able to see vessels that use parts they don't have. This also goes for DLC parts, not just modded ones.
 
-**Bear in mind that if you use a DLC/mod part and another player doesn't have that DLC/mod installed, they won't be able to see your vessel!**
+This is a list of the mods that are known not to work:
+#### BDArmory:
+The BDA mod, as well as BDAc and BDA+ do not work, but there is a fork of BDAc called [BDAMP](https://github.com/jrodrigv/BDAMultiplayer/releases) which syncs weapons between players.
+#### USI/Other life support mods
+Life support mods, like USI, won't work without an additional plugin, as there are a lot of things to sync between players. No one seems to have made that plugin yet.
+#### Kerbal Konstructs
+Kerbal Konstructs works, but statics aren't synced in real-time, so some mods that depend on it (such as Kerbal Colonies) won't work very well in multiplayer. A plugin is being made to fix this.
+#### Procedural Parts
+Procedural Parts seems to cause disconnection issues when using it with LMP, as [some players](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) report.
+#### KSP Recall
+KSP Recall adds a lot of hidden resources to vessels, bloating the sizes of vessels and causing vessel synchronisation to fail.
+#### VesselMover
+There are a lot of reports about VesselMover not working when used with LMP.
 
-Known mods that do not work:
-
-- The standard **BDArmory** mods do not work,  however there is a patched [BDAMultiplayer](https://github.com/jrodrigv/BDAMultiplayer/releases) fork to make it work. It syncs the weapon firing events and such between players.
-
-- USI or any other **life support mods** do not work as there are too many things to sync between players and someone should code a specific plugin for it
-
-- Kethane or other **resource mods**. Untested but they may have issues if resources are shared between players
-
-- **Kerbal Konstructs**. Seems like the settings cannot be synced (focus last launchsite) and will need someone to code a specific plugin for it
-
-- **Procedural Parts**. Some players reported [disconnection issues](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) when using it
-
-- **KSP Recall** and thus also TweakScale: KSP Recall adds tons of "hidden resources" to vessels which overflow the maximum possible message size and cause vessel sync to fail.
-
-- For **VesselMover** there are many user reports about it being broken.
-
-For more information:
-- See the [Mod testing page](./Mod-testing) and [List of working mods](./Supported-mods)
+For more information, see the [Mod testing page](./Mod-testing) and [List of working mods](./Supported-mods)
