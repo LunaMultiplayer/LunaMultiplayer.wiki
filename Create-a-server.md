@@ -1,7 +1,7 @@
 ## Prerequisites
 
 ### LMP Public builds [0.28, 0.30)
-![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)
+![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)  
 To run versions of the public branch LMP server before 0.30, you need .NET 5 installed. Later versions (.NET 6 and onwards) do __not__ work.
 #### Windows
 - Get the x64 version (unless you're running a 32 bit OS) of .NET 5 runtime [here](https://dotnet.microsoft.com/download/dotnet/5.0).
