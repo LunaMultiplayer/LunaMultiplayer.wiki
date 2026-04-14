@@ -1,5 +1,7 @@
 ### Current maintainers:
 
+ - [DrewBanyai](https://github.com/DrewBanyai])
+ - [DasSkelett](https://github.com/DasSkelett)
  - [gavazquez (Dagger)](https://github.com/gavazquez)
 
 ---
