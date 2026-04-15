@@ -23,7 +23,7 @@ Important pages:
 - Guide for creating a server: [Create a server](./Create-a-server)
 - LMP is compatible with Windows, Linux and macOS.
 - LMP only supports the latest version of KSP. We don't support older KSP versions.
-- Mods are **not** officially supported on LMP. They may or may not work regardless: [Mod support](./Mod-support)
+- Mods should generally be supported, but some mods, especially the more complex ones, tend to break. Check the [Mod Support](./Mod-support) page for more details.
 - Some KSP features like reverting and quickloading are limited on LMP. Check the [limitations](./Limitations) page for details
 
 ---
