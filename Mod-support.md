@@ -10,7 +10,7 @@ The BDA mod, as well as BDAc and BDA+ do not work, but there is a fork of BDAc c
 #### USI/Other life support mods
 Life support mods, like USI, won't work without an additional plugin, as there are a lot of things to sync between players. No one seems to have made that plugin yet.
 #### Kerbal Konstructs
-Kerbal Konstructs works, but statics aren't synced in real-time, so some mods that depend on it (such as Kerbal Colonies) won't work very well in multiplayer. A plugin is being made to fix this.
+Kerbal Konstructs works, but statics aren't synced in real-time, so some mods that depend on it (such as Kerbal Colonies) won't work very well in multiplayer. You can use the [LunaCompat](https://github.com/TheXankriegor/LunaCompat) plugin to synchronise them.
 #### Procedural Parts
 Procedural Parts seems to cause disconnection issues when using it with LMP, as [some players](https://forum.kerbalspaceprogram.com/index.php?/topic/168271-143-luna-multiplayer-lmp-beta/&do=findComment&comment=3386736) report.
 #### KSP Recall
