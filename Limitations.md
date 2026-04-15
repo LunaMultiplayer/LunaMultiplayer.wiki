@@ -14,16 +14,20 @@ Loading a savegame implies going back in time. This doesn't make any sense in a 
 
 ## Pausing
 
-Pausing does not work. You cannot pause a multiplayer game!
+You can't pause an online game. That's not how multiplayer works.
 
 ## Tourist contracts
 
-Tourist contracts in career mode are not supported. They are very difficult to sync across players as they involve having kerbals in the roster so we just disabled them
+Tourist contracts in career mode are currently not supported. They are somewhat difficult to sync across players, as they involve having kerbals in the roster. They are currently disabled, but we're working on implementing compatibility.
 
 ## Rescue contracts
 
-Rescue contracts are disabled for several syncing issues. [More details here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/226#issuecomment-431831526)
+Rescue contracts, like Tourist contracts, are quite difficult to synchronise between players.
+They're also disabled, but again, we're working on implementing compatibility.
+There's more details [here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/226#issuecomment-431831526) if you want to learn more.
 
 ## Ground Deployables
 
-Ground deployables vanish when reconnecting to a server, since no vessel is created for them. [More details here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/308)
+Ground deployables currently aren't synchronised with the server, so they disappear after a while and won't be seen by other players.
+We haven't gotten around to disabling them yet, since our time is better spent on making them work.
+There's more details [here](https://github.com/LunaMultiplayer/LunaMultiplayer/issues/308) if you want to learn more.
