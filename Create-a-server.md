@@ -1,6 +1,6 @@
 ## Prerequisites
 
-### LMP Public builds [0.28, 0.30)
+### LMP Public builds [0.28, 0.29.1)
 ![Download net runtime](../blob/master/Documentation/CreateServer/NetRuntime.png?raw=true)  
 To run versions of the public branch LMP server before 0.30, you need .NET 5 installed. Later versions (.NET 6 and onwards) do __not__ work.
 #### Windows
@@ -9,7 +9,7 @@ To run versions of the public branch LMP server before 0.30, you need .NET 5 ins
 - Get .NET 5 from [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 - If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions instead.
 #### macOS
-- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices, you have to use the 0.29 nightly builds (made with .NET 10, see below) or the 0.30 public version once it releases.
+- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices, you have to use the 0.29 nightly builds (made with .NET 10, see below) or the 0.29.1 public version once it releases.
 - If your device is compatible, get .NET 5 [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
 If you are having troubles installing .NET 5 because it is out of support, you should try the nightly builds, which are made with .NET 10 rather than .NET 5.
@@ -27,8 +27,8 @@ If you are having troubles installing .NET 5 because it is out of support, you s
 - If you are on a different system (e.g. macOS, Windows arm64), there is a framework-dependent built called `any`.  
   For this one you will also have to [install .NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and run the server using `dotnet Server.dll` from a terminal.
 
-### LMP nightlies >= 0.29.0.750 or LMP Public builds >= 0.30
-To run current versions of the LMP nightly branch, or LMP public builds starting with 0.30, you'll need to install the .NET 10 runtime rather than .NET 5.
+### LMP nightlies >= 0.29.0.750 or LMP Public builds >= 0.29.1
+To run current versions of the LMP nightly branch, or LMP public builds starting with 0.29.1, you'll need to install the .NET 10 runtime rather than .NET 5.
 On all platforms, get the .NET 10 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 
 ---
