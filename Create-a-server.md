@@ -30,6 +30,7 @@ If you are having troubles installing .NET 5 because it is out of support, you s
 ### LMP nightlies >= 0.29.0.750 or LMP Public builds >= 0.30
 To run current versions of the LMP nightly branch, or LMP public builds starting with 0.30, you'll need to install the .NET 10 runtime rather than .NET 5.
 On all platforms, get the .NET 10 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
+
 ---
 
 ### Instructions:
