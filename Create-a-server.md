@@ -31,7 +31,7 @@ For the current version of the LMP Latest branch, 0.29.0, you have to install th
 - Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices, you have to use the 0.29.1 release candidate or the nightly branch version.
 - If your device is compatible, get .NET 5 [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
-#### Older versions
+### Older versions
 - For some older nightlies, you needed to install the .NET 6 runtime rather than the .NET 10 runtime. For those versions, follow the 0.29.1 RC instructions above.
 - For versions before 0.28 (made for KSP versions before 1.12) you needed to install the .NET 4.8 Framework. That version sadly no longer seems to be available, despite both earlier and later versions of .NET still being available.
 
