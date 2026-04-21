@@ -65,9 +65,8 @@ More info [here](https://wiki.kerbalspaceprogram.com/wiki/Linux#Running_on_non-E
 - Be sure to use the **latest** version of KSP. We **do not support** old KSP versions
 
 ### Server:
-
-- Console window closes instantly, server doesn't start: You have to install .NET 5. [Details](https://github.com/LunaMultiplayer/LunaMultiplayer/wiki/Create-a-server)
 - Read the **important notes** section in the [create a server](./Create-a-server) page
+- If you are getting an error about not having .NET or not having the correct version of .NET, either follow the instructions in the error message or read the [create a server](./Create-a-server) page.
 
 ---
 ## Slow connections
