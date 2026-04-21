@@ -22,9 +22,9 @@ The full release of 0.29.1 is planned to also require the .NET 6 Runtime for the
 #### LMP Latest Branch
 ![.NET 5 Runtime](../blob/master/Documentation/CreateServer/Net5Runtime.png?raw=true)  
 For the current version of the LMP Latest branch, 0.29.0, you have to install the .NET 5 Runtime. Other versions __will not work__.
-#####
+##### Widnows
 - Get the x64 version (unless you're running a 32 bit OS) of .NET 5 runtime [here](https://dotnet.microsoft.com/download/dotnet/5.0).
-#####
+##### Linux
 - Get .NET 5 from [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 - If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions instead.
 ##### MacOS
