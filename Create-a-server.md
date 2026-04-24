@@ -8,10 +8,9 @@ If you don't have .NET installed, the server will currently crash with a very un
 The current nightly branch of the server runs on the .NET 10 Runtime. Other versions will not work.  
 Install it on all platforms [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 
-#### LMP Release Candidate
+#### LMP Latest Branch
 ![.NET 6 Runtime](../blob/master/Documentation/CreateServer/Net6Runtime.png?raw=true)  
-If you're running the 0.29.1 release candidate, you need the .NET 6 Runtime rather than the .NET 10 Runtime, as the .NET 10 netcode is believed to still be quite buggy.  
-The full release of 0.29.1 is planned to also require the .NET 6 Runtime for the same reason, but this is subject to change.
+For the current version of the LMP Latest branch, 0.29.1, you have to install the .NET 6 Runtime. Other versions __will not work__.
 ##### Windows
 - Get the x64 version (unless you're running a 32 bit OS) of .NET 6 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
 ##### Linux
@@ -19,20 +18,10 @@ The full release of 0.29.1 is planned to also require the .NET 6 Runtime for the
 ##### MacOS
 - Get the .NET 6 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
 
-#### LMP Latest Branch
-![.NET 5 Runtime](../blob/master/Documentation/CreateServer/Net5Runtime.png?raw=true)  
-For the current version of the LMP Latest branch, 0.29.0, you have to install the .NET 5 Runtime. Other versions __will not work__.
-##### Widnows
-- Get the x64 version (unless you're running a 32 bit OS) of .NET 5 runtime [here](https://dotnet.microsoft.com/download/dotnet/5.0).
-##### Linux
-- Get .NET 5 from [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
-- If you're using a Raspberry Pi, you need to download the Arm32 binaries from [here](https://dotnet.microsoft.com/download/dotnet/5.0) and follow [these](https://docs.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) install instructions instead.
-##### MacOS
-- Only Macs with x64 / Intel CPU are supported by .NET 5. For Apple Silicon devices, you have to use the 0.29.1 release candidate or the nightly branch version.
-- If your device is compatible, get .NET 5 [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
-
 ### Older versions
+- For versions 0.28 and 0.29.0, you needed to install the .NET 5 runtime.
 - For some older nightlies, you needed to install the .NET 6 runtime rather than the .NET 10 runtime. For those versions, follow the 0.29.1 RC instructions above.
+- For versions 0.28 and 0.29.0, you needed to install the .NET 5 runtime. You can get that [here](https://dotnet.microsoft.com/download/dotnet/5.0) if you're still running such an old version of LMP, but you should really update to 0.29.1.
 - For versions before 0.28 (made for KSP versions before 1.12) you needed to install the .NET 4.8 Framework. That version sadly no longer seems to be available, despite both earlier and later versions of .NET still being available.
 
 ---
