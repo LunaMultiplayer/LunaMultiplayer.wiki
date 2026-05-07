@@ -26,7 +26,7 @@
 * [Interpolation](./Interpolation)
 ### Development
 * [Translate LMP](./Translate-LMP)
-* [How to compile LMP](./How-to-compile-LMP)
+* [How to build LMP](./How-to-build-LMP)
 * [Debugging in Visual studio](./Debugging-in-Visual-studio)
 * [Versioning format](./Versioning-format)
 * [Tips](./Development-tips)
