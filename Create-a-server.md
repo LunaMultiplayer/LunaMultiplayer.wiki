@@ -10,7 +10,7 @@ Install it on all platforms [here](https://dotnet.microsoft.com/en-us/download/d
 
 #### LMP Latest Branch
 ![.NET 6 Runtime](../blob/master/Documentation/CreateServer/Net6Runtime.png?raw=true)  
-For the current version of the LMP Latest branch, 0.29.1, you have to install the .NET 6 Runtime. Other versions __will not work__.
+For the current version of the LMP Latest branch, 0.29.2, you have to install the .NET 6 Runtime. Other versions __will not work__.
 ##### Windows
 - Get the x64 version (unless you're running a 32 bit OS) of .NET 6 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
 ##### Linux
@@ -19,9 +19,8 @@ For the current version of the LMP Latest branch, 0.29.1, you have to install th
 - Get the .NET 6 Runtime [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
 
 ### Older versions
-- For versions 0.28 and 0.29.0, you needed to install the .NET 5 runtime.
-- For some older nightlies, you needed to install the .NET 6 runtime rather than the .NET 10 runtime. For those versions, follow the 0.29.1 RC instructions above.
-- For versions 0.28 and 0.29.0, you needed to install the .NET 5 runtime. You can get that [here](https://dotnet.microsoft.com/download/dotnet/5.0) if you're still running such an old version of LMP, but you should really update to 0.29.1.
+- For some older nightlies, you needed to install the .NET 6 runtime rather than the .NET 10 runtime. For those versions, follow the 0.29.2 instructions above.
+- For versions 0.28 and 0.29.0, you needed to install the .NET 5 runtime. You can get that [here](https://dotnet.microsoft.com/download/dotnet/5.0) if you're still running such an old version of LMP, but you should really update to 0.29.2 or the nightly branch.
 - For versions before 0.28 (made for KSP versions before 1.12) you needed to install the .NET 4.8 Framework. That version sadly no longer seems to be available, despite both earlier and later versions of .NET still being available.
 
 ---
@@ -32,7 +31,7 @@ For the current version of the LMP Latest branch, 0.29.1, you have to install th
 #### 1. Download the `LunaMultiplayer-Server-Release.zip` asset of the [latest release](./How-to-get-the-latest-version-of-LMP) or the [nightly version](./How-to-get-nightly-builds) and extract it.
 #### 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 #### 3. Start the server:
- - **Windows**: Start the `Server.exe`. If it doesn't start: You are [missing .NET 5](#windows-prerequisite).
+ - **Windows**: Start the `Server.exe`. If it doesn't start: You are [missing .NET](#prerequisites).
  - **Linux/Raspberry Pi LMP version >= 0.29.0.600** (nightly, KSP >= 1.12): Start the server with the command `./Server`  
  - **Linux/Raspberry Pi LMP version >= 0.28** (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
  - **Linux/Raspberry Pi LMP versions < 0.28** (KSP < 1.12): Start the server with the command `mono Server.exe`  
