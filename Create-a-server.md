@@ -32,7 +32,7 @@ For the current version of the LMP Latest branch, 0.29.2, you have to install th
 #### 2. Put the folder 'LMPServer' somewhere you like (but **not** inside the GameData folder of KSP!)
 #### 3. Start the server:
  - **Windows**: Start the `Server.exe`. If it doesn't start: You are [missing .NET](#prerequisites).
- - **Linux/Raspberry Pi LMP version >= 0.29.0.600** (nightly, KSP >= 1.12): Start the server with the command `./Server`  
+ - **Linux/Raspberry Pi LMP version >= 0.29.0.600** (nightly, KSP >= 1.12): Start the server with the command `./Server` (make sure the server file is marked as executable) 
  - **Linux/Raspberry Pi LMP version >= 0.28** (KSP >= 1.12): Start the server with the command `dotnet Server.dll`  
  - **Linux/Raspberry Pi LMP versions < 0.28** (KSP < 1.12): Start the server with the command `mono Server.exe`  
 #### 4. Stop the server:
