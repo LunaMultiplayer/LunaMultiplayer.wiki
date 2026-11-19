@@ -17,5 +17,7 @@ Procedural Parts seems to cause disconnection issues when using it with LMP, as 
 KSP Recall adds a lot of hidden resources to vessels, bloating the sizes of vessels and causing vessel synchronisation to fail.
 #### VesselMover
 There are a lot of reports about VesselMover not working when used with LMP.
+#### KSP1 Retooled
+Retooled changes the version reported by the game from 1.12.5 to 1.13.0 and doesn't provide certain necessary function calls and is thus fully incompatible with LMP. At least for now, we have no plans to support this new version or other similar "mods" that break existing functionality, especially while things are still subject to change over there.
 
 For more information, see the [Mod testing page](./Mod-testing) and [List of working mods](./Supported-mods)
